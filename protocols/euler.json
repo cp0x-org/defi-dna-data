@@ -28,7 +28,7 @@
         {
           "name": "Liveness",
           "value": "87",
-          "description": "tvl_change_7d_pct: -5.39"
+          "description": "tvl_change_7d_pct: -5.22"
         },
         {
           "name": "Security",
@@ -36,7 +36,7 @@
           "description": "Source code unavailable · real: false"
         }
       ],
-      "updatedAt": "2026-11-29",
+      "updatedAt": "2026-11-30",
       "url": "https://defiscoring.com/protocols/euler",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "extra": {
@@ -55,7 +55,7 @@
         ]
       },
       "status": "ok",
-      "since": "2026-11-29T23:11:32.443Z"
+      "since": "2026-11-30T17:02:32.082Z"
     },
     "philidor": {
       "status": "none",
@@ -63,7 +63,7 @@
       "since": "2026-10-11T16:59:48.502Z"
     },
     "pigi": {
-      "value": "C 59.02/100",
+      "value": "C 59.04/100",
       "summary": "Euler v2 — EVK framework, GenericFactory & EVC (all chains)",
       "details": [
         {
@@ -73,8 +73,8 @@
         },
         {
           "name": "Vault score, TVL-weighted",
-          "value": "38.06",
-          "description": "The mean of pigi’s latest scores of the 17 rated Ethereum vault(s) that deposit into euler-v2, weighted by their 30-day average TVL ($17.4M in all). Weight in the score: 0.4. Vaults by band: A 0, B 0, C 2, D 9, F 6. 3 vault(s) left out as stale (no rating for over a week)."
+          "value": "38.1",
+          "description": "The mean of pigi’s latest scores of the 17 rated Ethereum vault(s) that deposit into euler-v2, weighted by their 30-day average TVL ($17.2M in all). Weight in the score: 0.4. Vaults by band: A 0, B 0, C 2, D 9, F 6. 3 vault(s) left out as stale (no rating for over a week)."
         },
         {
           "name": "Weights",
@@ -82,7 +82,7 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2026-11-29",
+      "updatedAt": "2026-11-30",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: euler-v2. Vault score counts Ethereum vaults only.",
       "extra": {
@@ -93,19 +93,9 @@
             "curator": null,
             "tier": "F",
             "score": 17,
-            "tvlUsd": 3888393,
-            "scoredAt": "2026-11-29",
+            "tvlUsd": 3859157,
+            "scoredAt": "2026-11-30",
             "url": "https://app.pigi.finance/vault/2006"
-          },
-          {
-            "name": "EVK Vault ewstETH-2",
-            "version": "Euler",
-            "curator": null,
-            "tier": "D",
-            "score": 51,
-            "tvlUsd": 2627309,
-            "scoredAt": "2026-11-29",
-            "url": "https://app.pigi.finance/vault/30013"
           },
           {
             "name": "EVK Vault eUSDC-132",
@@ -113,9 +103,19 @@
             "curator": null,
             "tier": "D",
             "score": 47,
-            "tvlUsd": 2622869,
-            "scoredAt": "2026-11-29",
+            "tvlUsd": 2623737,
+            "scoredAt": "2026-11-30",
             "url": "https://app.pigi.finance/vault/30011"
+          },
+          {
+            "name": "EVK Vault ewstETH-2",
+            "version": "Euler",
+            "curator": null,
+            "tier": "D",
+            "score": 51,
+            "tvlUsd": 2597613,
+            "scoredAt": "2026-11-30",
+            "url": "https://app.pigi.finance/vault/30013"
           },
           {
             "name": "EVK Vault eUSDC-2 (Ethereum Mainnet)",
@@ -123,8 +123,8 @@
             "curator": null,
             "tier": "D",
             "score": 51,
-            "tvlUsd": 1872167,
-            "scoredAt": "2026-11-29",
+            "tvlUsd": 1863659,
+            "scoredAt": "2026-11-30",
             "url": "https://app.pigi.finance/vault/2009"
           },
           {
@@ -133,8 +133,8 @@
             "curator": null,
             "tier": "F",
             "score": 17,
-            "tvlUsd": 1487099,
-            "scoredAt": "2026-11-29",
+            "tvlUsd": 1488008,
+            "scoredAt": "2026-11-30",
             "url": "https://app.pigi.finance/vault/2015"
           },
           {
@@ -143,8 +143,8 @@
             "curator": null,
             "tier": "D",
             "score": 51,
-            "tvlUsd": 1414095,
-            "scoredAt": "2026-11-29",
+            "tvlUsd": 1381954,
+            "scoredAt": "2026-11-30",
             "url": "https://app.pigi.finance/vault/30015"
           },
           {
@@ -153,8 +153,8 @@
             "curator": null,
             "tier": "C",
             "score": 58,
-            "tvlUsd": 784485,
-            "scoredAt": "2026-11-29",
+            "tvlUsd": 784432,
+            "scoredAt": "2026-11-30",
             "url": "https://app.pigi.finance/vault/2002"
           },
           {
@@ -163,8 +163,8 @@
             "curator": null,
             "tier": "F",
             "score": 22,
-            "tvlUsd": 661231,
-            "scoredAt": "2026-11-29",
+            "tvlUsd": 647803,
+            "scoredAt": "2026-11-30",
             "url": "https://app.pigi.finance/vault/2013"
           },
           {
@@ -172,9 +172,9 @@
             "version": "Euler",
             "curator": null,
             "tier": "D",
-            "score": 49.1,
-            "tvlUsd": 453168,
-            "scoredAt": "2026-11-29",
+            "score": 51,
+            "tvlUsd": 449980,
+            "scoredAt": "2026-11-30",
             "url": "https://app.pigi.finance/vault/30030"
           },
           {
@@ -183,8 +183,8 @@
             "curator": null,
             "tier": "D",
             "score": 51,
-            "tvlUsd": 424108,
-            "scoredAt": "2026-11-29",
+            "tvlUsd": 424077,
+            "scoredAt": "2026-11-30",
             "url": "https://app.pigi.finance/vault/2017"
           },
           {
@@ -193,8 +193,8 @@
             "curator": null,
             "tier": "D",
             "score": 51,
-            "tvlUsd": 321379,
-            "scoredAt": "2026-11-29",
+            "tvlUsd": 320467,
+            "scoredAt": "2026-11-30",
             "url": "https://app.pigi.finance/vault/2003"
           },
           {
@@ -203,8 +203,8 @@
             "curator": null,
             "tier": "F",
             "score": 22,
-            "tvlUsd": 231488,
-            "scoredAt": "2026-11-29",
+            "tvlUsd": 228948,
+            "scoredAt": "2026-11-30",
             "url": "https://app.pigi.finance/vault/30000"
           },
           {
@@ -213,8 +213,8 @@
             "curator": null,
             "tier": "F",
             "score": 22,
-            "tvlUsd": 183181,
-            "scoredAt": "2026-11-29",
+            "tvlUsd": 181477,
+            "scoredAt": "2026-11-30",
             "url": "https://app.pigi.finance/vault/30001"
           },
           {
@@ -223,8 +223,8 @@
             "curator": null,
             "tier": "F",
             "score": 22,
-            "tvlUsd": 171912,
-            "scoredAt": "2026-11-29",
+            "tvlUsd": 171546,
+            "scoredAt": "2026-11-30",
             "url": "https://app.pigi.finance/vault/30002"
           },
           {
@@ -233,8 +233,8 @@
             "curator": null,
             "tier": "D",
             "score": 51,
-            "tvlUsd": 148039,
-            "scoredAt": "2026-11-29",
+            "tvlUsd": 148902,
+            "scoredAt": "2026-11-30",
             "url": "https://app.pigi.finance/vault/200208"
           },
           {
@@ -243,8 +243,8 @@
             "curator": null,
             "tier": "D",
             "score": 51,
-            "tvlUsd": 51875,
-            "scoredAt": "2026-11-29",
+            "tvlUsd": 43675,
+            "scoredAt": "2026-11-30",
             "url": "https://app.pigi.finance/vault/2010"
           },
           {
@@ -253,8 +253,8 @@
             "curator": null,
             "tier": "C",
             "score": 58,
-            "tvlUsd": 21088,
-            "scoredAt": "2026-11-29",
+            "tvlUsd": 21090,
+            "scoredAt": "2026-11-30",
             "url": "https://app.pigi.finance/vault/2016"
           }
         ],
@@ -263,7 +263,7 @@
         ]
       },
       "status": "ok",
-      "since": "2026-11-29T14:21:29.179Z"
+      "since": "2026-11-30T17:02:32.082Z"
     }
   }
 }
