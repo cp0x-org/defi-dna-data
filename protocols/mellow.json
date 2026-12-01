@@ -28,7 +28,7 @@
         {
           "name": "Liveness",
           "value": "75",
-          "description": "tvl_change_7d_pct: 1.68"
+          "description": "tvl_change_7d_pct: 2.04"
         },
         {
           "name": "Security",
@@ -39,23 +39,45 @@
       "updatedAt": "2026-12-01",
       "url": "https://defiscoring.com/protocols/mellow",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
-      "extra": {
-        "facts": [
-          {
-            "name": "Score",
-            "value": "23"
-          },
-          {
-            "name": "Band",
-            "value": "red"
-          }
-        ],
-        "text": [
-          "Not financial advice. DeFi Scoring outputs are research opinions, not audits and not investment guidance. See https://defiscoring.com/disclaimer/."
-        ]
-      },
+      "blocks": [
+        {
+          "type": "bars",
+          "title": "Score and pillars",
+          "scale": "Out of 100: the score and each pillar, as DeFi Scoring publishes them",
+          "max": 100,
+          "items": [
+            {
+              "label": "Score",
+              "value": 23,
+              "display": "23 · red"
+            },
+            {
+              "label": "Trust",
+              "value": 0,
+              "display": "0"
+            },
+            {
+              "label": "Liveness",
+              "value": 75,
+              "display": "75"
+            },
+            {
+              "label": "Security",
+              "value": 0,
+              "display": "0 · real: false"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Disclaimer",
+          "paragraphs": [
+            "Not financial advice. DeFi Scoring outputs are research opinions, not audits and not investment guidance. See https://defiscoring.com/disclaimer/."
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-12-01T07:46:39.901Z"
+      "since": "2026-12-01T20:51:22.509Z"
     },
     "philidor": {
       "status": "none",
@@ -85,75 +107,108 @@
       "updatedAt": "2026-12-01",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: mellow-core. Vault score counts Ethereum vaults only.",
-      "extra": {
-        "vaults": [
-          {
-            "name": "Mellow stRATEGY",
-            "version": "Mellow",
-            "curator": null,
-            "tier": "F",
-            "score": 22,
-            "tvlUsd": 177938757,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/100010"
-          },
-          {
-            "name": "Lido Earn ETH",
-            "version": "Mellow",
-            "curator": null,
-            "tier": "F",
-            "score": 22,
-            "tvlUsd": 176430842,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/100009"
-          },
-          {
-            "name": "Lido Earn USD",
-            "version": "Mellow",
-            "curator": null,
-            "tier": "F",
-            "score": 22,
-            "tvlUsd": 58579865,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/100011"
-          },
-          {
-            "name": "Experimental earnUSD",
-            "version": "Mellow",
-            "curator": null,
-            "tier": "F",
-            "score": 30,
-            "tvlUsd": 54295532,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/100012"
-          },
-          {
-            "name": "Conservative earnUSD",
-            "version": "Mellow",
-            "curator": null,
-            "tier": "F",
-            "score": 22,
-            "tvlUsd": 4462990,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/100013"
-          },
-          {
-            "name": "Theoriq AlphaVault ETH",
-            "version": "Mellow",
-            "curator": null,
-            "tier": "D",
-            "score": 43.4,
-            "tvlUsd": 157546,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/100016"
-          }
-        ],
-        "text": [
-          "score = 0.6 × the protocol node's own rating + 0.4 × the TVL-weighted mean (weight = tvl_30d_ma share) of the latest published score of every rated vault that deposits into it; with no rated vault the node rating stands alone (applied.k1 = 1). The band is read straight off the thresholds, without the dwell rule that smooths vault bands, so it can move on any day. A vault that deposits into more than one protocol node (every Morpho vault: the framework and the Blue instance) counts toward each. Vault scores are the published ones — their caps were computed against the node rating as of their own date, so after a node re-rate the two terms agree again at the next nightly. chain_id narrows the vault set only."
-        ]
-      },
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Vaults (6)",
+          "note": "Score is out of 100, as pigi publishes it; the bar only shows its length.",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Vault",
+              "href": "url"
+            },
+            {
+              "key": "protocol",
+              "label": "Protocol"
+            },
+            {
+              "key": "band",
+              "label": "Band"
+            },
+            {
+              "key": "score",
+              "label": "Score",
+              "format": "bar",
+              "max": 100
+            },
+            {
+              "key": "tvl",
+              "label": "TVL",
+              "format": "usd"
+            },
+            {
+              "key": "scored",
+              "label": "Scored"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Mellow stRATEGY",
+              "url": "https://app.pigi.finance/vault/100010",
+              "protocol": "Mellow",
+              "band": "F",
+              "score": 22,
+              "tvl": 177938757,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Lido Earn ETH",
+              "url": "https://app.pigi.finance/vault/100009",
+              "protocol": "Mellow",
+              "band": "F",
+              "score": 22,
+              "tvl": 176430842,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Lido Earn USD",
+              "url": "https://app.pigi.finance/vault/100011",
+              "protocol": "Mellow",
+              "band": "F",
+              "score": 22,
+              "tvl": 58579865,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Experimental earnUSD",
+              "url": "https://app.pigi.finance/vault/100012",
+              "protocol": "Mellow",
+              "band": "F",
+              "score": 30,
+              "tvl": 54295532,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Conservative earnUSD",
+              "url": "https://app.pigi.finance/vault/100013",
+              "protocol": "Mellow",
+              "band": "F",
+              "score": 22,
+              "tvl": 4462990,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Theoriq AlphaVault ETH",
+              "url": "https://app.pigi.finance/vault/100016",
+              "protocol": "Mellow",
+              "band": "D",
+              "score": 43.4,
+              "tvl": 157546,
+              "scored": "2026-12-01"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "pigi’s formula",
+          "paragraphs": [
+            "score = 0.6 × the protocol node's own rating + 0.4 × the TVL-weighted mean (weight = tvl_30d_ma share) of the latest published score of every rated vault that deposits into it; with no rated vault the node rating stands alone (applied.k1 = 1). The band is read straight off the thresholds, without the dwell rule that smooths vault bands, so it can move on any day. A vault that deposits into more than one protocol node (every Morpho vault: the framework and the Blue instance) counts toward each. Vault scores are the published ones — their caps were computed against the node rating as of their own date, so after a node re-rate the two terms agree again at the next nightly. chain_id narrows the vault set only."
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-12-01T07:46:39.901Z"
+      "since": "2026-12-01T20:51:22.509Z"
     }
   }
 }

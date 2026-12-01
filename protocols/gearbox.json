@@ -28,7 +28,7 @@
         {
           "name": "Liveness",
           "value": "95",
-          "description": "tvl_change_7d_pct: -1.83"
+          "description": "tvl_change_7d_pct: -2.05"
         },
         {
           "name": "Security",
@@ -39,23 +39,45 @@
       "updatedAt": "2026-12-01",
       "url": "https://defiscoring.com/protocols/gearbox",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
-      "extra": {
-        "facts": [
-          {
-            "name": "Score",
-            "value": "49"
-          },
-          {
-            "name": "Band",
-            "value": "red"
-          }
-        ],
-        "text": [
-          "Not financial advice. DeFi Scoring outputs are research opinions, not audits and not investment guidance. See https://defiscoring.com/disclaimer/."
-        ]
-      },
+      "blocks": [
+        {
+          "type": "bars",
+          "title": "Score and pillars",
+          "scale": "Out of 100: the score and each pillar, as DeFi Scoring publishes them",
+          "max": 100,
+          "items": [
+            {
+              "label": "Score",
+              "value": 49,
+              "display": "49 · red"
+            },
+            {
+              "label": "Trust",
+              "value": 50,
+              "display": "50"
+            },
+            {
+              "label": "Liveness",
+              "value": 95,
+              "display": "95"
+            },
+            {
+              "label": "Security",
+              "value": 0,
+              "display": "0 · real: false"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Disclaimer",
+          "paragraphs": [
+            "Not financial advice. DeFi Scoring outputs are research opinions, not audits and not investment guidance. See https://defiscoring.com/disclaimer/."
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-12-01T07:46:39.901Z"
+      "since": "2026-12-01T20:51:22.509Z"
     },
     "philidor": {
       "status": "none",
@@ -80,14 +102,17 @@
       "updatedAt": "2026-10-16",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: gearbox. Vault score counts Ethereum vaults only.",
-      "extra": {
-        "vaults": [],
-        "text": [
-          "score = 0.6 × the protocol node's own rating + 0.4 × the TVL-weighted mean (weight = tvl_30d_ma share) of the latest published score of every rated vault that deposits into it; with no rated vault the node rating stands alone (applied.k1 = 1). The band is read straight off the thresholds, without the dwell rule that smooths vault bands, so it can move on any day. A vault that deposits into more than one protocol node (every Morpho vault: the framework and the Blue instance) counts toward each. Vault scores are the published ones — their caps were computed against the node rating as of their own date, so after a node re-rate the two terms agree again at the next nightly. chain_id narrows the vault set only."
-        ]
-      },
+      "blocks": [
+        {
+          "type": "text",
+          "title": "pigi’s formula",
+          "paragraphs": [
+            "score = 0.6 × the protocol node's own rating + 0.4 × the TVL-weighted mean (weight = tvl_30d_ma share) of the latest published score of every rated vault that deposits into it; with no rated vault the node rating stands alone (applied.k1 = 1). The band is read straight off the thresholds, without the dwell rule that smooths vault bands, so it can move on any day. A vault that deposits into more than one protocol node (every Morpho vault: the framework and the Blue instance) counts toward each. Vault scores are the published ones — their caps were computed against the node rating as of their own date, so after a node re-rate the two terms agree again at the next nightly. chain_id narrows the vault set only."
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-10-16T19:58:49.416Z"
+      "since": "2026-12-01T20:51:22.509Z"
     }
   }
 }

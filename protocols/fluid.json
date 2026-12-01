@@ -38,28 +38,48 @@
       ],
       "url": "https://defipunkd.com/protocol/fluid-dex",
       "note": "DeFiPunk’d files Fluid as Fluid DEX (\"fluid-dex\"). Grades cover the deployment on every chain it runs on, not Ethereum mainnet alone, and DeFiPunk’d publishes no date with them.",
-      "extra": {
-        "facts": [
-          {
-            "name": "Tier",
-            "value": "none · Fewer than three models have agreed on any slice yet"
-          },
-          {
-            "name": "Category",
-            "value": "Dexs"
-          },
-          {
-            "name": "Upgradeability",
-            "value": "mixed"
-          },
-          {
-            "name": "Docs",
-            "value": "https://docs.fluid.instadapp.io"
-          }
-        ]
-      },
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Tier",
+              "value": "none · Fewer than three models have agreed on any slice yet"
+            },
+            {
+              "name": "Category",
+              "value": "Dexs"
+            },
+            {
+              "name": "Upgradeability",
+              "value": "mixed"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Links",
+          "columns": [
+            {
+              "key": "what",
+              "label": "Page",
+              "href": "url"
+            },
+            {
+              "key": "url",
+              "label": "Address"
+            }
+          ],
+          "rows": [
+            {
+              "what": "Docs",
+              "url": "https://docs.fluid.instadapp.io"
+            }
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-11-24T15:57:55.457Z"
+      "since": "2026-12-01T20:51:22.509Z"
     },
     "defiscan": {
       "status": "none",
@@ -78,7 +98,7 @@
         {
           "name": "Liveness",
           "value": "100",
-          "description": "tvl_change_7d_pct: 7.13"
+          "description": "tvl_change_7d_pct: 7.24"
         },
         {
           "name": "Security",
@@ -89,23 +109,45 @@
       "updatedAt": "2026-12-01",
       "url": "https://defiscoring.com/protocols/fluid",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
-      "extra": {
-        "facts": [
-          {
-            "name": "Score",
-            "value": "30"
-          },
-          {
-            "name": "Band",
-            "value": "red"
-          }
-        ],
-        "text": [
-          "Not financial advice. DeFi Scoring outputs are research opinions, not audits and not investment guidance. See https://defiscoring.com/disclaimer/."
-        ]
-      },
+      "blocks": [
+        {
+          "type": "bars",
+          "title": "Score and pillars",
+          "scale": "Out of 100: the score and each pillar, as DeFi Scoring publishes them",
+          "max": 100,
+          "items": [
+            {
+              "label": "Score",
+              "value": 30,
+              "display": "30 · red"
+            },
+            {
+              "label": "Trust",
+              "value": 0,
+              "display": "0"
+            },
+            {
+              "label": "Liveness",
+              "value": 100,
+              "display": "100"
+            },
+            {
+              "label": "Security",
+              "value": 0,
+              "display": "0 · real: false"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Disclaimer",
+          "paragraphs": [
+            "Not financial advice. DeFi Scoring outputs are research opinions, not audits and not investment guidance. See https://defiscoring.com/disclaimer/."
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-12-01T07:46:39.901Z"
+      "since": "2026-12-01T20:51:22.509Z"
     },
     "philidor": {
       "status": "none",
@@ -135,45 +177,81 @@
       "updatedAt": "2026-12-01",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: fluid. Vault score counts Ethereum vaults only.",
-      "extra": {
-        "vaults": [
-          {
-            "name": "Instadapp ETH v2",
-            "version": "Fluid (InstaDapp)",
-            "curator": null,
-            "tier": "D",
-            "score": 51.55,
-            "tvlUsd": 139575705,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/9"
-          },
-          {
-            "name": "Fluid Lite - USD Vault",
-            "version": "Fluid Lite",
-            "curator": null,
-            "tier": "F",
-            "score": 25,
-            "tvlUsd": 39276951,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/58"
-          },
-          {
-            "name": "Fluid (InstaDapp) - GHO Lending",
-            "version": "Fluid (InstaDapp)",
-            "curator": null,
-            "tier": "C",
-            "score": 65,
-            "tvlUsd": 20663192,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/7"
-          }
-        ],
-        "text": [
-          "score = 0.6 × the protocol node's own rating + 0.4 × the TVL-weighted mean (weight = tvl_30d_ma share) of the latest published score of every rated vault that deposits into it; with no rated vault the node rating stands alone (applied.k1 = 1). The band is read straight off the thresholds, without the dwell rule that smooths vault bands, so it can move on any day. A vault that deposits into more than one protocol node (every Morpho vault: the framework and the Blue instance) counts toward each. Vault scores are the published ones — their caps were computed against the node rating as of their own date, so after a node re-rate the two terms agree again at the next nightly. chain_id narrows the vault set only."
-        ]
-      },
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Vaults (3)",
+          "note": "Score is out of 100, as pigi publishes it; the bar only shows its length.",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Vault",
+              "href": "url"
+            },
+            {
+              "key": "protocol",
+              "label": "Protocol"
+            },
+            {
+              "key": "band",
+              "label": "Band"
+            },
+            {
+              "key": "score",
+              "label": "Score",
+              "format": "bar",
+              "max": 100
+            },
+            {
+              "key": "tvl",
+              "label": "TVL",
+              "format": "usd"
+            },
+            {
+              "key": "scored",
+              "label": "Scored"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Instadapp ETH v2",
+              "url": "https://app.pigi.finance/vault/9",
+              "protocol": "Fluid (InstaDapp)",
+              "band": "D",
+              "score": 51.55,
+              "tvl": 139575705,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Fluid Lite - USD Vault",
+              "url": "https://app.pigi.finance/vault/58",
+              "protocol": "Fluid Lite",
+              "band": "F",
+              "score": 25,
+              "tvl": 39276951,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Fluid (InstaDapp) - GHO Lending",
+              "url": "https://app.pigi.finance/vault/7",
+              "protocol": "Fluid (InstaDapp)",
+              "band": "C",
+              "score": 65,
+              "tvl": 20663192,
+              "scored": "2026-12-01"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "pigi’s formula",
+          "paragraphs": [
+            "score = 0.6 × the protocol node's own rating + 0.4 × the TVL-weighted mean (weight = tvl_30d_ma share) of the latest published score of every rated vault that deposits into it; with no rated vault the node rating stands alone (applied.k1 = 1). The band is read straight off the thresholds, without the dwell rule that smooths vault bands, so it can move on any day. A vault that deposits into more than one protocol node (every Morpho vault: the framework and the Blue instance) counts toward each. Vault scores are the published ones — their caps were computed against the node rating as of their own date, so after a node re-rate the two terms agree again at the next nightly. chain_id narrows the vault set only."
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-12-01T07:46:39.901Z"
+      "since": "2026-12-01T20:51:22.509Z"
     }
   }
 }

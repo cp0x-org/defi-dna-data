@@ -42,45 +42,170 @@
         {
           "name": "Verified coverage",
           "value": "100%"
-        },
-        {
-          "name": "GovernorBravo Governance",
-          "value": "$0 reachable",
-          "description": "governance · Immutable — On-chain governance contract (GovernorBravoDelegator) that proposes and votes on changes to the Timelock. UNI token holders vote on proposals that, if passed, are queued in the 48-hour Timelock. In practice, the only meaningful action available is controlling the protocol fee switch — all core contracts are immutable."
-        },
-        {
-          "name": "Governance Timelock (48h)",
-          "value": "$0 reachable",
-          "description": "governance · Immutable — Timelock contract with a 48-hour minimum delay, controlled by GovernorBravo (eth:0x408E...24C3). Owns FeeToSetter and FeeTo, giving it the ability to change the protocol fee recipient address and toggle the 0.05% protocol fee on liquidity pools. Cannot modify swap logic, pool contracts, or the factory."
         }
       ],
       "updatedAt": "2026-04-16",
       "url": "https://www.defiscan.info/protocol/uniswap-v2",
       "note": "Review covers Ethereum. The headline and the findings are the ones DeFiScan’s own page derives from this review, under its rules and in its words. DeFiScan’s review date is 2026-04-16; the compiled JSON was rebuilt on 2026-09-30.",
-      "extra": {
-        "findings": [
-          {
-            "title": "Immutable code",
-            "severity": "info",
-            "category": null,
-            "description": "Every protocol contract is deployed as immutable bytecode. Admins can still write to on-chain parameters exposed by these contracts, but they cannot change the code itself."
-          },
-          {
-            "title": "$900.5M TVS",
-            "severity": "info",
-            "category": null,
-            "description": "Total Value Secured by the protocol, consisting of $900.5M in TVL (tokens held in contracts)."
-          },
-          {
-            "title": "Fully autonomous protocol",
-            "severity": "positive",
-            "category": null,
-            "description": "The protocol does not depend on any external contracts, operating entirely through its own on-chain logic."
-          }
-        ]
-      },
+      "blocks": [
+        {
+          "type": "findings",
+          "items": [
+            {
+              "title": "Immutable code",
+              "severity": "info",
+              "category": null,
+              "description": "Every protocol contract is deployed as immutable bytecode. Admins can still write to on-chain parameters exposed by these contracts, but they cannot change the code itself."
+            },
+            {
+              "title": "$900.5M TVS",
+              "severity": "info",
+              "category": null,
+              "description": "Total Value Secured by the protocol, consisting of $900.5M in TVL (tokens held in contracts)."
+            },
+            {
+              "title": "Fully autonomous protocol",
+              "severity": "positive",
+              "category": null,
+              "description": "The protocol does not depend on any external contracts, operating entirely through its own on-chain logic."
+            }
+          ]
+        },
+        {
+          "type": "facts",
+          "title": "Governance",
+          "items": [
+            {
+              "name": "Framework",
+              "value": "Compound Governor Bravo"
+            },
+            {
+              "name": "Vote execution",
+              "value": "onchain"
+            },
+            {
+              "name": "Voting unit",
+              "value": "UNI token"
+            },
+            {
+              "name": "Proposal requirements",
+              "value": "2.5M UNI"
+            },
+            {
+              "name": "Proposal period",
+              "value": "~7 days"
+            },
+            {
+              "name": "Execution delay",
+              "value": "2 days"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Voting process",
+          "paragraphs": [
+            "Need at least ≥ 40M UNI for the quorum to be reached and the proposal to be considered valid (in addition to having more votes in favor than against)"
+          ]
+        },
+        {
+          "type": "bars",
+          "title": "Funds held by contracts",
+          "scale": "USD held by each contract in DeFiScan’s funds list",
+          "items": [
+            {
+              "label": "UniswapV2Factory (All Pairs)",
+              "value": 900484657.1677177,
+              "display": "$900.5M"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Admins",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Admin"
+            },
+            {
+              "key": "type",
+              "label": "Type"
+            },
+            {
+              "key": "governance",
+              "label": "Governance"
+            },
+            {
+              "key": "capital",
+              "label": "Reachable capital",
+              "format": "usd"
+            },
+            {
+              "key": "tokens",
+              "label": "Reachable token value",
+              "format": "usd"
+            },
+            {
+              "key": "about",
+              "label": "About"
+            }
+          ],
+          "rows": [
+            {
+              "name": "GovernorBravo Governance",
+              "type": "Immutable",
+              "governance": "Yes",
+              "capital": 0,
+              "tokens": 179680000,
+              "about": "On-chain governance contract (GovernorBravoDelegator) that proposes and votes on changes to the Timelock. UNI token holders vote on proposals that, if passed, are queued in the 48-hour Timelock. In p…"
+            },
+            {
+              "name": "Governance Timelock (48h)",
+              "type": "Immutable",
+              "governance": "Yes",
+              "capital": 0,
+              "tokens": 179680000,
+              "about": "Timelock contract with a 48-hour minimum delay, controlled by GovernorBravo (eth:0x408E...24C3). Owns FeeToSetter and FeeTo, giving it the ability to change the protocol fee recipient address and tog…"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Audits",
+          "columns": [
+            {
+              "key": "author",
+              "label": "Auditor",
+              "href": "url"
+            },
+            {
+              "key": "date",
+              "label": "Date"
+            },
+            {
+              "key": "scope",
+              "label": "Scope"
+            }
+          ],
+          "rows": [
+            {
+              "author": "dapp.org",
+              "url": "https://dapp.org.uk/reports/uniswapv2.html",
+              "date": "2020-06",
+              "scope": "V2 core & periphery formal verification"
+            },
+            {
+              "author": "Cantina",
+              "url": "https://cantina.xyz/bounties/f9df94db-c7b1-434b-bb06-d1360abdd1be",
+              "date": "2024-07",
+              "scope": "Bug Bounty Program"
+            }
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-11-18T23:25:44.696Z"
+      "since": "2026-12-01T20:51:22.509Z"
     },
     "defiscoring": {
       "value": "43 · red",
@@ -94,7 +219,7 @@
         {
           "name": "Liveness",
           "value": "75",
-          "description": "tvl_change_7d_pct: 1.41"
+          "description": "tvl_change_7d_pct: 0.55"
         },
         {
           "name": "Security",
@@ -105,23 +230,45 @@
       "updatedAt": "2026-12-01",
       "url": "https://defiscoring.com/protocols/uniswap-v2",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
-      "extra": {
-        "facts": [
-          {
-            "name": "Score",
-            "value": "43"
-          },
-          {
-            "name": "Band",
-            "value": "red"
-          }
-        ],
-        "text": [
-          "Not financial advice. DeFi Scoring outputs are research opinions, not audits and not investment guidance. See https://defiscoring.com/disclaimer/."
-        ]
-      },
+      "blocks": [
+        {
+          "type": "bars",
+          "title": "Score and pillars",
+          "scale": "Out of 100: the score and each pillar, as DeFi Scoring publishes them",
+          "max": 100,
+          "items": [
+            {
+              "label": "Score",
+              "value": 43,
+              "display": "43 · red"
+            },
+            {
+              "label": "Trust",
+              "value": 50,
+              "display": "50"
+            },
+            {
+              "label": "Liveness",
+              "value": 75,
+              "display": "75"
+            },
+            {
+              "label": "Security",
+              "value": 0,
+              "display": "0 · real: false"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Disclaimer",
+          "paragraphs": [
+            "Not financial advice. DeFi Scoring outputs are research opinions, not audits and not investment guidance. See https://defiscoring.com/disclaimer/."
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-12-01T07:46:39.901Z"
+      "since": "2026-12-01T20:51:22.509Z"
     },
     "philidor": {
       "value": "8 vaults rated",
@@ -130,7 +277,7 @@
         {
           "name": "Uniswap V2 USDC/WETH",
           "value": "Prime 8.57",
-          "description": "Version v2 · TVL $16.8M · Scored 2026-12-01"
+          "description": "Version v2 · TVL $16.7M · Scored 2026-12-01"
         },
         {
           "name": "Uniswap V2 WETH/USDT",
@@ -140,7 +287,7 @@
         {
           "name": "Uniswap V2 DAI/WETH",
           "value": "Prime 8.52",
-          "description": "Version v2 · TVL $6.4M · Scored 2026-12-01"
+          "description": "Version v2 · TVL $6.3M · Scored 2026-12-01"
         },
         {
           "name": "Uniswap V2 WBTC/WETH",
@@ -171,118 +318,160 @@
       "updatedAt": "2026-12-01",
       "url": "https://analytics.philidor.io/protocols/uniswap",
       "note": "Counted: 8 of the 8 live vault(s) Philidor lists for uniswap under version v2. No vault stands in for the protocol and nothing is averaged — Philidor publishes no protocol-level score.",
-      "extra": {
-        "facts": [
-          {
-            "name": "Philidor protocol",
-            "value": "uniswap"
-          },
-          {
-            "name": "Versions",
-            "value": "v2"
-          },
-          {
-            "name": "Vaults listed",
-            "value": "8"
-          },
-          {
-            "name": "Vaults live",
-            "value": "8"
-          },
-          {
-            "name": "Vaults shut down",
-            "value": "0"
-          },
-          {
-            "name": "Vaults rated",
-            "value": "8"
-          }
-        ],
-        "vaults": [
-          {
-            "name": "Uniswap V2 USDC/WETH",
-            "version": "v2",
-            "curator": null,
-            "tier": "Prime",
-            "score": 8.57,
-            "tvlUsd": 16772679,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0xb4e16d0168e52d35cacd2c6185b44281ec28c9dc"
-          },
-          {
-            "name": "Uniswap V2 WETH/USDT",
-            "version": "v2",
-            "curator": null,
-            "tier": "Prime",
-            "score": 8.38,
-            "tvlUsd": 12130342,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0x0d4a11d5eeaac28ec3f61d100daf4d40471f1852"
-          },
-          {
-            "name": "Uniswap V2 DAI/WETH",
-            "version": "v2",
-            "curator": null,
-            "tier": "Prime",
-            "score": 8.52,
-            "tvlUsd": 6354980,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0xa478c2975ab1ea89e8196811f51a7b7ade33eb11"
-          },
-          {
-            "name": "Uniswap V2 WBTC/WETH",
-            "version": "v2",
-            "curator": null,
-            "tier": "Prime",
-            "score": 8.39,
-            "tvlUsd": 6258003,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0xbb2b8038a1640196fbe3e38816f3e67cba72d940"
-          },
-          {
-            "name": "Uniswap V2 USDC/USDT",
-            "version": "v2",
-            "curator": null,
-            "tier": "Prime",
-            "score": 8.53,
-            "tvlUsd": 3019486,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0x3041cbd36888becc7bbcbc0045e3b1f144466f5f"
-          },
-          {
-            "name": "Uniswap V2 UNI/WETH",
-            "version": "v2",
-            "curator": null,
-            "tier": "Core",
-            "score": 7.8,
-            "tvlUsd": 2608536,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0xd3d2e2692501a5c9ca623199d38826e513033a17"
-          },
-          {
-            "name": "Uniswap V2 LINK/WETH",
-            "version": "v2",
-            "curator": null,
-            "tier": "Core",
-            "score": 7.9,
-            "tvlUsd": 1027268,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0xa2107fa5b38d9bbd2c461d6edf11b11a50f6b974"
-          },
-          {
-            "name": "Uniswap V2 DAI/USDC",
-            "version": "v2",
-            "curator": null,
-            "tier": "Prime",
-            "score": 8.67,
-            "tvlUsd": 855775,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0xae461ca67b15dc8dc81ce7615e0320da1a9ab8d5"
-          }
-        ]
-      },
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Philidor protocol",
+              "value": "uniswap"
+            },
+            {
+              "name": "Versions",
+              "value": "v2"
+            },
+            {
+              "name": "Vaults listed",
+              "value": "8"
+            },
+            {
+              "name": "Vaults live",
+              "value": "8"
+            },
+            {
+              "name": "Vaults shut down",
+              "value": "0"
+            },
+            {
+              "name": "Vaults rated",
+              "value": "8"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Vaults (8)",
+          "note": "Score is out of 10, as Philidor publishes it; the bar only shows its length.",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Vault",
+              "href": "url"
+            },
+            {
+              "key": "version",
+              "label": "Version"
+            },
+            {
+              "key": "curator",
+              "label": "Curator"
+            },
+            {
+              "key": "tier",
+              "label": "Tier"
+            },
+            {
+              "key": "score",
+              "label": "Score",
+              "format": "bar",
+              "max": 10
+            },
+            {
+              "key": "tvl",
+              "label": "TVL",
+              "format": "usd"
+            },
+            {
+              "key": "scored",
+              "label": "Scored"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Uniswap V2 USDC/WETH",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xb4e16d0168e52d35cacd2c6185b44281ec28c9dc",
+              "version": "v2",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.57,
+              "tvl": 16726340,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Uniswap V2 WETH/USDT",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x0d4a11d5eeaac28ec3f61d100daf4d40471f1852",
+              "version": "v2",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.38,
+              "tvl": 12102350,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Uniswap V2 DAI/WETH",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xa478c2975ab1ea89e8196811f51a7b7ade33eb11",
+              "version": "v2",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.52,
+              "tvl": 6337460,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Uniswap V2 WBTC/WETH",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xbb2b8038a1640196fbe3e38816f3e67cba72d940",
+              "version": "v2",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.39,
+              "tvl": 6272243,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Uniswap V2 USDC/USDT",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x3041cbd36888becc7bbcbc0045e3b1f144466f5f",
+              "version": "v2",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.53,
+              "tvl": 3019956,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Uniswap V2 UNI/WETH",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xd3d2e2692501a5c9ca623199d38826e513033a17",
+              "version": "v2",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.8,
+              "tvl": 2617176,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Uniswap V2 LINK/WETH",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xa2107fa5b38d9bbd2c461d6edf11b11a50f6b974",
+              "version": "v2",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.9,
+              "tvl": 1011578,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Uniswap V2 DAI/USDC",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xae461ca67b15dc8dc81ce7615e0320da1a9ab8d5",
+              "version": "v2",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.67,
+              "tvl": 855645,
+              "scored": "2026-12-01"
+            }
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-12-01T07:46:39.901Z"
+      "since": "2026-12-01T20:51:22.509Z"
     },
     "pigi": {
       "status": "none",

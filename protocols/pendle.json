@@ -38,28 +38,48 @@
       ],
       "url": "https://defipunkd.com/protocol/pendle",
       "note": "DeFiPunk’d files Pendle as Pendle (\"pendle\"). Grades cover the deployment on every chain it runs on, not Ethereum mainnet alone, and DeFiPunk’d publishes no date with them.",
-      "extra": {
-        "facts": [
-          {
-            "name": "Tier",
-            "value": "bronze · AI consensus on at least one dimension"
-          },
-          {
-            "name": "Upgradeability",
-            "value": "mixed"
-          },
-          {
-            "name": "Bug bounty",
-            "value": "https://immunefi.com/bug-bounty/pendle/information/"
-          },
-          {
-            "name": "Docs",
-            "value": "https://docs.pendle.finance/"
-          }
-        ]
-      },
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Tier",
+              "value": "bronze · AI consensus on at least one dimension"
+            },
+            {
+              "name": "Upgradeability",
+              "value": "mixed"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Links",
+          "columns": [
+            {
+              "key": "what",
+              "label": "Page",
+              "href": "url"
+            },
+            {
+              "key": "url",
+              "label": "Address"
+            }
+          ],
+          "rows": [
+            {
+              "what": "Bug bounty",
+              "url": "https://immunefi.com/bug-bounty/pendle/information/"
+            },
+            {
+              "what": "Docs",
+              "url": "https://docs.pendle.finance/"
+            }
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-11-24T15:57:55.457Z"
+      "since": "2026-12-01T20:51:22.509Z"
     },
     "defiscan": {
       "status": "none",
@@ -67,7 +87,7 @@
       "since": "2026-10-11T16:59:48.502Z"
     },
     "defiscoring": {
-      "value": "20 · red",
+      "value": "19 · red",
       "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security",
       "details": [
         {
@@ -77,8 +97,8 @@
         },
         {
           "name": "Liveness",
-          "value": "65",
-          "description": "tvl_change_7d_pct: -14.08"
+          "value": "64",
+          "description": "tvl_change_7d_pct: -14.44"
         },
         {
           "name": "Security",
@@ -89,23 +109,45 @@
       "updatedAt": "2026-12-01",
       "url": "https://defiscoring.com/protocols/pendle",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
-      "extra": {
-        "facts": [
-          {
-            "name": "Score",
-            "value": "20"
-          },
-          {
-            "name": "Band",
-            "value": "red"
-          }
-        ],
-        "text": [
-          "Not financial advice. DeFi Scoring outputs are research opinions, not audits and not investment guidance. See https://defiscoring.com/disclaimer/."
-        ]
-      },
+      "blocks": [
+        {
+          "type": "bars",
+          "title": "Score and pillars",
+          "scale": "Out of 100: the score and each pillar, as DeFi Scoring publishes them",
+          "max": 100,
+          "items": [
+            {
+              "label": "Score",
+              "value": 19,
+              "display": "19 · red"
+            },
+            {
+              "label": "Trust",
+              "value": 0,
+              "display": "0"
+            },
+            {
+              "label": "Liveness",
+              "value": 64,
+              "display": "64"
+            },
+            {
+              "label": "Security",
+              "value": 0,
+              "display": "0 · real: false"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Disclaimer",
+          "paragraphs": [
+            "Not financial advice. DeFi Scoring outputs are research opinions, not audits and not investment guidance. See https://defiscoring.com/disclaimer/."
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-12-01T07:46:39.901Z"
+      "since": "2026-12-01T20:51:22.509Z"
     },
     "philidor": {
       "status": "none",

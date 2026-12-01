@@ -38,36 +38,56 @@
       ],
       "url": "https://defipunkd.com/protocol/balancer-v3",
       "note": "DeFiPunk’d files Balancer v3 as Balancer V3 (\"balancer-v3\"). Grades cover the deployment on every chain it runs on, not Ethereum mainnet alone, and DeFiPunk’d publishes no date with them.",
-      "extra": {
-        "facts": [
-          {
-            "name": "Tier",
-            "value": "bronze · AI consensus on at least one dimension"
-          },
-          {
-            "name": "Category",
-            "value": "Dexs"
-          },
-          {
-            "name": "Upgradeability",
-            "value": "unknown"
-          },
-          {
-            "name": "Bug bounty",
-            "value": "https://immunefi.com/bug-bounty/balancer/information/"
-          },
-          {
-            "name": "Governance forum",
-            "value": "https://forum.balancer.fi/"
-          },
-          {
-            "name": "Docs",
-            "value": "https://docs.balancer.fi/"
-          }
-        ]
-      },
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Tier",
+              "value": "bronze · AI consensus on at least one dimension"
+            },
+            {
+              "name": "Category",
+              "value": "Dexs"
+            },
+            {
+              "name": "Upgradeability",
+              "value": "unknown"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Links",
+          "columns": [
+            {
+              "key": "what",
+              "label": "Page",
+              "href": "url"
+            },
+            {
+              "key": "url",
+              "label": "Address"
+            }
+          ],
+          "rows": [
+            {
+              "what": "Bug bounty",
+              "url": "https://immunefi.com/bug-bounty/balancer/information/"
+            },
+            {
+              "what": "Governance forum",
+              "url": "https://forum.balancer.fi/"
+            },
+            {
+              "what": "Docs",
+              "url": "https://docs.balancer.fi/"
+            }
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-11-24T15:57:55.457Z"
+      "since": "2026-12-01T20:51:22.509Z"
     },
     "defiscan": {
       "status": "none",
@@ -86,7 +106,7 @@
         {
           "name": "Liveness",
           "value": "25",
-          "description": "tvl_change_7d_pct: -50.49"
+          "description": "tvl_change_7d_pct: -50.48"
         },
         {
           "name": "Security",
@@ -97,23 +117,45 @@
       "updatedAt": "2026-12-01",
       "url": "https://defiscoring.com/protocols/balancer-v3",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
-      "extra": {
-        "facts": [
-          {
-            "name": "Score",
-            "value": "8"
-          },
-          {
-            "name": "Band",
-            "value": "red"
-          }
-        ],
-        "text": [
-          "Not financial advice. DeFi Scoring outputs are research opinions, not audits and not investment guidance. See https://defiscoring.com/disclaimer/."
-        ]
-      },
+      "blocks": [
+        {
+          "type": "bars",
+          "title": "Score and pillars",
+          "scale": "Out of 100: the score and each pillar, as DeFi Scoring publishes them",
+          "max": 100,
+          "items": [
+            {
+              "label": "Score",
+              "value": 8,
+              "display": "8 · red"
+            },
+            {
+              "label": "Trust",
+              "value": 0,
+              "display": "0"
+            },
+            {
+              "label": "Liveness",
+              "value": 25,
+              "display": "25"
+            },
+            {
+              "label": "Security",
+              "value": 0,
+              "display": "0 · real: false"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Disclaimer",
+          "paragraphs": [
+            "Not financial advice. DeFi Scoring outputs are research opinions, not audits and not investment guidance. See https://defiscoring.com/disclaimer/."
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-12-01T07:46:39.901Z"
+      "since": "2026-12-01T20:51:22.509Z"
     },
     "philidor": {
       "status": "none",

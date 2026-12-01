@@ -38,36 +38,56 @@
       ],
       "url": "https://defipunkd.com/protocol/rocket-pool",
       "note": "DeFiPunk’d files Rocket Pool as Rocket Pool (\"rocket-pool\"). Grades cover the deployment on every chain it runs on, not Ethereum mainnet alone, and DeFiPunk’d publishes no date with them.",
-      "extra": {
-        "facts": [
-          {
-            "name": "Tier",
-            "value": "gold · Strong AI consensus on all dimensions"
-          },
-          {
-            "name": "Category",
-            "value": "Liquid Staking"
-          },
-          {
-            "name": "Upgradeability",
-            "value": "mixed"
-          },
-          {
-            "name": "Bug bounty",
-            "value": "https://immunefi.com/bug-bounty/rocketpool/information/"
-          },
-          {
-            "name": "Governance forum",
-            "value": "https://dao.rocketpool.net"
-          },
-          {
-            "name": "Docs",
-            "value": "https://docs.rocketpool.net"
-          }
-        ]
-      },
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Tier",
+              "value": "gold · Strong AI consensus on all dimensions"
+            },
+            {
+              "name": "Category",
+              "value": "Liquid Staking"
+            },
+            {
+              "name": "Upgradeability",
+              "value": "mixed"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Links",
+          "columns": [
+            {
+              "key": "what",
+              "label": "Page",
+              "href": "url"
+            },
+            {
+              "key": "url",
+              "label": "Address"
+            }
+          ],
+          "rows": [
+            {
+              "what": "Bug bounty",
+              "url": "https://immunefi.com/bug-bounty/rocketpool/information/"
+            },
+            {
+              "what": "Governance forum",
+              "url": "https://dao.rocketpool.net"
+            },
+            {
+              "what": "Docs",
+              "url": "https://docs.rocketpool.net"
+            }
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-10-17T20:20:41.256Z"
+      "since": "2026-12-01T20:51:22.509Z"
     },
     "defiscan": {
       "status": "none",

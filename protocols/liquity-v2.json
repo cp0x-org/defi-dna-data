@@ -42,60 +42,387 @@
         {
           "name": "Verified coverage",
           "value": "100%"
-        },
-        {
-          "name": "BorrowerOperations (wstETH branch)",
-          "value": "$105.6M reachable",
-          "description": "Immutable — Immutable protocol contract that mediates all borrower interactions for the wstETH branch. Authorized to move collateral, mint BOLD interest, manage trove ordering, and trigger branch shutdown. This is an internal contract-level access restriction, not a human-controlled permission -- no external entity can invoke these functions except through the BorrowerOperations contract logic itself."
-        },
-        {
-          "name": "TroveManager (wstETH branch)",
-          "value": "$69.7M reachable",
-          "description": "Immutable — Immutable protocol contract responsible for liquidations and redemptions in the wstETH branch. Can move collateral to the DefaultPool during redistribution liquidations, update debt accounting, set the branch shutdown flag, and remove troves from SortedTroves. All calls originate from protocol logic (liquidation and redemption transactions), not from an external admin."
-        },
-        {
-          "name": "StabilityPool (wstETH branch)",
-          "value": "$69.7M reachable",
-          "description": "Immutable — Immutable protocol contract that holds BOLD deposits used to absorb liquidations in the wstETH branch. Authorized to transfer collateral from ActivePool and trigger interest minting. These permissions exist purely for internal protocol coordination between the pool contracts."
-        },
-        {
-          "name": "DefaultPool (wstETH branch)",
-          "value": "$69.7M reachable",
-          "description": "Immutable — Immutable protocol contract that receives redistributed collateral from liquidations in the wstETH branch. Authorized to send collateral to the ActivePool. This is an internal bookkeeping contract with no external admin control."
-        },
-        {
-          "name": "ActivePool",
-          "value": "$69.7M reachable",
-          "description": "Immutable"
         }
       ],
       "updatedAt": "2026-04-15",
       "url": "https://www.defiscan.info/protocol/liquity-v2",
       "note": "Review covers Ethereum. The headline and the findings are the ones DeFiScan’s own page derives from this review, under its rules and in its words. DeFiScan’s review date is 2026-04-15; the compiled JSON was rebuilt on 2026-09-30.",
-      "extra": {
-        "findings": [
-          {
-            "title": "Fully immutable protocol",
-            "severity": "positive",
-            "category": null,
-            "description": "All admin controls resolve to immutable contracts or revoked addresses. No admin can modify protocol behavior after deployment."
-          },
-          {
-            "title": "$37.1M TVS",
-            "severity": "info",
-            "category": null,
-            "description": "Total Value Secured by the protocol, consisting of $37.1M in protocol token market cap."
-          },
-          {
-            "title": "3 external vendors",
-            "severity": "warning",
-            "category": null,
-            "description": "The protocol depends on 5 external contracts from 3 vendors, introducing third-party risk. A failure or compromise in any dependency could affect protocol operations."
-          }
-        ]
-      },
+      "blocks": [
+        {
+          "type": "findings",
+          "items": [
+            {
+              "title": "Fully immutable protocol",
+              "severity": "positive",
+              "category": null,
+              "description": "All admin controls resolve to immutable contracts or revoked addresses. No admin can modify protocol behavior after deployment."
+            },
+            {
+              "title": "$37.1M TVS",
+              "severity": "info",
+              "category": null,
+              "description": "Total Value Secured by the protocol, consisting of $37.1M in protocol token market cap."
+            },
+            {
+              "title": "3 external vendors",
+              "severity": "warning",
+              "category": null,
+              "description": "The protocol depends on 5 external contracts from 3 vendors, introducing third-party risk. A failure or compromise in any dependency could affect protocol operations."
+            }
+          ]
+        },
+        {
+          "type": "facts",
+          "title": "Governance",
+          "items": [
+            {
+              "name": "Framework",
+              "value": "Custom"
+            },
+            {
+              "name": "Vote execution",
+              "value": "onchain"
+            },
+            {
+              "name": "Voting unit",
+              "value": "LQTY"
+            },
+            {
+              "name": "Proposal requirements",
+              "value": "0.01% voting power + 100 BOLD fee"
+            },
+            {
+              "name": "Proposal period",
+              "value": "7 days"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Voting process",
+          "paragraphs": [
+            "Proposals direct BOLD rewards to initiative addresses. Weekly epochs split into 6-day vote/veto + 1-day veto-only; initiatives need 2% of votes."
+          ]
+        },
+        {
+          "type": "bars",
+          "title": "Funds held by contracts",
+          "scale": "USD held by each contract in DeFiScan’s funds list",
+          "items": [
+            {
+              "label": "ActivePool (wstETH)",
+              "value": 60493714.107499234,
+              "display": "$60.5M"
+            },
+            {
+              "label": "ActivePool (WETH)",
+              "value": 28955375.854009833,
+              "display": "$29.0M"
+            },
+            {
+              "label": "ActivePool (rETH)",
+              "value": 18044894.922498256,
+              "display": "$18.0M"
+            },
+            {
+              "label": "StabilityPool (wstETH)",
+              "value": 9177855.49817413,
+              "display": "$9.2M"
+            },
+            {
+              "label": "StabilityPool (WETH)",
+              "value": 6939794.571573349,
+              "display": "$6.9M"
+            },
+            {
+              "label": "StabilityPool (rETH)",
+              "value": 4272493.452880647,
+              "display": "$4.3M"
+            }
+          ]
+        },
+        {
+          "type": "bars",
+          "title": "Token supply value",
+          "scale": "USD value of each token’s supply, from DeFiScan’s funds list",
+          "items": [
+            {
+              "label": "BOLD Stablecoin",
+              "value": 37099920.12939459,
+              "display": "$37.1M"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Admins",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Admin"
+            },
+            {
+              "key": "type",
+              "label": "Type"
+            },
+            {
+              "key": "governance",
+              "label": "Governance"
+            },
+            {
+              "key": "capital",
+              "label": "Reachable capital",
+              "format": "usd"
+            },
+            {
+              "key": "tokens",
+              "label": "Reachable token value",
+              "format": "usd"
+            },
+            {
+              "key": "about",
+              "label": "About"
+            }
+          ],
+          "rows": [
+            {
+              "name": "TroveManager",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 35895170.425583184,
+              "tokens": 37099920.12939459,
+              "about": null
+            },
+            {
+              "name": "BorrowerOperations (wstETH branch)",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 105566740.03125656,
+              "tokens": 37099920.12939459,
+              "about": "Immutable protocol contract that mediates all borrower interactions for the wstETH branch. Authorized to move collateral, mint BOLD interest, manage trove ordering, and trigger branch shutdown. This…"
+            },
+            {
+              "name": "TroveManager (wstETH branch)",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 69671569.60567337,
+              "tokens": 37099920.12939459,
+              "about": "Immutable protocol contract responsible for liquidations and redemptions in the wstETH branch. Can move collateral to the DefaultPool during redistribution liquidations, update debt accounting, set t…"
+            },
+            {
+              "name": "StabilityPool (wstETH branch)",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 69671569.60567337,
+              "tokens": 37099920.12939459,
+              "about": "Immutable protocol contract that holds BOLD deposits used to absorb liquidations in the wstETH branch. Authorized to transfer collateral from ActivePool and trigger interest minting. These permission…"
+            },
+            {
+              "name": "DefaultPool (wstETH branch)",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 69671569.60567337,
+              "tokens": 37099920.12939459,
+              "about": "Immutable protocol contract that receives redistributed collateral from liquidations in the wstETH branch. Authorized to send collateral to the ActivePool. This is an internal bookkeeping contract wi…"
+            },
+            {
+              "name": "BorrowerOperations (rETH branch)",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 58212558.80096208,
+              "tokens": 37099920.12939459,
+              "about": "Immutable protocol contract that mediates all borrower interactions for the rETH branch. Authorized to manage trove ordering in SortedTroves (insert, remove, reInsert, batch operations). No external…"
+            },
+            {
+              "name": "TroveManager (rETH branch)",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 22317388.375378903,
+              "tokens": 37099920.12939459,
+              "about": "Immutable protocol contract responsible for liquidations and redemptions in the rETH branch. Can remove troves from SortedTroves and manage batch operations. Controls access to $22.32M in reachable c…"
+            },
+            {
+              "name": "StabilityPool",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 22317388.375378903,
+              "tokens": 37099920.12939459,
+              "about": null
+            },
+            {
+              "name": "DefaultPool",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 22317388.375378903,
+              "tokens": 37099920.12939459,
+              "about": null
+            },
+            {
+              "name": "BorrowerOperations",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 35895170.425583184,
+              "tokens": 37099920.12939459,
+              "about": null
+            },
+            {
+              "name": "StabilityPool",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 35895170.425583184,
+              "tokens": 37099920.12939459,
+              "about": null
+            },
+            {
+              "name": "DefaultPool",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 28955375.854009833,
+              "tokens": 0,
+              "about": null
+            },
+            {
+              "name": "ActivePool (rETH branch)",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 22317388.375378903,
+              "tokens": 37099920.12939459,
+              "about": "Immutable protocol contract holding rETH collateral deposited by borrowers. Authorized to send collateral to the DefaultPool and trigger BOLD reward distributions to the StabilityPool. Controls $18.0…"
+            },
+            {
+              "name": "ActivePool",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 28955375.854009833,
+              "tokens": 0,
+              "about": null
+            },
+            {
+              "name": "ActivePool",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 69671569.60567337,
+              "tokens": 37099920.12939459,
+              "about": null
+            },
+            {
+              "name": "eth:0x0000000000000000000000000000000000000000",
+              "type": "Revoked",
+              "governance": null,
+              "capital": 0,
+              "tokens": 37099920.12939459,
+              "about": null
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Audits",
+          "columns": [
+            {
+              "key": "author",
+              "label": "Auditor",
+              "href": "url"
+            },
+            {
+              "key": "date",
+              "label": "Date"
+            },
+            {
+              "key": "scope",
+              "label": "Scope"
+            }
+          ],
+          "rows": [
+            {
+              "author": "Dedaub",
+              "url": "https://dedaub.com/audits/liquity/liquity-v2-aug-28-2024/",
+              "date": "2024-08-28",
+              "scope": "Core Protocol (1st audit)"
+            },
+            {
+              "author": "Dedaub",
+              "url": "https://dedaub.com/audits/liquity/liquity-v2-governance-1st-audit-aug-12-2024/",
+              "date": "2024-08-12",
+              "scope": "Governance (1st audit)"
+            },
+            {
+              "author": "Recon",
+              "url": "https://github.com/GalloDaSballo/bold-review",
+              "date": "2024-10",
+              "scope": "Core Protocol security review"
+            },
+            {
+              "author": "Dedaub",
+              "url": "https://dedaub.com/audits/liquity/liquity-v2-second-audit-nov-11-2024/",
+              "date": "2024-11-11",
+              "scope": "Core Protocol (2nd audit)"
+            },
+            {
+              "author": "Dedaub",
+              "url": "https://dedaub.com/audits/liquity/liquity-v2-governance-2nd-audit-nov-11-2024/",
+              "date": "2024-11-11",
+              "scope": "Governance (2nd audit)"
+            },
+            {
+              "author": "Certora",
+              "url": "https://certora.cdn.prismic.io/certora/Z1tLJJbqstJ98b8J_LiquityVerificationReport.pdf",
+              "date": "2024-12",
+              "scope": "Formal verification"
+            },
+            {
+              "author": "Coinspect",
+              "url": "https://www.coinspect.com/doc/Coinspect%20-%20Smart%20Contract%20Audit%20-%20Liquity%20-%20Bold%20-%20v241231.pdf",
+              "date": "2024-12-31",
+              "scope": "Bold core smart contracts"
+            },
+            {
+              "author": "Dedaub",
+              "url": "https://dedaub.com/audits/liquity/liquity-v2-governance-3rd-audit-dec-22-2024/",
+              "date": "2024-12-22",
+              "scope": "Governance (3rd audit)"
+            },
+            {
+              "author": "ChainSecurity",
+              "url": "https://www.chainsecurity.com/reports/Liquity/ChainSecurity_Liquity_Bold_Audit.pdf",
+              "date": "2025-01",
+              "scope": "Bold smart contracts"
+            },
+            {
+              "author": "ChainSecurity",
+              "url": "https://www.chainsecurity.com/reports/Liquity/ChainSecurity_Liquity_LiquityV2Governance_Audit.pdf",
+              "date": "2025-01",
+              "scope": "Governance smart contracts"
+            },
+            {
+              "author": "Coinspect",
+              "url": "https://www.coinspect.com/doc/Coinspect%20-%20Smart%20Contract%20Audit%20-%20Liquity%20-%20Bold%20Governance%20-%20v250120.pdf",
+              "date": "2025-01-20",
+              "scope": "Bold governance smart contracts"
+            },
+            {
+              "author": "Cantina",
+              "url": "https://cantina.xyz/portfolio/fca4f98a-7d24-49f1-9a3b-80e5e65b2b30",
+              "date": "2025-04",
+              "scope": "Competition (Mar–Apr 2025)"
+            },
+            {
+              "author": "Dedaub",
+              "url": "https://dedaub.com/audits/liquity/liquity-v2-cantina-fixes-review-may-13-2025/",
+              "date": "2025-05-13",
+              "scope": "Cantina fixes review"
+            },
+            {
+              "author": "Cantina",
+              "url": "https://cantina.xyz/bounties/7aa23a2b-7e8b-4b88-a9bb-713dc102a11a",
+              "date": "2025",
+              "scope": "Bug Bounty Program"
+            }
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-11-18T23:25:44.696Z"
+      "since": "2026-12-01T20:51:22.509Z"
     },
     "defiscoring": {
       "value": "43 · red",
@@ -109,7 +436,7 @@
         {
           "name": "Liveness",
           "value": "75",
-          "description": "tvl_change_7d_pct: 1.36"
+          "description": "tvl_change_7d_pct: 1.25"
         },
         {
           "name": "Security",
@@ -120,23 +447,45 @@
       "updatedAt": "2026-12-01",
       "url": "https://defiscoring.com/protocols/liquity-v2",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
-      "extra": {
-        "facts": [
-          {
-            "name": "Score",
-            "value": "43"
-          },
-          {
-            "name": "Band",
-            "value": "red"
-          }
-        ],
-        "text": [
-          "Not financial advice. DeFi Scoring outputs are research opinions, not audits and not investment guidance. See https://defiscoring.com/disclaimer/."
-        ]
-      },
+      "blocks": [
+        {
+          "type": "bars",
+          "title": "Score and pillars",
+          "scale": "Out of 100: the score and each pillar, as DeFi Scoring publishes them",
+          "max": 100,
+          "items": [
+            {
+              "label": "Score",
+              "value": 43,
+              "display": "43 · red"
+            },
+            {
+              "label": "Trust",
+              "value": 50,
+              "display": "50"
+            },
+            {
+              "label": "Liveness",
+              "value": 75,
+              "display": "75"
+            },
+            {
+              "label": "Security",
+              "value": 0,
+              "display": "0 · real: false"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Disclaimer",
+          "paragraphs": [
+            "Not financial advice. DeFi Scoring outputs are research opinions, not audits and not investment guidance. See https://defiscoring.com/disclaimer/."
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-12-01T07:46:39.901Z"
+      "since": "2026-12-01T20:51:22.509Z"
     },
     "philidor": {
       "status": "none",
@@ -166,25 +515,63 @@
       "updatedAt": "2026-12-01",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: liquity-v2-protocol. Vault score counts Ethereum vaults only.",
-      "extra": {
-        "vaults": [
-          {
-            "name": "Liquity V2 - ETH Stability Pool",
-            "version": "Liquity V2",
-            "curator": null,
-            "tier": "B",
-            "score": 73.6,
-            "tvlUsd": 8079378,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/42"
-          }
-        ],
-        "text": [
-          "score = 0.6 × the protocol node's own rating + 0.4 × the TVL-weighted mean (weight = tvl_30d_ma share) of the latest published score of every rated vault that deposits into it; with no rated vault the node rating stands alone (applied.k1 = 1). The band is read straight off the thresholds, without the dwell rule that smooths vault bands, so it can move on any day. A vault that deposits into more than one protocol node (every Morpho vault: the framework and the Blue instance) counts toward each. Vault scores are the published ones — their caps were computed against the node rating as of their own date, so after a node re-rate the two terms agree again at the next nightly. chain_id narrows the vault set only."
-        ]
-      },
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Vaults (1)",
+          "note": "Score is out of 100, as pigi publishes it; the bar only shows its length.",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Vault",
+              "href": "url"
+            },
+            {
+              "key": "protocol",
+              "label": "Protocol"
+            },
+            {
+              "key": "band",
+              "label": "Band"
+            },
+            {
+              "key": "score",
+              "label": "Score",
+              "format": "bar",
+              "max": 100
+            },
+            {
+              "key": "tvl",
+              "label": "TVL",
+              "format": "usd"
+            },
+            {
+              "key": "scored",
+              "label": "Scored"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Liquity V2 - ETH Stability Pool",
+              "url": "https://app.pigi.finance/vault/42",
+              "protocol": "Liquity V2",
+              "band": "B",
+              "score": 73.6,
+              "tvl": 8079378,
+              "scored": "2026-12-01"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "pigi’s formula",
+          "paragraphs": [
+            "score = 0.6 × the protocol node's own rating + 0.4 × the TVL-weighted mean (weight = tvl_30d_ma share) of the latest published score of every rated vault that deposits into it; with no rated vault the node rating stands alone (applied.k1 = 1). The band is read straight off the thresholds, without the dwell rule that smooths vault bands, so it can move on any day. A vault that deposits into more than one protocol node (every Morpho vault: the framework and the Blue instance) counts toward each. Vault scores are the published ones — their caps were computed against the node rating as of their own date, so after a node re-rate the two terms agree again at the next nightly. chain_id narrows the vault set only."
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-12-01T07:46:39.901Z"
+      "since": "2026-12-01T20:51:22.509Z"
     }
   }
 }

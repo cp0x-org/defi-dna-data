@@ -38,36 +38,56 @@
       ],
       "url": "https://defipunkd.com/protocol/lido",
       "note": "DeFiPunk’d files Lido as Lido (\"lido\"). Grades cover the deployment on every chain it runs on, not Ethereum mainnet alone, and DeFiPunk’d publishes no date with them.",
-      "extra": {
-        "facts": [
-          {
-            "name": "Tier",
-            "value": "silver · Weak AI consensus on all dimensions"
-          },
-          {
-            "name": "Category",
-            "value": "Liquid Staking"
-          },
-          {
-            "name": "Upgradeability",
-            "value": "upgradeable"
-          },
-          {
-            "name": "Bug bounty",
-            "value": "https://immunefi.com/bounty/lido/"
-          },
-          {
-            "name": "Governance forum",
-            "value": "https://research.lido.fi/"
-          },
-          {
-            "name": "Docs",
-            "value": "https://docs.lido.fi/"
-          }
-        ]
-      },
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Tier",
+              "value": "silver · Weak AI consensus on all dimensions"
+            },
+            {
+              "name": "Category",
+              "value": "Liquid Staking"
+            },
+            {
+              "name": "Upgradeability",
+              "value": "upgradeable"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Links",
+          "columns": [
+            {
+              "key": "what",
+              "label": "Page",
+              "href": "url"
+            },
+            {
+              "key": "url",
+              "label": "Address"
+            }
+          ],
+          "rows": [
+            {
+              "what": "Bug bounty",
+              "url": "https://immunefi.com/bounty/lido/"
+            },
+            {
+              "what": "Governance forum",
+              "url": "https://research.lido.fi/"
+            },
+            {
+              "what": "Docs",
+              "url": "https://docs.lido.fi/"
+            }
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-11-24T15:57:55.457Z"
+      "since": "2026-12-01T20:51:22.509Z"
     },
     "defiscan": {
       "value": "5 multisigs with permissioned access · 1 external vendor",
@@ -100,66 +120,778 @@
         {
           "name": "Verified coverage",
           "value": "100%"
-        },
-        {
-          "name": "Lido DAO Agent",
-          "value": "$115.5M reachable",
-          "description": "governance · Contract — The primary governance executor for the Lido DAO. Holds DEFAULT_ADMIN_ROLE on most protocol contracts and can upgrade proxies, manage staking modules, configure oracle parameters, and grant/revoke roles across the entire system. Controls $115.42M in direct capital exposure across 17 contracts. All actions flow through the Voting contract, which is gated by the DualGovernance module."
-        },
-        {
-          "name": "TokenManager",
-          "value": "$115.4M reachable",
-          "description": "Upgradeable — Aragon TokenManager app that manages the LDO governance token. Can mint and destroy LDO tokens, change the token controller, and enable/disable token transfers. Controls $701.56 in direct capital through the LDO token and Voting contract."
-        },
-        {
-          "name": "Lido DAO Voting",
-          "value": "$115.4M reachable",
-          "description": "Contract — Aragon Voting contract where LDO token holders create and vote on proposals. Can grant, revoke, and manage permissions on the ACL contract, controlling role assignments across the entire DAO infrastructure including the Agent, Finance, and TokenManager apps."
-        },
-        {
-          "name": "Executor",
-          "value": "$115.4M reachable",
-          "description": "Immutable — Immutable execution contract that forwards governance calls from the EmergencyProtectedTimelock to the Lido DAO Agent and DualGovernance configuration. Can configure governance parameters including submission delays, scheduling delays, and governance state transitions."
-        },
-        {
-          "name": "Finance",
-          "value": "$115.4M reachable",
-          "description": "Upgradeable — Aragon Finance app that can transfer tokens from the Lido DAO Agent treasury. Gated by ACL permissions managed through the DAO Voting contract."
         }
       ],
       "updatedAt": "2026-04-28",
       "url": "https://www.defiscan.info/protocol/lido",
       "note": "Review covers Ethereum. The headline and the findings are the ones DeFiScan’s own page derives from this review, under its rules and in its words. DeFiScan’s review date is 2026-04-28; the compiled JSON was rebuilt on 2026-09-30.",
-      "extra": {
-        "findings": [
-          {
-            "title": "5 multisigs with permissioned access",
-            "severity": "warning",
-            "category": null,
-            "description": "Multisig wallets provide distributed control but still require trust in a known group of signers. Emergency Activation 4/7 Multisig, Emergency Execution 5/7 Multisig, Reseal Committee 5/6 Multisig, Community Staking 4/6 Multisig, 3/6 50% GnosisSafe."
-          },
-          {
-            "title": "$26.78B TVS",
-            "severity": "info",
-            "category": null,
-            "description": "Total Value Secured by the protocol: $115.5M in TVL (funds locked in protocol contracts) and $26.66B in protocol token market cap."
-          },
-          {
-            "title": "1 external vendor",
-            "severity": "warning",
-            "category": null,
-            "description": "The protocol depends on 1 external contract from 1 vendor, introducing third-party risk. A failure or compromise in any dependency could affect protocol operations."
-          },
-          {
-            "title": "8 out of 90 functions with potential impact on funds have mitigations",
-            "severity": "info",
-            "category": null,
-            "description": "Taking into account only functions which can impact funds. Mitigations include value range limits and additional safeguards."
-          }
-        ]
-      },
+      "blocks": [
+        {
+          "type": "findings",
+          "items": [
+            {
+              "title": "5 multisigs with permissioned access",
+              "severity": "warning",
+              "category": null,
+              "description": "Multisig wallets provide distributed control but still require trust in a known group of signers. Emergency Activation 4/7 Multisig, Emergency Execution 5/7 Multisig, Reseal Committee 5/6 Multisig, Community Staking 4/6 Multisig, 3/6 50% GnosisSafe."
+            },
+            {
+              "title": "$26.78B TVS",
+              "severity": "info",
+              "category": null,
+              "description": "Total Value Secured by the protocol: $115.5M in TVL (funds locked in protocol contracts) and $26.66B in protocol token market cap."
+            },
+            {
+              "title": "1 external vendor",
+              "severity": "warning",
+              "category": null,
+              "description": "The protocol depends on 1 external contract from 1 vendor, introducing third-party risk. A failure or compromise in any dependency could affect protocol operations."
+            },
+            {
+              "title": "8 out of 90 functions with potential impact on funds have mitigations",
+              "severity": "info",
+              "category": null,
+              "description": "Taking into account only functions which can impact funds. Mitigations include value range limits and additional safeguards."
+            }
+          ]
+        },
+        {
+          "type": "facts",
+          "title": "Governance",
+          "items": [
+            {
+              "name": "Framework",
+              "value": "Aragon"
+            },
+            {
+              "name": "Vote execution",
+              "value": "onchain"
+            },
+            {
+              "name": "Voting unit",
+              "value": "LDO"
+            },
+            {
+              "name": "Proposal requirements",
+              "value": "LDO holders"
+            },
+            {
+              "name": "Proposal period",
+              "value": "5 days"
+            },
+            {
+              "name": "Execution delay",
+              "value": "3 days"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Voting process",
+          "paragraphs": [
+            "5d vote (3d main + 2d objection), then 3d+1d Dual Governance timelock. stETH holders can extend delay up to 45 days or trigger the rage quit stage."
+          ]
+        },
+        {
+          "type": "bars",
+          "title": "Funds held by contracts",
+          "scale": "USD held by each contract in DeFiScan’s funds list",
+          "items": [
+            {
+              "label": "WithdrawalQueueERC721 (stETH)",
+              "value": 81747527.20479226,
+              "display": "$81.7M"
+            },
+            {
+              "label": "WithdrawalQueueERC721 (stETH) · positions",
+              "value": 33671872.60142178,
+              "display": "$33.7M"
+            },
+            {
+              "label": "Lido stETH Token (ETH Buffer)",
+              "value": 121922.66379927797,
+              "display": "$122K"
+            },
+            {
+              "label": "Lido DAO Token (LDO)",
+              "value": 701.5571226852041,
+              "display": "$702"
+            },
+            {
+              "label": "Lido DAO Token (LDO) · positions",
+              "value": 0.0028712630407482804,
+              "display": "$0"
+            }
+          ]
+        },
+        {
+          "type": "bars",
+          "title": "Token supply value",
+          "scale": "USD value of each token’s supply, from DeFiScan’s funds list",
+          "items": [
+            {
+              "label": "Lido stETH Token (ETH Buffer)",
+              "value": 26662225806.75875,
+              "display": "$26.66B"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Admins",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Admin"
+            },
+            {
+              "key": "type",
+              "label": "Type"
+            },
+            {
+              "key": "governance",
+              "label": "Governance"
+            },
+            {
+              "key": "capital",
+              "label": "Reachable capital",
+              "format": "usd"
+            },
+            {
+              "key": "tokens",
+              "label": "Reachable token value",
+              "format": "usd"
+            },
+            {
+              "key": "about",
+              "label": "About"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Lido DAO Agent",
+              "type": "Contract",
+              "governance": "Yes",
+              "capital": 115541322.4700215,
+              "tokens": 26662225806.75875,
+              "about": "The primary governance executor for the Lido DAO. Holds DEFAULT_ADMIN_ROLE on most protocol contracts and can upgrade proxies, manage staking modules, configure oracle parameters, and grant/revoke ro…"
+            },
+            {
+              "name": "Deposit Guardian EOA (0x5fd0...9F1)",
+              "type": "EOA",
+              "governance": null,
+              "capital": 0,
+              "tokens": 0,
+              "about": "One of six Deposit Security Module guardians. Can pause deposits, authorize deposit transactions via quorum signatures, and unvet node operator signing keys."
+            },
+            {
+              "name": "Deposit Guardian EOA (0x7912...AaF)",
+              "type": "EOA",
+              "governance": null,
+              "capital": 0,
+              "tokens": 0,
+              "about": "One of six Deposit Security Module guardians. Can pause deposits, authorize deposit transactions via quorum signatures, and unvet node operator signing keys."
+            },
+            {
+              "name": "Deposit Guardian EOA (0x6d22...389)",
+              "type": "EOA",
+              "governance": null,
+              "capital": 0,
+              "tokens": 0,
+              "about": "One of six Deposit Security Module guardians. Can pause deposits, authorize deposit transactions via quorum signatures, and unvet node operator signing keys."
+            },
+            {
+              "name": "Deposit Guardian EOA (0xf82D...d43)",
+              "type": "EOA",
+              "governance": null,
+              "capital": 0,
+              "tokens": 0,
+              "about": "One of six Deposit Security Module guardians. Can pause deposits, authorize deposit transactions via quorum signatures, and unvet node operator signing keys."
+            },
+            {
+              "name": "Deposit Guardian EOA (0xa56b...7d8)",
+              "type": "EOA",
+              "governance": null,
+              "capital": 0,
+              "tokens": 0,
+              "about": "One of six Deposit Security Module guardians. Can pause deposits, authorize deposit transactions via quorum signatures, and unvet node operator signing keys."
+            },
+            {
+              "name": "Unknown EOA",
+              "type": "EOA",
+              "governance": null,
+              "capital": 0,
+              "tokens": 0,
+              "about": null
+            },
+            {
+              "name": "Lido DAO Voting",
+              "type": "Contract",
+              "governance": null,
+              "capital": 115419399.80622223,
+              "tokens": 0,
+              "about": "Aragon Voting contract where LDO token holders create and vote on proposals. Can grant, revoke, and manage permissions on the ACL contract, controlling role assignments across the entire DAO infrastr…"
+            },
+            {
+              "name": "Executor",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 115419399.80622223,
+              "tokens": 0,
+              "about": "Immutable execution contract that forwards governance calls from the EmergencyProtectedTimelock to the Lido DAO Agent and DualGovernance configuration. Can configure governance parameters including s…"
+            },
+            {
+              "name": "Finance",
+              "type": "Upgradeable",
+              "governance": null,
+              "capital": 115419399.80622223,
+              "tokens": 0,
+              "about": "Aragon Finance app that can transfer tokens from the Lido DAO Agent treasury. Gated by ACL permissions managed through the DAO Voting contract."
+            },
+            {
+              "name": "DelegationContract",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 0,
+              "tokens": 0,
+              "about": null
+            },
+            {
+              "name": "DelegationContract",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 0,
+              "tokens": 0,
+              "about": null
+            },
+            {
+              "name": "DelegationContract",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 0,
+              "tokens": 0,
+              "about": null
+            },
+            {
+              "name": "DelegationContract",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 0,
+              "tokens": 0,
+              "about": null
+            },
+            {
+              "name": "DelegationContract",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 0,
+              "tokens": 0,
+              "about": null
+            },
+            {
+              "name": "DelegationContract",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 0,
+              "tokens": 0,
+              "about": null
+            },
+            {
+              "name": "DelegationContract",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 0,
+              "tokens": 0,
+              "about": null
+            },
+            {
+              "name": "DelegationContract",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 0,
+              "tokens": 0,
+              "about": null
+            },
+            {
+              "name": "DelegationContract",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 0,
+              "tokens": 0,
+              "about": null
+            },
+            {
+              "name": "TokenManager",
+              "type": "Upgradeable",
+              "governance": null,
+              "capital": 115420101.36621617,
+              "tokens": 0,
+              "about": "Aragon TokenManager app that manages the LDO governance token. Can mint and destroy LDO tokens, change the token controller, and enable/disable token transfers. Controls $701.56 in direct capital thr…"
+            },
+            {
+              "name": "EmergencyProtectedTimelock",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 115419399.80622223,
+              "tokens": 0,
+              "about": "Timelock contract that gates all governance executions from DualGovernance. Executes proposals through the Executor contract after the required delay. Can transfer and renounce ownership of the Execu…"
+            },
+            {
+              "name": "DualGovernance",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 115419399.80622223,
+              "tokens": 0,
+              "about": "Governance module that gives stETH holders veto power over DAO proposals. Submits proposals to and schedules execution on the EmergencyProtectedTimelock. Can cancel all non-executed proposals if the…"
+            },
+            {
+              "name": "Emergency Activation 4/7 Multisig",
+              "type": "Multisig",
+              "governance": null,
+              "capital": 115419399.80622223,
+              "tokens": 0,
+              "about": "4-of-7 Safe multisig with the sole power to flip the EmergencyProtectedTimelock into emergency mode, but only before the on-chain protection end date (currently 2026-06-20). Activation alone does not…"
+            },
+            {
+              "name": "Emergency Execution 5/7 Multisig",
+              "type": "Multisig",
+              "governance": null,
+              "capital": 115419399.80622223,
+              "tokens": 0,
+              "about": "5-of-7 Safe multisig (same 7 signers as the Activation committee, higher quorum) that, once emergency mode is active, can call emergencyExecute to fast-track any pending proposal and emergencyReset t…"
+            },
+            {
+              "name": "StakingRouter (Self-Admin)",
+              "type": "Unknown",
+              "governance": null,
+              "capital": 0,
+              "tokens": 0,
+              "about": "Internal StakingRouter permission for initialization and upgrade finalization. These are one-time-use functions."
+            },
+            {
+              "name": "TiebreakerCoreCommittee",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 115419399.80622223,
+              "tokens": 0,
+              "about": "Immutable committee contract that can break governance deadlocks by scheduling proposals and resuming sealed contracts through the DualGovernance module. Acts as a safety mechanism when governance en…"
+            },
+            {
+              "name": "Reseal Committee 5/6 Multisig",
+              "type": "Multisig",
+              "governance": null,
+              "capital": 0,
+              "tokens": 0,
+              "about": "5-of-6 Safe multisig that can reseal sealable contracts through the DualGovernance module. This allows re-pausing protocol components that were previously sealed by the GateSeal mechanism."
+            },
+            {
+              "name": "TiebreakerSubCommittee",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 0,
+              "tokens": 0,
+              "about": null
+            },
+            {
+              "name": "TiebreakerSubCommittee",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 0,
+              "tokens": 0,
+              "about": null
+            },
+            {
+              "name": "TiebreakerSubCommittee",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 0,
+              "tokens": 0,
+              "about": null
+            },
+            {
+              "name": "TiebreakerSubCommittee",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 115419399.80622223,
+              "tokens": 0,
+              "about": null
+            },
+            {
+              "name": "TiebreakerSubCommittee",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 115419399.80622223,
+              "tokens": 0,
+              "about": null
+            },
+            {
+              "name": "TiebreakerSubCommittee",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 115419399.80622223,
+              "tokens": 0,
+              "about": null
+            },
+            {
+              "name": "TiebreakerCoreCommittee (Secondary)",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 0,
+              "tokens": 0,
+              "about": "Secondary TiebreakerCoreCommittee instance that can schedule proposals and resume sealable contracts. Part of the tiebreaker mechanism for resolving governance deadlocks."
+            },
+            {
+              "name": "stETH Token Contract",
+              "type": "Token",
+              "governance": null,
+              "capital": 121922.66379927797,
+              "tokens": 26662225806.75875,
+              "about": "The Lido stETH token itself, which has permissioned functions to request share burns, commit shares to burn, and receive reward and withdrawal reports. These functions are called by other protocol co…"
+            },
+            {
+              "name": "EasyTrack",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 0,
+              "tokens": 0,
+              "about": null
+            },
+            {
+              "name": "DualGovernance",
+              "type": "Immutable",
+              "governance": "Yes",
+              "capital": 0,
+              "tokens": 0,
+              "about": null
+            },
+            {
+              "name": "Community Staking 4/6 Multisig",
+              "type": "Multisig",
+              "governance": null,
+              "capital": 0,
+              "tokens": 0,
+              "about": "4-of-6 GnosisSafe multisig that can set bond curves on the CSAccounting contract, controlling the collateral requirements for Community Staking Module node operators."
+            },
+            {
+              "name": "3/6 50% GnosisSafe",
+              "type": "Multisig",
+              "governance": null,
+              "capital": 0,
+              "tokens": 0,
+              "about": null
+            },
+            {
+              "name": "AccountingOracle",
+              "type": "Upgradeable",
+              "governance": null,
+              "capital": 0,
+              "tokens": 0,
+              "about": "Oracle contract that reports validator balances and staking rewards to the stETH token contract. Triggers handleOracleReport which rebases stETH, updates exited validator counts, and manages staking…"
+            },
+            {
+              "name": "VaultHub",
+              "type": "Upgradeable",
+              "governance": null,
+              "capital": 0,
+              "tokens": 0,
+              "about": "Upgradeable central coordinator for all Lido V3 StakingVaults. Connects individual vaults to the core stETH accounting, enforces reserve ratios and force-rebalance thresholds, mints/burns stETH liabi…"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Audits",
+          "columns": [
+            {
+              "key": "author",
+              "label": "Auditor",
+              "href": "url"
+            },
+            {
+              "key": "date",
+              "label": "Date"
+            },
+            {
+              "key": "scope",
+              "label": "Scope"
+            }
+          ],
+          "rows": [
+            {
+              "author": "Sigma Prime",
+              "url": "https://github.com/lidofinance/audits/blob/main/Sigma%20Prime%20-%20Lido%20Finance%20Security%20Assessment%20Report%20v2.1.pdf",
+              "date": "2020-12",
+              "scope": "Lido Finance initial security assessment"
+            },
+            {
+              "author": "Quantstamp",
+              "url": "https://github.com/lidofinance/audits/blob/main/QSP%20Lido%20Report%2012-2020.pdf",
+              "date": "2020-12",
+              "scope": "Lido Protocol audit"
+            },
+            {
+              "author": "MixBytes",
+              "url": "https://github.com/lidofinance/audits/blob/main/MixBytes%20ETH2%20Oracle%20Security%20Audit%20Report%2004-2021.pdf",
+              "date": "2021-04",
+              "scope": "ETH2 Oracle security audit"
+            },
+            {
+              "author": "MixBytes",
+              "url": "https://github.com/lidofinance/audits/blob/main/MixBytes%20stETH%20price%20oracle%20Security%20Audit%20Report%2005-2021.pdf",
+              "date": "2021-05",
+              "scope": "stETH price oracle security audit"
+            },
+            {
+              "author": "MixBytes",
+              "url": "https://github.com/lidofinance/audits/blob/main/MixBytes%20Withdrawals%20Manager%20Stub%20Security%20Audit%20Report%2005-2021.pdf",
+              "date": "2021-05",
+              "scope": "Withdrawals Manager Stub audit"
+            },
+            {
+              "author": "MixBytes",
+              "url": "https://github.com/lidofinance/audits/blob/main/MixBytes%20wstETH%20Security%20Audit%20Report%2009-2021.pdf",
+              "date": "2021-09",
+              "scope": "wstETH security audit"
+            },
+            {
+              "author": "MixBytes",
+              "url": "https://github.com/lidofinance/audits/blob/main/MixBytes%20Aragon%20Voting%20Security%20Audit%20Report%2010-2021.pdf",
+              "date": "2021-10",
+              "scope": "Aragon Voting security audit"
+            },
+            {
+              "author": "Sigma Prime",
+              "url": "https://github.com/lidofinance/audits/blob/main/Sigma%20Prime%20-%20Lido%20Easy%20Track%20Smart%20Contract%20Security%20Review%20Report%20v2.0%2010-2021.pdf",
+              "date": "2021-10",
+              "scope": "Easy Track smart contract security review"
+            },
+            {
+              "author": "MixBytes",
+              "url": "https://github.com/lidofinance/audits/blob/main/MixBytes%20Deposit%20Security%20Module%20Security%20Audit%20Report%2002-2022.pdf",
+              "date": "2022-02",
+              "scope": "Deposit Security Module audit"
+            },
+            {
+              "author": "MixBytes",
+              "url": "https://github.com/lidofinance/audits/blob/main/MixBytes%20Lido_Protocol_Security_Audit_Report%2005-2022.pdf",
+              "date": "2022-05",
+              "scope": "Lido Protocol security audit"
+            },
+            {
+              "author": "ChainSecurity",
+              "url": "https://github.com/lidofinance/audits/blob/main/ChainSecurity%20Code%20Assessment%20of%20the%20Lido%20Smart%20Contracts%20Report%2008-22.pdf",
+              "date": "2022-08",
+              "scope": "Lido smart contracts code assessment"
+            },
+            {
+              "author": "Statemind",
+              "url": "https://github.com/lidofinance/audits/blob/main/Statemind%20MEV-Boost%20relay%20allowlist%20Security%20Audit%20Report%2009-2022.pdf",
+              "date": "2022-09",
+              "scope": "MEV-Boost relay allowlist audit"
+            },
+            {
+              "author": "ChainSecurity",
+              "url": "https://github.com/lidofinance/audits/blob/main/ChainSecurity%20Lido%20Staking%20Router%20audit%20report%2002-23.pdf",
+              "date": "2023-02",
+              "scope": "Lido Staking Router audit"
+            },
+            {
+              "author": "Hexens",
+              "url": "https://github.com/lidofinance/audits/blob/main/Hexens%20Lido%20V2%20Smart%20Contract%20Audit%20Report%2004-23.pdf",
+              "date": "2023-04",
+              "scope": "Lido V2 smart contract audit"
+            },
+            {
+              "author": "Certora",
+              "url": "https://github.com/lidofinance/audits/blob/main/Certora%20Lido%20V2%20Audit%20Report%2004-23.pdf",
+              "date": "2023-04",
+              "scope": "Lido V2 audit"
+            },
+            {
+              "author": "Statemind",
+              "url": "https://github.com/lidofinance/audits/blob/main/Statemind%20Lido%20V2%20Audit%20Report%2004-23.pdf",
+              "date": "2023-04",
+              "scope": "Lido V2 audit"
+            },
+            {
+              "author": "Hexens",
+              "url": "https://github.com/lidofinance/audits/blob/main/Hexens%20Lido%20V2%20Oracle%20Security%20Review%20Report%2005-23.pdf",
+              "date": "2023-05",
+              "scope": "Lido V2 Oracle security review"
+            },
+            {
+              "author": "Oxorio",
+              "url": "https://github.com/lidofinance/audits/blob/main/Oxorio%20Lido%20V2%20On-chain%20Audit%20Report%2006-23.pdf",
+              "date": "2023-06",
+              "scope": "Lido V2 on-chain audit"
+            },
+            {
+              "author": "Statemind",
+              "url": "https://github.com/lidofinance/audits/blob/main/Statemind%20Lido%20roles%20analysis%2010-2023.pdf",
+              "date": "2023-10",
+              "scope": "Lido roles analysis"
+            },
+            {
+              "author": "ChainSecurity",
+              "url": "https://github.com/lidofinance/audits/blob/main/ChainSecurity%20Code%20Assessment%20of%20LIP-23%20Negative%20Rebase%20Checks%20Smart%20Contracts%2006-24.pdf",
+              "date": "2024-06",
+              "scope": "LIP-23 Negative Rebase Checks assessment"
+            },
+            {
+              "author": "MixBytes",
+              "url": "https://github.com/lidofinance/audits/blob/main/MixBytes%20Lido%20Oracle%20Security%20Audit%20Report%2010-24.pdf",
+              "date": "2024-10",
+              "scope": "Lido Oracle security audit"
+            },
+            {
+              "author": "Ackee Blockchain",
+              "url": "https://github.com/lidofinance/audits/blob/main/Ackee%20Blockchain%20Lido%20Staking%20Router%20v2%20Report%2010-24.pdf",
+              "date": "2024-10",
+              "scope": "Lido Staking Router v2 audit"
+            },
+            {
+              "author": "Statemind",
+              "url": "https://github.com/lidofinance/audits/blob/main/Statemind%20Dual%20Governance%20Audit%20Report%2010-2024.pdf",
+              "date": "2024-10",
+              "scope": "Dual Governance audit"
+            },
+            {
+              "author": "OpenZeppelin",
+              "url": "https://github.com/lidofinance/audits/blob/main/OpenZeppelin%20Dual%20Governance%20Audit%20Report%2011-2024.pdf",
+              "date": "2024-11",
+              "scope": "Dual Governance audit"
+            },
+            {
+              "author": "Certora",
+              "url": "https://github.com/lidofinance/audits/blob/main/Certora%20Dual%20Governance%20Audit%20Report%2002-2025.pdf",
+              "date": "2025-02",
+              "scope": "Dual Governance audit"
+            },
+            {
+              "author": "OpenZeppelin",
+              "url": "https://github.com/lidofinance/audits/blob/main/OpenZeppelin%20Dual%20Governance%20Re-Audit%20Report%2002-2025.pdf",
+              "date": "2025-02",
+              "scope": "Dual Governance re-audit"
+            },
+            {
+              "author": "Runtime Verification",
+              "url": "https://github.com/lidofinance/audits/blob/main/Runtime%20Verification%20Dual%20Governance%20Formal%20Verification%20Report%2002-2025.pdf",
+              "date": "2025-02",
+              "scope": "Dual Governance formal verification"
+            },
+            {
+              "author": "Ackee Blockchain",
+              "url": "https://github.com/lidofinance/audits/blob/main/Ackee%20Blockchain%20Lido%20Community%20Staking%20Module%20Report%2004-25.pdf",
+              "date": "2025-04",
+              "scope": "Community Staking Module audit"
+            },
+            {
+              "author": "Composable Security",
+              "url": "https://github.com/lidofinance/audits/blob/main/Composable%20Security%20Lido%20Oracle%20v5%2004-25.pdf",
+              "date": "2025-04",
+              "scope": "Lido Oracle v5 audit"
+            },
+            {
+              "author": "MixBytes",
+              "url": "https://github.com/lidofinance/audits/blob/main/MixBytes%20Lido%20Oracle%20v5%2004-25.pdf",
+              "date": "2025-04",
+              "scope": "Lido Oracle v5 audit"
+            },
+            {
+              "author": "Statemind",
+              "url": "https://github.com/lidofinance/audits/blob/main/Statemind%20Dual%20Governance%20Deployment%20and%20Voting%20Script%20Review%20Report%2006-2025.pdf",
+              "date": "2025-06",
+              "scope": "Dual Governance deployment & voting script review"
+            },
+            {
+              "author": "Certora",
+              "url": "https://github.com/lidofinance/audits/blob/main/Certora%20Dual%20Governance%20v1.0.1%20Hotfix%20Review%20Report%2008-2025.pdf",
+              "date": "2025-08",
+              "scope": "Dual Governance v1.0.1 hotfix review"
+            },
+            {
+              "author": "Statemind",
+              "url": "https://github.com/lidofinance/audits/blob/main/Statemind%20Dual%20Governance%20Escrow%20Fix%20Review%20Report%2008-2025.pdf",
+              "date": "2025-08",
+              "scope": "Dual Governance Escrow fix review"
+            },
+            {
+              "author": "Ackee Blockchain",
+              "url": "https://github.com/lidofinance/audits/blob/main/Ackee%20Blockchain%20Lido%20Triggerable%20Withdrawals%20Audit%20Report%2009-25.pdf",
+              "date": "2025-09",
+              "scope": "Lido triggerable withdrawals audit"
+            },
+            {
+              "author": "Ackee Blockchain",
+              "url": "https://github.com/lidofinance/audits/blob/main/Ackee%20Blockchain%20Community%20Staking%20Module%20v2%20Audit%20Report%2009-2025.pdf",
+              "date": "2025-09",
+              "scope": "Community Staking Module v2 audit"
+            },
+            {
+              "author": "MixBytes",
+              "url": "https://github.com/lidofinance/audits/blob/main/MixBytes%20Easy%20Track%20CSM%20v2%20Security%20Audit%20Report%2009-2025.pdf",
+              "date": "2025-09",
+              "scope": "Easy Track CSM v2 audit"
+            },
+            {
+              "author": "Statemind",
+              "url": "https://github.com/lidofinance/audits/blob/main/Statemind%20Triggerable%20Withdrawals%20and%20CSM%20v2%20Audit%20Report%2009-2025.pdf",
+              "date": "2025-09",
+              "scope": "Triggerable Withdrawals and CSM v2 audit"
+            },
+            {
+              "author": "Consensys Diligence",
+              "url": "https://github.com/lidofinance/audits/blob/main/Consensys%20Diligence%20Lido%20V3%20Security%20Audit%20-%2011-2025.pdf",
+              "date": "2025-11",
+              "scope": "Lido V3 security audit"
+            },
+            {
+              "author": "Certora",
+              "url": "https://github.com/lidofinance/audits/blob/main/Certora%20Lido%20V3%20Audit%20Report%20-%2012-2025.pdf",
+              "date": "2025-12",
+              "scope": "Lido V3 audit"
+            },
+            {
+              "author": "Certora",
+              "url": "https://github.com/lidofinance/audits/blob/main/Certora%20Lido%20V3%20Formal%20Verification%20Report%20-%2012-2025.pdf",
+              "date": "2025-12",
+              "scope": "Lido V3 formal verification"
+            },
+            {
+              "author": "MixBytes",
+              "url": "https://github.com/lidofinance/audits/blob/main/MixBytes%20Lido%20V3%20Security%20Audit%20Report%20-%2012-2025.pdf",
+              "date": "2025-12",
+              "scope": "Lido V3 security audit"
+            },
+            {
+              "author": "Sigma Prime",
+              "url": "https://github.com/lidofinance/audits/blob/main/Sigma%20Prime%20-%20Lido%20BLS%20Library%20Security%20Assessment%20Report%20v2.0%20-%2001-2026.pdf",
+              "date": "2026-01",
+              "scope": "Lido BLS Library security assessment"
+            },
+            {
+              "author": "MixBytes",
+              "url": "https://github.com/lidofinance/audits/blob/main/MixBytes%20Lido%20DeFi%20Wrapper%20Security%20Audit%20Report%2001-2026.pdf",
+              "date": "2026-01",
+              "scope": "Lido DeFi Wrapper security audit"
+            },
+            {
+              "author": "Ackee Blockchain",
+              "url": "https://github.com/lidofinance/audits/blob/main/Ackee%20Blockchain%20Vault%20Wrapper%20Report%2001-2026.pdf",
+              "date": "2026-01",
+              "scope": "Vault Wrapper audit"
+            },
+            {
+              "author": "Immunefi",
+              "url": "https://immunefi.com/bug-bounty/lido/",
+              "date": "2021-05",
+              "scope": "Bug Bounty Program"
+            }
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-11-18T23:25:44.696Z"
+      "since": "2026-12-01T20:51:22.509Z"
     },
     "defiscoring": {
       "value": "50 · yellow",
@@ -173,7 +905,7 @@
         {
           "name": "Liveness",
           "value": "100",
-          "description": "tvl_change_7d_pct: 1.4"
+          "description": "tvl_change_7d_pct: 0.85"
         },
         {
           "name": "Security",
@@ -184,23 +916,45 @@
       "updatedAt": "2026-12-01",
       "url": "https://defiscoring.com/protocols/lido",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
-      "extra": {
-        "facts": [
-          {
-            "name": "Score",
-            "value": "50"
-          },
-          {
-            "name": "Band",
-            "value": "yellow"
-          }
-        ],
-        "text": [
-          "Not financial advice. DeFi Scoring outputs are research opinions, not audits and not investment guidance. See https://defiscoring.com/disclaimer/."
-        ]
-      },
+      "blocks": [
+        {
+          "type": "bars",
+          "title": "Score and pillars",
+          "scale": "Out of 100: the score and each pillar, as DeFi Scoring publishes them",
+          "max": 100,
+          "items": [
+            {
+              "label": "Score",
+              "value": 50,
+              "display": "50 · yellow"
+            },
+            {
+              "label": "Trust",
+              "value": 50,
+              "display": "50"
+            },
+            {
+              "label": "Liveness",
+              "value": 100,
+              "display": "100"
+            },
+            {
+              "label": "Security",
+              "value": 0,
+              "display": "0 · real: false"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Disclaimer",
+          "paragraphs": [
+            "Not financial advice. DeFi Scoring outputs are research opinions, not audits and not investment guidance. See https://defiscoring.com/disclaimer/."
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-12-01T07:46:39.901Z"
+      "since": "2026-12-01T20:51:22.509Z"
     },
     "philidor": {
       "status": "none",
@@ -230,55 +984,90 @@
       "updatedAt": "2026-12-01",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: lido-protocol. Vault score counts Ethereum vaults only.",
-      "extra": {
-        "vaults": [
-          {
-            "name": "Lido - stETH",
-            "version": "Lido",
-            "curator": null,
-            "tier": "B",
-            "score": 83.3,
-            "tvlUsd": 18595119519,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/13"
-          },
-          {
-            "name": "Mellow stRATEGY",
-            "version": "Mellow",
-            "curator": null,
-            "tier": "F",
-            "score": 22,
-            "tvlUsd": 177938757,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/100010"
-          },
-          {
-            "name": "Lido Earn ETH",
-            "version": "Mellow",
-            "curator": null,
-            "tier": "F",
-            "score": 22,
-            "tvlUsd": 176430842,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/100009"
-          },
-          {
-            "name": "Theoriq AlphaVault ETH",
-            "version": "Mellow",
-            "curator": null,
-            "tier": "D",
-            "score": 43.4,
-            "tvlUsd": 157546,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/100016"
-          }
-        ],
-        "text": [
-          "score = 0.6 × the protocol node's own rating + 0.4 × the TVL-weighted mean (weight = tvl_30d_ma share) of the latest published score of every rated vault that deposits into it; with no rated vault the node rating stands alone (applied.k1 = 1). The band is read straight off the thresholds, without the dwell rule that smooths vault bands, so it can move on any day. A vault that deposits into more than one protocol node (every Morpho vault: the framework and the Blue instance) counts toward each. Vault scores are the published ones — their caps were computed against the node rating as of their own date, so after a node re-rate the two terms agree again at the next nightly. chain_id narrows the vault set only."
-        ]
-      },
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Vaults (4)",
+          "note": "Score is out of 100, as pigi publishes it; the bar only shows its length.",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Vault",
+              "href": "url"
+            },
+            {
+              "key": "protocol",
+              "label": "Protocol"
+            },
+            {
+              "key": "band",
+              "label": "Band"
+            },
+            {
+              "key": "score",
+              "label": "Score",
+              "format": "bar",
+              "max": 100
+            },
+            {
+              "key": "tvl",
+              "label": "TVL",
+              "format": "usd"
+            },
+            {
+              "key": "scored",
+              "label": "Scored"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Lido - stETH",
+              "url": "https://app.pigi.finance/vault/13",
+              "protocol": "Lido",
+              "band": "B",
+              "score": 83.3,
+              "tvl": 18595119519,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Mellow stRATEGY",
+              "url": "https://app.pigi.finance/vault/100010",
+              "protocol": "Mellow",
+              "band": "F",
+              "score": 22,
+              "tvl": 177938757,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Lido Earn ETH",
+              "url": "https://app.pigi.finance/vault/100009",
+              "protocol": "Mellow",
+              "band": "F",
+              "score": 22,
+              "tvl": 176430842,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Theoriq AlphaVault ETH",
+              "url": "https://app.pigi.finance/vault/100016",
+              "protocol": "Mellow",
+              "band": "D",
+              "score": 43.4,
+              "tvl": 157546,
+              "scored": "2026-12-01"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "pigi’s formula",
+          "paragraphs": [
+            "score = 0.6 × the protocol node's own rating + 0.4 × the TVL-weighted mean (weight = tvl_30d_ma share) of the latest published score of every rated vault that deposits into it; with no rated vault the node rating stands alone (applied.k1 = 1). The band is read straight off the thresholds, without the dwell rule that smooths vault bands, so it can move on any day. A vault that deposits into more than one protocol node (every Morpho vault: the framework and the Blue instance) counts toward each. Vault scores are the published ones — their caps were computed against the node rating as of their own date, so after a node re-rate the two terms agree again at the next nightly. chain_id narrows the vault set only."
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-12-01T07:46:39.901Z"
+      "since": "2026-12-01T20:51:22.509Z"
     }
   }
 }

@@ -63,64 +63,112 @@
       ],
       "url": "https://defipunkd.com/protocol/curve-dex",
       "note": "DeFiPunk’d files Curve as Curve DEX (\"curve-dex\") and crvUSD (\"crvusd\"); each is graded separately and every one is shown, grades in the order Control, Ability to exit, Autonomy, Open Access, Verifiability. Grades cover the deployment on every chain it runs on, not Ethereum mainnet alone, and DeFiPunk’d publishes no date with them.",
-      "extra": {
-        "facts": [
-          {
-            "name": "Tier (Curve DEX)",
-            "value": "silver · Weak AI consensus on all dimensions"
-          },
-          {
-            "name": "Category (Curve DEX)",
-            "value": "Dexs"
-          },
-          {
-            "name": "Upgradeability (Curve DEX)",
-            "value": "mixed"
-          },
-          {
-            "name": "Bug bounty (Curve DEX)",
-            "value": "https://immunefi.com/bug-bounty/curve/"
-          },
-          {
-            "name": "Governance forum (Curve DEX)",
-            "value": "https://gov.curve.finance/"
-          },
-          {
-            "name": "Docs (Curve DEX)",
-            "value": "https://docs.curve.finance/"
-          },
-          {
-            "name": "Tier (crvUSD)",
-            "value": "wood · At least one model submission, no quorum yet"
-          },
-          {
-            "name": "Category (crvUSD)",
-            "value": "CDP"
-          },
-          {
-            "name": "Upgradeability (crvUSD)",
-            "value": "mixed"
-          },
-          {
-            "name": "Bug bounty (crvUSD)",
-            "value": "https://docs.curve.finance/security/security/"
-          },
-          {
-            "name": "Governance forum (crvUSD)",
-            "value": "https://gov.curve.fi"
-          },
-          {
-            "name": "Docs (crvUSD)",
-            "value": "https://docs.curve.finance/crvUSD/"
-          }
-        ],
-        "text": [
-          "Curve DEX: https://defipunkd.com/protocol/curve-dex",
-          "crvUSD: https://defipunkd.com/protocol/crvusd"
-        ]
-      },
+      "blocks": [
+        {
+          "type": "facts",
+          "title": "Curve DEX",
+          "items": [
+            {
+              "name": "Tier",
+              "value": "silver · Weak AI consensus on all dimensions"
+            },
+            {
+              "name": "Category",
+              "value": "Dexs"
+            },
+            {
+              "name": "Upgradeability",
+              "value": "mixed"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Links · Curve DEX",
+          "columns": [
+            {
+              "key": "what",
+              "label": "Page",
+              "href": "url"
+            },
+            {
+              "key": "url",
+              "label": "Address"
+            }
+          ],
+          "rows": [
+            {
+              "what": "Bug bounty",
+              "url": "https://immunefi.com/bug-bounty/curve/"
+            },
+            {
+              "what": "Governance forum",
+              "url": "https://gov.curve.finance/"
+            },
+            {
+              "what": "Docs",
+              "url": "https://docs.curve.finance/"
+            }
+          ]
+        },
+        {
+          "type": "facts",
+          "title": "crvUSD",
+          "items": [
+            {
+              "name": "Tier",
+              "value": "wood · At least one model submission, no quorum yet"
+            },
+            {
+              "name": "Category",
+              "value": "CDP"
+            },
+            {
+              "name": "Upgradeability",
+              "value": "mixed"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Links · crvUSD",
+          "columns": [
+            {
+              "key": "what",
+              "label": "Page",
+              "href": "url"
+            },
+            {
+              "key": "url",
+              "label": "Address"
+            }
+          ],
+          "rows": [
+            {
+              "what": "Bug bounty",
+              "url": "https://docs.curve.finance/security/security/"
+            },
+            {
+              "what": "Governance forum",
+              "url": "https://gov.curve.fi"
+            },
+            {
+              "what": "Docs",
+              "url": "https://docs.curve.finance/crvUSD/"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Assessments read for this protocol",
+          "paragraphs": [
+            "Curve DEX: https://defipunkd.com/protocol/curve-dex",
+            "crvUSD: https://defipunkd.com/protocol/crvusd"
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-11-24T15:57:55.457Z"
+      "since": "2026-12-01T20:51:22.509Z"
     },
     "defiscan": {
       "status": "none",
@@ -155,14 +203,17 @@
       "updatedAt": "2026-10-16",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: curve. Vault score counts Ethereum vaults only.",
-      "extra": {
-        "vaults": [],
-        "text": [
-          "score = 0.6 × the protocol node's own rating + 0.4 × the TVL-weighted mean (weight = tvl_30d_ma share) of the latest published score of every rated vault that deposits into it; with no rated vault the node rating stands alone (applied.k1 = 1). The band is read straight off the thresholds, without the dwell rule that smooths vault bands, so it can move on any day. A vault that deposits into more than one protocol node (every Morpho vault: the framework and the Blue instance) counts toward each. Vault scores are the published ones — their caps were computed against the node rating as of their own date, so after a node re-rate the two terms agree again at the next nightly. chain_id narrows the vault set only."
-        ]
-      },
+      "blocks": [
+        {
+          "type": "text",
+          "title": "pigi’s formula",
+          "paragraphs": [
+            "score = 0.6 × the protocol node's own rating + 0.4 × the TVL-weighted mean (weight = tvl_30d_ma share) of the latest published score of every rated vault that deposits into it; with no rated vault the node rating stands alone (applied.k1 = 1). The band is read straight off the thresholds, without the dwell rule that smooths vault bands, so it can move on any day. A vault that deposits into more than one protocol node (every Morpho vault: the framework and the Blue instance) counts toward each. Vault scores are the published ones — their caps were computed against the node rating as of their own date, so after a node re-rate the two terms agree again at the next nightly. chain_id narrows the vault set only."
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-10-16T19:58:49.416Z"
+      "since": "2026-12-01T20:51:22.509Z"
     }
   }
 }

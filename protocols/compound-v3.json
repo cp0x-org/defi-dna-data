@@ -42,55 +42,227 @@
         {
           "name": "Verified coverage",
           "value": "100%"
-        },
-        {
-          "name": "CometProxyAdmin",
-          "value": "$987.0M reachable",
-          "description": "Immutable — Immutable proxy admin contract owned by the Governance Timelock. Can upgrade, deploy-and-upgrade, and change the admin of the three market proxy contracts (cUSDCv3, cUSDTv3, cWETHv3) via upgrade, upgradeAndCall, deployAndUpgradeTo, deployUpgradeToAndCall, and changeProxyAdmin. Controls $986.97M in direct capital across the three market contracts."
-        },
-        {
-          "name": "Compound Governance Timelock (48h)",
-          "value": "$987.0M reachable",
-          "description": "Immutable — Central admin of the protocol with a 48-hour execution delay. Controls 40 permissioned functions across 10 contracts, including all market parameter changes (interest rates, collateral factors, supply caps, reserve targets), asset listing via addAsset/updateAsset, price feed configuration, factory and extension delegate settings, governor transfer, and reserve withdrawals via withdrawReserves and…"
-        },
-        {
-          "name": "Zero Address (Renounced)",
-          "value": "$987.0M reachable",
-          "description": "Revoked — The zero address appears as pendingAdmin on the Timelock, indicating no pending admin transfer is in progress. This permission is effectively inactive."
-        },
-        {
-          "name": "CompoundGovernor",
-          "value": "$987.0M reachable",
-          "description": "governance · Upgradeable — Upgradeable on-chain governance contract (EIP-1967 proxy) that serves as the admin of the Timelock. COMP token holders submit and vote on proposals, which are then queued and executed through the Timelock with a 48-hour delay. The governor contract itself is upgradeable via a separate ProxyAdmin also owned by the Timelock, meaning governance can upgrade its own governor implementation."
         }
       ],
       "updatedAt": "2026-05-06",
       "url": "https://www.defiscan.info/protocol/compound-v3",
       "note": "Review covers Ethereum. The headline and the findings are the ones DeFiScan’s own page derives from this review, under its rules and in its words. DeFiScan’s review date is 2026-05-06; the compiled JSON was rebuilt on 2026-09-30.",
-      "extra": {
-        "findings": [
-          {
-            "title": "$1.24B TVS",
-            "severity": "info",
-            "category": null,
-            "description": "Total Value Secured by the protocol: $987.0M in TVL (funds locked in protocol contracts) and $250.7M in protocol token market cap."
-          },
-          {
-            "title": "2 external vendors",
-            "severity": "warning",
-            "category": null,
-            "description": "The protocol depends on 5 external contracts from 2 vendors, introducing third-party risk. A failure or compromise in any dependency could affect protocol operations."
-          },
-          {
-            "title": "14 out of 17 functions with potential impact on funds have mitigations",
-            "severity": "info",
-            "category": null,
-            "description": "Taking into account only functions which can impact funds. Mitigations include time delays (2 days)."
-          }
-        ]
-      },
+      "blocks": [
+        {
+          "type": "findings",
+          "items": [
+            {
+              "title": "$1.24B TVS",
+              "severity": "info",
+              "category": null,
+              "description": "Total Value Secured by the protocol: $987.0M in TVL (funds locked in protocol contracts) and $250.7M in protocol token market cap."
+            },
+            {
+              "title": "2 external vendors",
+              "severity": "warning",
+              "category": null,
+              "description": "The protocol depends on 5 external contracts from 2 vendors, introducing third-party risk. A failure or compromise in any dependency could affect protocol operations."
+            },
+            {
+              "title": "14 out of 17 functions with potential impact on funds have mitigations",
+              "severity": "info",
+              "category": null,
+              "description": "Taking into account only functions which can impact funds. Mitigations include time delays (2 days)."
+            }
+          ]
+        },
+        {
+          "type": "facts",
+          "title": "Governance",
+          "items": [
+            {
+              "name": "Framework",
+              "value": "Compound Governor"
+            },
+            {
+              "name": "Vote execution",
+              "value": "onchain"
+            },
+            {
+              "name": "Voting unit",
+              "value": "COMP"
+            },
+            {
+              "name": "Proposal requirements",
+              "value": "25k COMP"
+            },
+            {
+              "name": "Proposal period",
+              "value": "2.7 days"
+            },
+            {
+              "name": "Execution delay",
+              "value": "2 days"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Voting process",
+          "paragraphs": [
+            "Proposals execute arbitrary calls via Timelock. 400k COMP quorum; For votes must exceed Against and meet quorum to pass."
+          ]
+        },
+        {
+          "type": "bars",
+          "title": "Funds held by contracts",
+          "scale": "USD held by each contract in DeFiScan’s funds list",
+          "items": [
+            {
+              "label": "cUSDCv3 Market",
+              "value": 832823420.1317582,
+              "display": "$832.8M"
+            },
+            {
+              "label": "cWETHv3 Market",
+              "value": 154150450.5223608,
+              "display": "$154.2M"
+            }
+          ]
+        },
+        {
+          "type": "bars",
+          "title": "Token supply value",
+          "scale": "USD value of each token’s supply, from DeFiScan’s funds list",
+          "items": [
+            {
+              "label": "COMP Governance Token",
+              "value": 250700000,
+              "display": "$250.7M"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Admins",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Admin"
+            },
+            {
+              "key": "type",
+              "label": "Type"
+            },
+            {
+              "key": "governance",
+              "label": "Governance"
+            },
+            {
+              "key": "capital",
+              "label": "Reachable capital",
+              "format": "usd"
+            },
+            {
+              "key": "tokens",
+              "label": "Reachable token value",
+              "format": "usd"
+            },
+            {
+              "key": "about",
+              "label": "About"
+            }
+          ],
+          "rows": [
+            {
+              "name": "CometProxyAdmin",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 986973870.654119,
+              "tokens": 0,
+              "about": "Immutable proxy admin contract owned by the Governance Timelock. Can upgrade, deploy-and-upgrade, and change the admin of the three market proxy contracts (cUSDCv3, cUSDTv3, cWETHv3) via upgrade, upg…"
+            },
+            {
+              "name": "Compound Governance Timelock (48h)",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 986973870.654119,
+              "tokens": 0,
+              "about": "Central admin of the protocol with a 48-hour execution delay. Controls 40 permissioned functions across 10 contracts, including all market parameter changes (interest rates, collateral factors, suppl…"
+            },
+            {
+              "name": "Zero Address (Renounced)",
+              "type": "Revoked",
+              "governance": null,
+              "capital": 986973870.654119,
+              "tokens": 0,
+              "about": "The zero address appears as pendingAdmin on the Timelock, indicating no pending admin transfer is in progress. This permission is effectively inactive."
+            },
+            {
+              "name": "CompoundGovernor",
+              "type": "Upgradeable",
+              "governance": "Yes",
+              "capital": 986973870.654119,
+              "tokens": 0,
+              "about": "Upgradeable on-chain governance contract (EIP-1967 proxy) that serves as the admin of the Timelock. COMP token holders submit and vote on proposals, which are then queued and executed through the Tim…"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Audits",
+          "columns": [
+            {
+              "key": "author",
+              "label": "Auditor",
+              "href": "url"
+            },
+            {
+              "key": "date",
+              "label": "Date"
+            },
+            {
+              "key": "scope",
+              "label": "Scope"
+            }
+          ],
+          "rows": [
+            {
+              "author": "OpenZeppelin",
+              "url": "https://www.openzeppelin.com/news/compound-iii-audit",
+              "date": "2022-06",
+              "scope": "Comet core contracts"
+            },
+            {
+              "author": "ChainSecurity",
+              "url": "https://reports.chainsecurity.com/Compound/ChainSecurity_Compound_Comet_Audit.pdf",
+              "date": "2022-05",
+              "scope": "Comet smart contracts"
+            },
+            {
+              "author": "Certora",
+              "url": "https://certora.cdn.prismic.io/certora/e7ca6508-fad8-4a41-8588-b3312d8b750e_Compound+Report.pdf",
+              "date": "2022-06",
+              "scope": "Formal verification, Comet.sol"
+            },
+            {
+              "author": "OpenZeppelin",
+              "url": "https://www.openzeppelin.com/news/compound-polygon-bridge-receiver-audit",
+              "date": "2023-02",
+              "scope": "Polygon bridge receiver"
+            },
+            {
+              "author": "OpenZeppelin",
+              "url": "https://www.openzeppelin.com/news/scroll-alpha-comet-deployment-audit",
+              "date": "2023-12",
+              "scope": "Scroll bridge receiver"
+            },
+            {
+              "author": "Immunefi",
+              "url": "https://immunefi.com/bug-bounty/compoundfinance/information/",
+              "date": "2024-12",
+              "scope": "Bug Bounty Program"
+            }
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-11-18T23:25:44.696Z"
+      "since": "2026-12-01T20:51:22.509Z"
     },
     "defiscoring": {
       "status": "none",
@@ -104,7 +276,7 @@
         {
           "name": "Compound V3 USDC",
           "value": "Core 7.50",
-          "description": "Version v3 · TVL $357.1M · Scored 2026-12-01"
+          "description": "Version v3 · TVL $353.1M · Scored 2026-12-01"
         },
         {
           "name": "Compound V3 USDT",
@@ -114,7 +286,7 @@
         {
           "name": "Compound V3 WETH",
           "value": "Prime 8.24",
-          "description": "Version v3 · TVL $87.1M · Scored 2026-12-01"
+          "description": "Version v3 · TVL $86.8M · Scored 2026-12-01"
         },
         {
           "name": "Compound V3 USDS",
@@ -124,109 +296,151 @@
         {
           "name": "Compound V3 WBTC",
           "value": "Prime 8.71",
-          "description": "Version v3 · TVL $775K · Scored 2026-12-01"
+          "description": "Version v3 · TVL $778K · Scored 2026-12-01"
         },
         {
           "name": "Compound V3 wstETH",
           "value": "Prime 8.24",
-          "description": "Version v3 · TVL $345K · Scored 2026-12-01"
+          "description": "Version v3 · TVL $343K · Scored 2026-12-01"
         }
       ],
       "updatedAt": "2026-12-01",
       "url": "https://analytics.philidor.io/protocols/compound",
       "note": "Counted: 6 of the 6 live vault(s) Philidor lists for compound under version v3. No vault stands in for the protocol and nothing is averaged — Philidor publishes no protocol-level score.",
-      "extra": {
-        "facts": [
-          {
-            "name": "Philidor protocol",
-            "value": "compound"
-          },
-          {
-            "name": "Versions",
-            "value": "v3"
-          },
-          {
-            "name": "Vaults listed",
-            "value": "6"
-          },
-          {
-            "name": "Vaults live",
-            "value": "6"
-          },
-          {
-            "name": "Vaults shut down",
-            "value": "0"
-          },
-          {
-            "name": "Vaults rated",
-            "value": "6"
-          }
-        ],
-        "vaults": [
-          {
-            "name": "Compound V3 USDC",
-            "version": "v3",
-            "curator": null,
-            "tier": "Core",
-            "score": 7.5,
-            "tvlUsd": 357126776,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0xc3d688b66703497daa19211eedff47f25384cdc3"
-          },
-          {
-            "name": "Compound V3 USDT",
-            "version": "v3",
-            "curator": null,
-            "tier": "Core",
-            "score": 7.5,
-            "tvlUsd": 154099489,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0x3afdc9bca9213a35503b077a6072f3d0d5ab0840"
-          },
-          {
-            "name": "Compound V3 WETH",
-            "version": "v3",
-            "curator": null,
-            "tier": "Prime",
-            "score": 8.24,
-            "tvlUsd": 87096336,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0xa17581a9e3356d9a858b789d68b4d866e593ae94"
-          },
-          {
-            "name": "Compound V3 USDS",
-            "version": "v3",
-            "curator": null,
-            "tier": "Core",
-            "score": 7.9,
-            "tvlUsd": 1587650,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0x5d409e56d886231adaf00c8775665ad0f9897b56"
-          },
-          {
-            "name": "Compound V3 WBTC",
-            "version": "v3",
-            "curator": null,
-            "tier": "Prime",
-            "score": 8.71,
-            "tvlUsd": 775202,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0xe85dc543813b8c2cfeaac371517b925a166a9293"
-          },
-          {
-            "name": "Compound V3 wstETH",
-            "version": "v3",
-            "curator": null,
-            "tier": "Prime",
-            "score": 8.24,
-            "tvlUsd": 344776,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0x3d0bb1ccab520a66e607822fc55bc921738fafe3"
-          }
-        ]
-      },
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Philidor protocol",
+              "value": "compound"
+            },
+            {
+              "name": "Versions",
+              "value": "v3"
+            },
+            {
+              "name": "Vaults listed",
+              "value": "6"
+            },
+            {
+              "name": "Vaults live",
+              "value": "6"
+            },
+            {
+              "name": "Vaults shut down",
+              "value": "0"
+            },
+            {
+              "name": "Vaults rated",
+              "value": "6"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Vaults (6)",
+          "note": "Score is out of 10, as Philidor publishes it; the bar only shows its length.",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Vault",
+              "href": "url"
+            },
+            {
+              "key": "version",
+              "label": "Version"
+            },
+            {
+              "key": "curator",
+              "label": "Curator"
+            },
+            {
+              "key": "tier",
+              "label": "Tier"
+            },
+            {
+              "key": "score",
+              "label": "Score",
+              "format": "bar",
+              "max": 10
+            },
+            {
+              "key": "tvl",
+              "label": "TVL",
+              "format": "usd"
+            },
+            {
+              "key": "scored",
+              "label": "Scored"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Compound V3 USDC",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xc3d688b66703497daa19211eedff47f25384cdc3",
+              "version": "v3",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.5,
+              "tvl": 353074626,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Compound V3 USDT",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x3afdc9bca9213a35503b077a6072f3d0d5ab0840",
+              "version": "v3",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.5,
+              "tvl": 154138947,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Compound V3 WETH",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xa17581a9e3356d9a858b789d68b4d866e593ae94",
+              "version": "v3",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.24,
+              "tvl": 86790016,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Compound V3 USDS",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x5d409e56d886231adaf00c8775665ad0f9897b56",
+              "version": "v3",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.9,
+              "tvl": 1582736,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Compound V3 WBTC",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xe85dc543813b8c2cfeaac371517b925a166a9293",
+              "version": "v3",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.71,
+              "tvl": 777682,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Compound V3 wstETH",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x3d0bb1ccab520a66e607822fc55bc921738fafe3",
+              "version": "v3",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.24,
+              "tvl": 342990,
+              "scored": "2026-12-01"
+            }
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-12-01T07:46:39.901Z"
+      "since": "2026-12-01T20:51:22.509Z"
     },
     "pigi": {
       "status": "none",

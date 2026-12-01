@@ -38,36 +38,56 @@
       ],
       "url": "https://defipunkd.com/protocol/aave-v3",
       "note": "DeFiPunk’d files Aave v3 as Aave V3 (\"aave-v3\"). Grades cover the deployment on every chain it runs on, not Ethereum mainnet alone, and DeFiPunk’d publishes no date with them.",
-      "extra": {
-        "facts": [
-          {
-            "name": "Tier",
-            "value": "silver · Weak AI consensus on all dimensions"
-          },
-          {
-            "name": "Category",
-            "value": "Lending"
-          },
-          {
-            "name": "Upgradeability",
-            "value": "upgradeable"
-          },
-          {
-            "name": "Bug bounty",
-            "value": "https://audits.sherlock.xyz/bug-bounties/300"
-          },
-          {
-            "name": "Governance forum",
-            "value": "https://governance.aave.com"
-          },
-          {
-            "name": "Docs",
-            "value": "https://aave.com/docs"
-          }
-        ]
-      },
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Tier",
+              "value": "silver · Weak AI consensus on all dimensions"
+            },
+            {
+              "name": "Category",
+              "value": "Lending"
+            },
+            {
+              "name": "Upgradeability",
+              "value": "upgradeable"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Links",
+          "columns": [
+            {
+              "key": "what",
+              "label": "Page",
+              "href": "url"
+            },
+            {
+              "key": "url",
+              "label": "Address"
+            }
+          ],
+          "rows": [
+            {
+              "what": "Bug bounty",
+              "url": "https://audits.sherlock.xyz/bug-bounties/300"
+            },
+            {
+              "what": "Governance forum",
+              "url": "https://governance.aave.com"
+            },
+            {
+              "what": "Docs",
+              "url": "https://aave.com/docs"
+            }
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-11-24T15:57:55.457Z"
+      "since": "2026-12-01T20:51:22.509Z"
     },
     "defiscan": {
       "value": "2 EOAs with permissioned access · 10 multisigs with permissioned access · 43 external vendors",
@@ -100,75 +120,1502 @@
         {
           "name": "Verified coverage",
           "value": "100%"
-        },
-        {
-          "name": "Executor",
-          "value": "$78.9M reachable",
-          "description": "governance · Immutable — Internal protocol contract (Executor) holding admin-role privileges over 721 functions across 274 contracts; itself controlled by Aave Governance V3 (Executor 0x5300A1a1...). Direct capital exposure: $29.90M."
-        },
-        {
-          "name": "ProxyAdmin",
-          "value": "$78.9M reachable",
-          "description": "Immutable — Internal protocol contract (ProxyAdmin) holding admin-role privileges over 16 functions across 274 contracts; itself controlled by Aave Governance V3 (Executor 0x5300A1a1...). Direct capital exposure: $78.93M."
-        },
-        {
-          "name": "ProxyAdmin",
-          "value": "$78.9M reachable",
-          "description": "Immutable — Internal protocol contract (ProxyAdmin) holding admin-role privileges over 4 functions across 274 contracts; itself controlled by Aave Governance V3 (Executor 0x5300A1a1...). Reachable token value: $20.04B."
-        },
-        {
-          "name": "CrossChainControllerUpgradeRev3",
-          "value": "$78.9M reachable",
-          "description": "governance · Upgradeable — Upgradeable internal contract (CrossChainControllerUpgradeRev3) holding admin privileges over 1 function across 274 contracts. Implementation upgradeable via Aave Governance V3. Reachable token value: $20.04B."
-        },
-        {
-          "name": "PayloadsController",
-          "value": "$78.9M reachable",
-          "description": "governance · Upgradeable — Upgradeable internal contract (PayloadsController) holding admin privileges over 6 functions across 274 contracts. Implementation upgradeable via Aave Governance V3. Reachable token value: $20.04B."
         }
       ],
       "updatedAt": "2026-05-06",
       "url": "https://www.defiscan.info/protocol/aave-v3",
       "note": "Review covers Ethereum. The headline and the findings are the ones DeFiScan’s own page derives from this review, under its rules and in its words. DeFiScan’s review date is 2026-05-06; the compiled JSON was rebuilt on 2026-05-28.",
-      "extra": {
-        "findings": [
-          {
-            "title": "2 EOAs with permissioned access",
-            "severity": "critical",
-            "category": null,
-            "description": "Externally owned accounts can execute critical functions affecting up to $724K in TVL."
-          },
-          {
-            "title": "10 multisigs with permissioned access",
-            "severity": "warning",
-            "category": null,
-            "description": "Multisig wallets provide distributed control but still require trust in a known group of signers. Aave Horizon Admin (4-of-6 Multisig), Aave Protocol Emergency Guardian (5/9 Safe), 3 of 4 (75%) Multisig, GHO Risk Council (3/4 Safe), Aave Guardian (5-of-9 Multisig), 2 of 3 (67%) Multisig, Risk Stewards Council (2/2 Safe), Aave Recovery Guardian (3-of-5 Multisig), Treasury Steward Guardian (3/5 Safe), Clinic Cleanup Safe (3/5)."
-          },
-          {
-            "title": "$20.74B TVS",
-            "severity": "info",
-            "category": null,
-            "description": "Total Value Secured by the protocol: $49.0M in TVL (funds locked in protocol contracts) and $20.69B in protocol token market cap."
-          },
-          {
-            "title": "43 external vendors",
-            "severity": "warning",
-            "category": null,
-            "description": "The protocol depends on 163 external contracts from 43 vendors, introducing third-party risk. A failure or compromise in any dependency could affect protocol operations."
-          },
-          {
-            "title": "358 out of 1030 functions with potential impact on funds have mitigations",
-            "severity": "info",
-            "category": null,
-            "description": "Taking into account only functions which can impact funds. Mitigations include time delays (3 days) and additional safeguards."
-          }
-        ]
-      },
+      "blocks": [
+        {
+          "type": "findings",
+          "items": [
+            {
+              "title": "2 EOAs with permissioned access",
+              "severity": "critical",
+              "category": null,
+              "description": "Externally owned accounts can execute critical functions affecting up to $724K in TVL."
+            },
+            {
+              "title": "10 multisigs with permissioned access",
+              "severity": "warning",
+              "category": null,
+              "description": "Multisig wallets provide distributed control but still require trust in a known group of signers. Aave Horizon Admin (4-of-6 Multisig), Aave Protocol Emergency Guardian (5/9 Safe), 3 of 4 (75%) Multisig, GHO Risk Council (3/4 Safe), Aave Guardian (5-of-9 Multisig), 2 of 3 (67%) Multisig, Risk Stewards Council (2/2 Safe), Aave Recovery Guardian (3-of-5 Multisig), Treasury Steward Guardian (3/5 Safe), Clinic Cleanup Safe (3/5)."
+            },
+            {
+              "title": "$20.74B TVS",
+              "severity": "info",
+              "category": null,
+              "description": "Total Value Secured by the protocol: $49.0M in TVL (funds locked in protocol contracts) and $20.69B in protocol token market cap."
+            },
+            {
+              "title": "43 external vendors",
+              "severity": "warning",
+              "category": null,
+              "description": "The protocol depends on 163 external contracts from 43 vendors, introducing third-party risk. A failure or compromise in any dependency could affect protocol operations."
+            },
+            {
+              "title": "358 out of 1030 functions with potential impact on funds have mitigations",
+              "severity": "info",
+              "category": null,
+              "description": "Taking into account only functions which can impact funds. Mitigations include time delays (3 days) and additional safeguards."
+            }
+          ]
+        },
+        {
+          "type": "facts",
+          "title": "Governance",
+          "items": [
+            {
+              "name": "Framework",
+              "value": "Aave Governance v3"
+            },
+            {
+              "name": "Vote execution",
+              "value": "onchain"
+            },
+            {
+              "name": "Voting unit",
+              "value": "AAVE, stkAAVE, and aAAVE"
+            },
+            {
+              "name": "Proposal requirements",
+              "value": "80k AAVE power"
+            },
+            {
+              "name": "Proposal period",
+              "value": "3 days"
+            },
+            {
+              "name": "Execution delay",
+              "value": "1 day"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Voting process",
+          "paragraphs": [
+            "Quorum: 320k AAVE (1.32M AAVE if sensitive)."
+          ]
+        },
+        {
+          "type": "bars",
+          "title": "Funds held by contracts",
+          "scale": "USD held by each contract in DeFiScan’s funds list",
+          "items": [
+            {
+              "label": "AaveEcosystemReserveV2",
+              "value": 49028945.50219056,
+              "display": "$49.0M"
+            },
+            {
+              "label": "Fund",
+              "value": 38536168.46965432,
+              "display": "$38.5M"
+            },
+            {
+              "label": "Fund",
+              "value": 30401756.630854387,
+              "display": "$30.4M"
+            },
+            {
+              "label": "CollectorWithCustomImpl",
+              "value": 29898354.003599714,
+              "display": "$29.9M"
+            },
+            {
+              "label": "Fund",
+              "value": 1133.6093736192352,
+              "display": "$1K"
+            },
+            {
+              "label": "PoolInstance",
+              "value": 1037.673600967855,
+              "display": "$1K"
+            },
+            {
+              "label": "Fund",
+              "value": 0.000600851723472771,
+              "display": "$0"
+            },
+            {
+              "label": "Fund",
+              "value": 0.000600851723472771,
+              "display": "$0"
+            },
+            {
+              "label": "PoolInstance",
+              "value": 0.0005252991805194622,
+              "display": "$0"
+            },
+            {
+              "label": "PoolInstance",
+              "value": 0.0005252991805194622,
+              "display": "$0"
+            }
+          ]
+        },
+        {
+          "type": "bars",
+          "title": "Token supply value",
+          "scale": "USD value of each token’s supply, from DeFiScan’s funds list",
+          "items": [
+            {
+              "label": "ATokenInstance (aEthWETH)",
+              "value": 3786968770.989032,
+              "display": "$3.79B"
+            },
+            {
+              "label": "ATokenInstance (aEthUSDT)",
+              "value": 2474067539.282222,
+              "display": "$2.47B"
+            },
+            {
+              "label": "ATokenInstance (aEthWBTC)",
+              "value": 2223490362.509442,
+              "display": "$2.22B"
+            },
+            {
+              "label": "ATokenInstance (aEthweETH)",
+              "value": 2094797405.734307,
+              "display": "$2.09B"
+            },
+            {
+              "label": "ATokenInstance (aEthUSDC)",
+              "value": 2039431740.0699198,
+              "display": "$2.04B"
+            },
+            {
+              "label": "ATokenInstance (aEthwstETH)",
+              "value": 1510797509.9217553,
+              "display": "$1.51B"
+            },
+            {
+              "label": "ATokenInstance (aEthcbBTC)",
+              "value": 1216340121.7728014,
+              "display": "$1.22B"
+            },
+            {
+              "label": "ATokenInstance (aEthrsETH)",
+              "value": 942950602.3083371,
+              "display": "$943.0M"
+            },
+            {
+              "label": "Gho Token (GHO)",
+              "value": 584934400,
+              "display": "$584.9M"
+            },
+            {
+              "label": "ATokenInstance (aEthUSDe)",
+              "value": 344986480.36189795,
+              "display": "$345.0M"
+            },
+            {
+              "label": "ATokenInstance (aHorRwaRLUSD)",
+              "value": 264102458.0931795,
+              "display": "$264.1M"
+            },
+            {
+              "label": "aHorRwaRLUSD",
+              "value": 263422791.26600102,
+              "display": "$263.4M"
+            },
+            {
+              "label": "ATokenInstance (aEthsUSDe)",
+              "value": 242839961.80408034,
+              "display": "$242.8M"
+            },
+            {
+              "label": "ATokenInstance (aEthUSDtb)",
+              "value": 238590552.08556324,
+              "display": "$238.6M"
+            },
+            {
+              "label": "stkAAVE",
+              "value": 235870750.5253584,
+              "display": "$235.9M"
+            },
+            {
+              "label": "ATokenInstance (aEthosETH)",
+              "value": 208778893.8793023,
+              "display": "$208.8M"
+            },
+            {
+              "label": "StakedAaveV3 (stkAAVE)",
+              "value": 168456541.3961265,
+              "display": "$168.5M"
+            },
+            {
+              "label": "ATokenInstance (aEthGHO)",
+              "value": 165066009.3027379,
+              "display": "$165.1M"
+            },
+            {
+              "label": "ATokenInstance (aEthDAI)",
+              "value": 148271277.68143407,
+              "display": "$148.3M"
+            },
+            {
+              "label": "ATokenInstance (aEthLBTC)",
+              "value": 140860419.12057728,
+              "display": "$140.9M"
+            },
+            {
+              "label": "ATokenInstance (aEthtBTC)",
+              "value": 140329547.99344745,
+              "display": "$140.3M"
+            },
+            {
+              "label": "ATokenInstance (aEthLidowstETH)",
+              "value": 125816654.28035931,
+              "display": "$125.8M"
+            },
+            {
+              "label": "RwaATokenInstance (aHorRwaUSCC)",
+              "value": 121710730.21467832,
+              "display": "$121.7M"
+            },
+            {
+              "label": "ATokenInstance (aEthLINK)",
+              "value": 86452794.53974088,
+              "display": "$86.5M"
+            },
+            {
+              "label": "ATokenInstance (aEthrETH)",
+              "value": 85651213.70650816,
+              "display": "$85.7M"
+            },
+            {
+              "label": "ATokenInstance (aEthLidoGHO)",
+              "value": 72678207.63069393,
+              "display": "$72.7M"
+            },
+            {
+              "label": "ATokenWithDelegationInstance (aEthAAVE)",
+              "value": 66848883.89402677,
+              "display": "$66.8M"
+            },
+            {
+              "label": "RwaATokenInstance (aHorRwaUSTB)",
+              "value": 66568102.9609578,
+              "display": "$66.6M"
+            },
+            {
+              "label": "ATokenInstance (aEthXAUt)",
+              "value": 62357274.466212496,
+              "display": "$62.4M"
+            },
+            {
+              "label": "aEthAAVE",
+              "value": 60952410.4212481,
+              "display": "$61.0M"
+            },
+            {
+              "label": "aEthLidoWETH",
+              "value": 56194608.278158806,
+              "display": "$56.2M"
+            },
+            {
+              "label": "ATokenInstance (aEthEURC)",
+              "value": 53478344.923239134,
+              "display": "$53.5M"
+            },
+            {
+              "label": "ATokenInstance (aEthUSDG)",
+              "value": 52091266.57520893,
+              "display": "$52.1M"
+            },
+            {
+              "label": "ATokenInstance (aEthLidotETH)",
+              "value": 41011420.10203181,
+              "display": "$41.0M"
+            },
+            {
+              "label": "ATokenInstance (aEthPT_srUSDe_25JUN2026)",
+              "value": 40626641.22708605,
+              "display": "$40.6M"
+            },
+            {
+              "label": "ATokenInstance (aEthLidoWETH)",
+              "value": 36578045.1158748,
+              "display": "$36.6M"
+            },
+            {
+              "label": "ATokenInstance (aHorRwaGHO)",
+              "value": 34691868.88042361,
+              "display": "$34.7M"
+            },
+            {
+              "label": "ATokenInstance (aEthUSDS)",
+              "value": 29388393.9837966,
+              "display": "$29.4M"
+            },
+            {
+              "label": "aEthRLUSD",
+              "value": 23103707.48131511,
+              "display": "$23.1M"
+            },
+            {
+              "label": "RwaATokenInstance (aHorRwaJAAA)",
+              "value": 17298077.7934427,
+              "display": "$17.3M"
+            },
+            {
+              "label": "ATokenInstance (aEthPYUSD)",
+              "value": 16561203.835765855,
+              "display": "$16.6M"
+            },
+            {
+              "label": "ATokenInstance (aEthPT_USDG_28MAY2026)",
+              "value": 14345473.953399032,
+              "display": "$14.3M"
+            },
+            {
+              "label": "ATokenInstance (aEthRLUSD)",
+              "value": 12291578.99846256,
+              "display": "$12.3M"
+            },
+            {
+              "label": "ATokenInstance (aEthezETH)",
+              "value": 12199874.589098973,
+              "display": "$12.2M"
+            },
+            {
+              "label": "ATokenInstance (aEthFBTC)",
+              "value": 9600315.303468887,
+              "display": "$9.6M"
+            },
+            {
+              "label": "ATokenInstance (aHorRwaUSDC)",
+              "value": 8246765.644749174,
+              "display": "$8.2M"
+            },
+            {
+              "label": "ATokenInstance (aEthcbETH)",
+              "value": 8149698.590444951,
+              "display": "$8.1M"
+            },
+            {
+              "label": "ATokenInstance (aEtheBTC)",
+              "value": 7552374.003770165,
+              "display": "$7.6M"
+            },
+            {
+              "label": "aHorRwaVBILL",
+              "value": 7250000,
+              "display": "$7.3M"
+            },
+            {
+              "label": "RwaATokenInstance (aHorRwaVBILL)",
+              "value": 6250000,
+              "display": "$6.3M"
+            },
+            {
+              "label": "ATokenInstance (aEthLidoUSDC)",
+              "value": 3629551.498609192,
+              "display": "$3.6M"
+            },
+            {
+              "label": "ATokenInstance (aEthsyrupUSDT)",
+              "value": 3567836.392515185,
+              "display": "$3.6M"
+            },
+            {
+              "label": "ATokenInstance (aEthCRV)",
+              "value": 2166257.6453091674,
+              "display": "$2.2M"
+            },
+            {
+              "label": "ATokenInstance (aEthUNI)",
+              "value": 2130479.030057706,
+              "display": "$2.1M"
+            },
+            {
+              "label": "ATokenInstance (aEthLUSD)",
+              "value": 2005469.836104066,
+              "display": "$2.0M"
+            },
+            {
+              "label": "ATokenInstance (aEthRPL)",
+              "value": 687017.1886439493,
+              "display": "$687K"
+            },
+            {
+              "label": "ATokenInstance (aEthLidoezETH)",
+              "value": 383328.96226260945,
+              "display": "$383K"
+            },
+            {
+              "label": "ATokenInstance (aEthLidoUSDS)",
+              "value": 259504.70143101361,
+              "display": "$260K"
+            },
+            {
+              "label": "ATokenInstance (aEth1INCH)",
+              "value": 254508.8202629615,
+              "display": "$255K"
+            },
+            {
+              "label": "ATokenInstance (aEthtETH)",
+              "value": 253368.9667519176,
+              "display": "$253K"
+            },
+            {
+              "label": "ATokenInstance (aEtheUSDe)",
+              "value": 252435.7064317559,
+              "display": "$252K"
+            },
+            {
+              "label": "ATokenInstance (aEthcrvUSD)",
+              "value": 213023.1639343273,
+              "display": "$213K"
+            },
+            {
+              "label": "ATokenInstance (aEthLDO)",
+              "value": 209385.54690792953,
+              "display": "$209K"
+            },
+            {
+              "label": "ATokenInstance (aEthMKR)",
+              "value": 203224.65375367147,
+              "display": "$203K"
+            },
+            {
+              "label": "ATokenInstance (aEthETHx)",
+              "value": 199278.99949036416,
+              "display": "$199K"
+            },
+            {
+              "label": "ATokenInstance (aEthENS)",
+              "value": 96436.55525976,
+              "display": "$96K"
+            },
+            {
+              "label": "ATokenInstance (aEthSNX)",
+              "value": 82345.26549035442,
+              "display": "$82K"
+            },
+            {
+              "label": "ATokenInstance (aEthPT_sUSDe_7MAY2026)",
+              "value": 67492.07052687062,
+              "display": "$67K"
+            },
+            {
+              "label": "ATokenInstance (aEthBAL)",
+              "value": 59663.87534261207,
+              "display": "$60K"
+            },
+            {
+              "label": "ATokenInstance (aEthFRAX)",
+              "value": 58751.274021303114,
+              "display": "$59K"
+            },
+            {
+              "label": "ATokenInstance (aEthsDAI)",
+              "value": 50595.377755617075,
+              "display": "$51K"
+            },
+            {
+              "label": "ATokenInstance (aEthLidosUSDe)",
+              "value": 45947.21979976547,
+              "display": "$46K"
+            },
+            {
+              "label": "ATokenInstance (aEthmUSD)",
+              "value": 43073.53217132517,
+              "display": "$43K"
+            },
+            {
+              "label": "ATokenInstance (aEthPT_USDe_25SEP2025)",
+              "value": 27817.846170031386,
+              "display": "$28K"
+            },
+            {
+              "label": "ATokenInstance (aEthPT_sUSDe_5FEB_2026)",
+              "value": 20734.338287742234,
+              "display": "$21K"
+            },
+            {
+              "label": "ATokenInstance (aEthEtherFiFRAX)",
+              "value": 14983.721461791212,
+              "display": "$15K"
+            },
+            {
+              "label": "ATokenInstance (aEthBTCb)",
+              "value": 14731.02425550628,
+              "display": "$15K"
+            },
+            {
+              "label": "ATokenInstance (aEthLidorsETH)",
+              "value": 10709.765993845924,
+              "display": "$11K"
+            },
+            {
+              "label": "ATokenInstance (aEthEtherFiUSDC)",
+              "value": 8700.540315410033,
+              "display": "$9K"
+            },
+            {
+              "label": "ATokenInstance (aEthEtherFiweETH)",
+              "value": 8653.182669276097,
+              "display": "$9K"
+            },
+            {
+              "label": "ATokenInstance (aEthKNC)",
+              "value": 7897.016812562266,
+              "display": "$8K"
+            },
+            {
+              "label": "ATokenInstance (aEthPT_USDe_27NOV2025)",
+              "value": 3658.723109828757,
+              "display": "$4K"
+            },
+            {
+              "label": "ATokenInstance (aEthPT_srUSDe_2APR2026)",
+              "value": 3336.2788989085593,
+              "display": "$3K"
+            },
+            {
+              "label": "ATokenInstance (aEthPT_sUSDE_25SEP2025)",
+              "value": 2106.765495225798,
+              "display": "$2K"
+            },
+            {
+              "label": "ATokenInstance (aEthPT_USDE_5FEB_2026)",
+              "value": 1802.0185867273042,
+              "display": "$2K"
+            },
+            {
+              "label": "ATokenInstance (aEthPT_sUSDe_27NOV2025)",
+              "value": 1195.124945876453,
+              "display": "$1K"
+            },
+            {
+              "label": "ATokenInstance (aEthPT_eUSDe_14AUG2025)",
+              "value": 791.8599722362699,
+              "display": "$792"
+            },
+            {
+              "label": "ATokenInstance (aEthPT_USDe_7MAY2026)",
+              "value": 475.3368154605984,
+              "display": "$475"
+            },
+            {
+              "label": "ATokenInstance (aEthPT_sUSDE_31JUL2025)",
+              "value": 330.90603309099424,
+              "display": "$331"
+            },
+            {
+              "label": "ATokenInstance (aEthPT_eUSDE_29MAY2025)",
+              "value": 212.88073066279446,
+              "display": "$213"
+            },
+            {
+              "label": "ATokenInstance (aEthFXS)",
+              "value": 181.385324300904,
+              "display": "$181"
+            },
+            {
+              "label": "ATokenInstance (aEthPT_USDe_31JUL2025)",
+              "value": 149.4331368564101,
+              "display": "$149"
+            },
+            {
+              "label": "ATokenInstance (aEthEtherFiPYUSD)",
+              "value": 111.73473697920001,
+              "display": "$112"
+            },
+            {
+              "label": "aEthEtherFiPYUSD",
+              "value": 111.600816,
+              "display": "$112"
+            },
+            {
+              "label": "ATokenInstance (aEthSTG)",
+              "value": 75.79569327288286,
+              "display": "$76"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Admins",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Admin"
+            },
+            {
+              "key": "type",
+              "label": "Type"
+            },
+            {
+              "key": "governance",
+              "label": "Governance"
+            },
+            {
+              "key": "capital",
+              "label": "Reachable capital",
+              "format": "usd"
+            },
+            {
+              "key": "tokens",
+              "label": "Reachable token value",
+              "format": "usd"
+            },
+            {
+              "key": "about",
+              "label": "About"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Executor",
+              "type": "Immutable",
+              "governance": "Yes",
+              "capital": 78928337.18044184,
+              "tokens": 20041553431.481884,
+              "about": "Internal protocol contract (Executor) holding admin-role privileges over 721 functions across 274 contracts; itself controlled by Aave Governance V3 (Executor 0x5300A1a1...). Direct capital exposure:…"
+            },
+            {
+              "name": "PoolAddressesProvider",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 1037.673600967855,
+              "tokens": 18488848668.042088,
+              "about": "Internal protocol contract (PoolAddressesProvider) holding admin-role privileges over 4 functions across 201 contracts; itself controlled by Aave Governance V3 (Executor 0x5300A1a1...). Direct capita…"
+            },
+            {
+              "name": "PoolConfiguratorInstance",
+              "type": "Upgradeable",
+              "governance": null,
+              "capital": 1037.673600967855,
+              "tokens": 18488848668.042088,
+              "about": "Upgradeable internal contract (PoolConfiguratorInstance) holding admin privileges over 291 functions across 138 contracts. Implementation upgradeable via Aave Governance V3. Direct capital exposure:…"
+            },
+            {
+              "name": "Umbrella",
+              "type": "Upgradeable",
+              "governance": null,
+              "capital": 29899391.677200682,
+              "tokens": 18488848668.042088,
+              "about": "Upgradeable internal contract (Umbrella) holding admin privileges over 30 functions across 7 contracts. Implementation upgradeable via Aave Governance V3. Reachable token value: $18.49B."
+            },
+            {
+              "name": "PoolAddressesProvider",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 1037.674651566216,
+              "tokens": 19288130040.90657,
+              "about": "Internal protocol contract (PoolAddressesProvider) holding admin-role privileges over 4 functions across 201 contracts; itself controlled by Aave Governance V3 (Executor 0x5300A1a1...). Reachable tok…"
+            },
+            {
+              "name": "PoolAddressesProvider",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 1037.673600967855,
+              "tokens": 18488881117.22127,
+              "about": "Internal protocol contract (PoolAddressesProvider) holding admin-role privileges over 4 functions across 201 contracts; itself controlled by Aave Governance V3 (Executor 0x5300A1a1...). Reachable tok…"
+            },
+            {
+              "name": "PoolAddressesProvider",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 1037.674651566216,
+              "tokens": 19288130040.906574,
+              "about": "Internal protocol contract (PoolAddressesProvider) holding admin-role privileges over 4 functions across 201 contracts; itself controlled by Aave Governance V3 (Executor 0x5300A1a1...). Reachable tok…"
+            },
+            {
+              "name": "PoolConfiguratorInstance",
+              "type": "Upgradeable",
+              "governance": null,
+              "capital": 1037.674651566216,
+              "tokens": 19288130040.906574,
+              "about": "Upgradeable internal contract (PoolConfiguratorInstance) holding admin privileges over 55 functions across 186 contracts. Implementation upgradeable via Aave Governance V3. Reachable token value: $19…"
+            },
+            {
+              "name": "PoolConfiguratorInstance",
+              "type": "Upgradeable",
+              "governance": null,
+              "capital": 0,
+              "tokens": 32449.17918345654,
+              "about": "Upgradeable internal contract (PoolConfiguratorInstance) holding admin privileges over 32 functions across 154 contracts. Implementation upgradeable via Aave Governance V3. Reachable token value: $32…"
+            },
+            {
+              "name": "PoolConfiguratorInstance",
+              "type": "Upgradeable",
+              "governance": null,
+              "capital": 1037.674651566216,
+              "tokens": 19288130040.906574,
+              "about": "Upgradeable internal contract (PoolConfiguratorInstance) holding admin privileges over 48 functions across 185 contracts. Implementation upgradeable via Aave Governance V3. Reachable token value: $19…"
+            },
+            {
+              "name": "Aave Horizon Admin (4-of-6 Multisig)",
+              "type": "Multisig",
+              "governance": null,
+              "capital": 1037.674651566216,
+              "tokens": 7146261996.318755,
+              "about": "4-of-6 Gnosis Safe acting as the primary admin of the Aave Horizon (RWA) market. Holds POOL_ADMIN_ROLE and EMERGENCY_ADMIN_ROLE on the Horizon ACLManager (0xEFD5df7b...) and DEFAULT_ADMIN_ROLE on the…"
+            },
+            {
+              "name": "Unknown (0x9821...Ae34)",
+              "type": "Unknown",
+              "governance": null,
+              "capital": 1037.674651566216,
+              "tokens": 19288130040.906574,
+              "about": "Unverified contract or unlabelled address controlling 51 functions across 201 contracts. Reachable token value: $19.29B."
+            },
+            {
+              "name": "Unknown (0xFCE5...171E)",
+              "type": "Unknown",
+              "governance": null,
+              "capital": 1037.674651566216,
+              "tokens": 19288130040.906574,
+              "about": "Unverified contract or unlabelled address controlling 51 functions across 201 contracts. Reachable token value: $19.29B."
+            },
+            {
+              "name": "GhoDirectMinter",
+              "type": "Upgradeable",
+              "governance": null,
+              "capital": 1037.674651566216,
+              "tokens": 19873064440.906574,
+              "about": "Upgradeable internal contract (GhoDirectMinter) holding admin privileges over 53 functions across 202 contracts. Implementation upgradeable via Aave Governance V3. Reachable token value: $19.87B."
+            },
+            {
+              "name": "Aave Protocol Emergency Guardian (5/9 Safe)",
+              "type": "Multisig",
+              "governance": null,
+              "capital": 1037.674651566216,
+              "tokens": 19288162490.08576,
+              "about": "5-of-9 Gnosis Safe holding EMERGENCY_ADMIN_ROLE on three ACLManagers (main V3, Lido, EtherFi markets). Permissions are pause-only: setReservePause / setPoolPause (freeze deposits, withdrawals, borrow…"
+            },
+            {
+              "name": "GhoDirectMinter",
+              "type": "Upgradeable",
+              "governance": null,
+              "capital": 1037.674651566216,
+              "tokens": 19873064440.906578,
+              "about": "Upgradeable internal contract (GhoDirectMinter) holding admin privileges over 53 functions across 202 contracts. Implementation upgradeable via Aave Governance V3. Reachable token value: $19.87B."
+            },
+            {
+              "name": "GhoAaveSteward",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 1037.674651566216,
+              "tokens": 19288130040.906574,
+              "about": "Internal protocol contract (GhoAaveSteward) operated by the 3-of-4 GHO Risk Council Safe (RISK_COUNCIL = 0x8513e6F3...) within DAO-configured bounds; owned by Aave Governance V3 Executor 0x5300A1a1..…"
+            },
+            {
+              "name": "RiskSteward",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 1037.674651566216,
+              "tokens": 19288130040.906574,
+              "about": "Internal protocol contract (RiskSteward Core) operated by the 2-of-2 Risk Stewards Council Safe (RISK_COUNCIL = 0x47c71dFE...) within DAO-configured bounds; owned by Aave Governance V3 Executor 0x530…"
+            },
+            {
+              "name": "Executor",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 1037.674651566216,
+              "tokens": 7146261996.318755,
+              "about": "Internal protocol contract (Executor) holding admin-role privileges over 38 functions across 202 contracts; itself controlled by Aave Governance V3 (Executor 0x5300A1a1...). Reachable token value: $7…"
+            },
+            {
+              "name": "3 of 4 (75%) Multisig",
+              "type": "Multisig",
+              "governance": null,
+              "capital": 1037.674651566216,
+              "tokens": 7146261996.318755,
+              "about": "3 of 4 (75%) Gnosis Safe controlling 34 permissioned functions across 201 contracts. Reachable token value: $7.15B."
+            },
+            {
+              "name": "GhoDirectMinter",
+              "type": "Upgradeable",
+              "governance": null,
+              "capital": 1037.674651566216,
+              "tokens": 7731196396.318755,
+              "about": "Upgradeable internal contract (GhoDirectMinter) holding admin privileges over 36 functions across 202 contracts. Implementation upgradeable via Aave Governance V3. Reachable token value: $7.73B."
+            },
+            {
+              "name": "CapsPlusRiskSteward",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 1037.673600967855,
+              "tokens": 18488881117.22127,
+              "about": "Internal protocol contract (CapsPlusRiskSteward) operated by the 2-of-2 Risk Stewards Council Safe (RISK_COUNCIL = 0x47c71dFE...) within DAO-configured bounds. Single function updateCaps adjusts borr…"
+            },
+            {
+              "name": "RiskSteward",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 1037.673600967855,
+              "tokens": 18488881117.22127,
+              "about": "Internal protocol contract (RiskSteward Lido) operated by the 2-of-2 Risk Stewards Council Safe (RISK_COUNCIL = 0x47c71dFE...) within DAO-configured bounds; owned by Aave Governance V3 Executor 0x530…"
+            },
+            {
+              "name": "Unknown (0x223d...d974)",
+              "type": "Unknown",
+              "governance": null,
+              "capital": 0,
+              "tokens": 0,
+              "about": "Unverified contract or unlabelled address controlling 14 functions across 3 contracts. Reachable token value: $0."
+            },
+            {
+              "name": "GhoBucketSteward",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 0,
+              "tokens": 584934400,
+              "about": "Internal protocol contract (GhoBucketSteward) operated by the 3-of-4 GHO Risk Council Safe (RISK_COUNCIL = 0x8513e6F3...) within DAO-configured bounds; owned by Aave Governance V3 Executor 0x5300A1a1…"
+            },
+            {
+              "name": "GhoFlashMinter",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 0,
+              "tokens": 584934400,
+              "about": "Internal protocol contract (GhoFlashMinter) holding admin-role privileges over 2 functions across 1 contract; itself controlled by Aave Governance V3 (Executor 0x5300A1a1...). Reachable token value:…"
+            },
+            {
+              "name": "GhoDirectFacilitator",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 0,
+              "tokens": 584934400,
+              "about": "Internal protocol contract (GhoDirectFacilitator) holding admin-role privileges over 2 functions across 1 contract; itself controlled by Aave Governance V3 (Executor 0x5300A1a1...). Reachable token v…"
+            },
+            {
+              "name": "GhoDirectFacilitator",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 0,
+              "tokens": 584934400,
+              "about": "Internal protocol contract (GhoDirectFacilitator) holding admin-role privileges over 2 functions across 1 contract; itself controlled by Aave Governance V3 (Executor 0x5300A1a1...). Reachable token v…"
+            },
+            {
+              "name": "ProxyAdmin",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 78928337.18044184,
+              "tokens": 20041553431.481888,
+              "about": "Internal protocol contract (ProxyAdmin) holding admin-role privileges over 16 functions across 274 contracts; itself controlled by Aave Governance V3 (Executor 0x5300A1a1...). Direct capital exposure…"
+            },
+            {
+              "name": "GHO Risk Council (3/4 Safe)",
+              "type": "Multisig",
+              "governance": null,
+              "capital": 1037.674651566216,
+              "tokens": 5479131449.863684,
+              "about": "3 of 4 Gnosis Safe operating Aave's GHO Risk Stewards (RISK_COUNCIL on GhoAaveSteward 0x5C905d... and GhoBucketSteward 0x46Aa10...). Within DAO-set bounds the council can adjust GHO borrow rate / bor…"
+            },
+            {
+              "name": "ProxyAdmin",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 78928337.18044184,
+              "tokens": 20041553431.481884,
+              "about": "Internal protocol contract (ProxyAdmin) holding admin-role privileges over 4 functions across 274 contracts; itself controlled by Aave Governance V3 (Executor 0x5300A1a1...). Reachable token value: $…"
+            },
+            {
+              "name": "ProxyAdmin",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 1037.674651566216,
+              "tokens": 19859361982.813396,
+              "about": "Internal protocol contract (ProxyAdmin) holding admin-role privileges over 2 functions across 203 contracts; itself controlled by Aave Governance V3 (Executor 0x5300A1a1...). Reachable token value: $…"
+            },
+            {
+              "name": "ProxyAdmin",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 1037.674651566216,
+              "tokens": 19827375786.626217,
+              "about": "Internal protocol contract (ProxyAdmin) holding admin-role privileges over 2 functions across 203 contracts; itself controlled by Aave Governance V3 (Executor 0x5300A1a1...). Reachable token value: $…"
+            },
+            {
+              "name": "Aave Guardian (5-of-9 Multisig)",
+              "type": "Multisig",
+              "governance": null,
+              "capital": 0,
+              "tokens": 0,
+              "about": "Aave DAO's Guardian Safe (5-of-9 multisig). Holds the `guardian` role on Governance V3 and PayloadsController, plus `SOLVE_EMERGENCY_ROLE` on GranularGuardianAccessControl. Powers are limited to veto…"
+            },
+            {
+              "name": "CrossChainControllerUpgradeRev3",
+              "type": "Upgradeable",
+              "governance": "Yes",
+              "capital": 78928337.18044184,
+              "tokens": 20041553431.481884,
+              "about": "Upgradeable internal contract (CrossChainControllerUpgradeRev3) holding admin privileges over 1 function across 274 contracts. Implementation upgradeable via Aave Governance V3. Reachable token value…"
+            },
+            {
+              "name": "PayloadsController",
+              "type": "Upgradeable",
+              "governance": "Yes",
+              "capital": 78928337.18044184,
+              "tokens": 20041553431.481884,
+              "about": "Upgradeable internal contract (PayloadsController) holding admin privileges over 6 functions across 274 contracts. Implementation upgradeable via Aave Governance V3. Reachable token value: $20.04B."
+            },
+            {
+              "name": "GranularGuardianAccessControl",
+              "type": "Immutable",
+              "governance": "Yes",
+              "capital": 78928337.18044184,
+              "tokens": 20041553431.481884,
+              "about": "Internal protocol contract (GranularGuardianAccessControl) holding admin-role privileges over 3 functions across 274 contracts; itself controlled by Aave Governance V3 (Executor 0x5300A1a1...). Reach…"
+            },
+            {
+              "name": "2 of 3 (67%) Multisig",
+              "type": "Multisig",
+              "governance": null,
+              "capital": 0,
+              "tokens": 0,
+              "about": "2 of 3 (67%) Gnosis Safe controlling 2 permissioned functions across 0 contracts."
+            },
+            {
+              "name": "AaveEcosystemReserveController",
+              "type": "Immutable",
+              "governance": "Yes",
+              "capital": 49029983.175791524,
+              "tokens": 18488848668.042088,
+              "about": "Internal protocol contract (AaveEcosystemReserveController) holding admin-role privileges over 8 functions across 140 contracts; itself controlled by Aave Governance V3 (Executor 0x5300A1a1...). Dire…"
+            },
+            {
+              "name": "ClinicSteward",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 29899391.677200682,
+              "tokens": 18488848668.042088,
+              "about": "Internal protocol contract (ClinicSteward) operated by the Clinic Cleanup Safe (3-of-5 0xdeadD8aB...) and a hot-wallet bot (0x3Cbded22...) holding CLEANUP_ROLE; owned by Aave Governance V3 Executor 0…"
+            },
+            {
+              "name": "ClinicSteward",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 29899391.677200682,
+              "tokens": 18488848668.042088,
+              "about": "Internal protocol contract (ClinicSteward) operated by the Clinic Cleanup Safe (3-of-5 0xdeadD8aB...) and a hot-wallet bot (0x3Cbded22...) holding CLEANUP_ROLE; owned by Aave Governance V3 Executor 0…"
+            },
+            {
+              "name": "PoolExposureSteward",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 29899391.677200682,
+              "tokens": 18488848668.042088,
+              "about": "Internal protocol contract (PoolExposureSteward) holding FUNDS_ADMIN on the AaveCollector to manage Treasury exposure to Aave V2/V3 pools. Owned by Aave Governance V3 Executor 0x5300A1a1...; the 3-of…"
+            },
+            {
+              "name": "ClinicStewardV2",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 29899391.677200682,
+              "tokens": 18488848668.042088,
+              "about": "Internal protocol contract (ClinicStewardV2) operated by the Clinic Cleanup Safe (3-of-5 0xdeadD8aB...) and a hot-wallet bot (0x9148eCDA...) holding CLEANUP_ROLE; owned by Aave Governance V3 Executor…"
+            },
+            {
+              "name": "ClinicStewardV2",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 29899391.677200682,
+              "tokens": 18488848668.042088,
+              "about": "Internal protocol contract (ClinicStewardV2) operated by the Clinic Cleanup Safe (3-of-5 0xdeadD8aB...) and a hot-wallet bot (0x9148eCDA...) holding CLEANUP_ROLE; owned by Aave Governance V3 Executor…"
+            },
+            {
+              "name": "MainnetSwapSteward",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 29899391.677200682,
+              "tokens": 18488848668.042088,
+              "about": "Internal protocol contract (MainnetSwapSteward) holding FUNDS_ADMIN on the AaveCollector to execute treasury asset swaps. Owned by Aave Governance V3 Executor 0x5300A1a1...; the 3-of-5 Treasury Stewa…"
+            },
+            {
+              "name": "Executor",
+              "type": "Immutable",
+              "governance": "Yes",
+              "capital": 78928337.18044184,
+              "tokens": 20041553431.481884,
+              "about": "Internal protocol contract (Executor) holding admin-role privileges over 3 functions across 4 contracts; itself controlled by Aave Governance V3 (Executor 0x5300A1a1...). Reachable token value: $20.0…"
+            },
+            {
+              "name": "PoolInstance",
+              "type": "Upgradeable",
+              "governance": null,
+              "capital": 1037.673600967855,
+              "tokens": 18488848668.042088,
+              "about": "Upgradeable internal contract (PoolInstance) holding admin privileges over 528 functions across 138 contracts. Implementation upgradeable via Aave Governance V3. Reachable token value: $18.49B."
+            },
+            {
+              "name": "PoolInstance",
+              "type": "Upgradeable",
+              "governance": null,
+              "capital": 1037.674651566216,
+              "tokens": 19288130040.906574,
+              "about": "Upgradeable internal contract (PoolInstance) holding admin privileges over 72 functions across 157 contracts. Implementation upgradeable via Aave Governance V3. Reachable token value: $19.29B."
+            },
+            {
+              "name": "PoolInstance",
+              "type": "Upgradeable",
+              "governance": null,
+              "capital": 0,
+              "tokens": 32449.17918345654,
+              "about": "Upgradeable internal contract (PoolInstance) holding admin privileges over 32 functions across 154 contracts. Implementation upgradeable via Aave Governance V3. Reachable token value: $32.45K."
+            },
+            {
+              "name": "PoolInstance",
+              "type": "Upgradeable",
+              "governance": null,
+              "capital": 1037.674651566216,
+              "tokens": 19288130040.906574,
+              "about": "Upgradeable internal contract (PoolInstance) holding admin privileges over 80 functions across 185 contracts. Implementation upgradeable via Aave Governance V3. Reachable token value: $19.29B."
+            },
+            {
+              "name": "EmissionManager",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 0,
+              "tokens": 0,
+              "about": "Internal protocol contract (EmissionManager) holding admin-role privileges over 6 functions across 5 contracts; itself controlled by Aave Governance V3 (Executor 0x5300A1a1...). Reachable token value…"
+            },
+            {
+              "name": "Risk Stewards Council (2/2 Safe)",
+              "type": "Multisig",
+              "governance": null,
+              "capital": 1037.673600967855,
+              "tokens": 1285121601.3379319,
+              "about": "2 of 2 Gnosis Safe operating Aave's Core and Lido Risk Stewards (RISK_COUNCIL on RiskSteward 0x7e6a6B..., RiskSteward 0xBF79d8..., CapsPlusRiskSteward 0x1EBdbE...) and owner of the RiskOracle (0x7ABB…"
+            },
+            {
+              "name": "ProxyAdmin",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 29899391.677200682,
+              "tokens": 19073783068.042088,
+              "about": "Internal protocol contract (ProxyAdmin) holding admin-role privileges over 2 functions across 146 contracts; itself controlled by Aave Governance V3 (Executor 0x5300A1a1...). Reachable token value: $…"
+            },
+            {
+              "name": "ProxyAdmin",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 29899391.677200682,
+              "tokens": 18488848668.042088,
+              "about": "Internal protocol contract (ProxyAdmin) holding admin-role privileges over 2 functions across 146 contracts; itself controlled by Aave Governance V3 (Executor 0x5300A1a1...). Reachable token value: $…"
+            },
+            {
+              "name": "ProxyAdmin",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 29899391.677200682,
+              "tokens": 18488848668.042088,
+              "about": "Internal protocol contract (ProxyAdmin) holding admin-role privileges over 2 functions across 146 contracts; itself controlled by Aave Governance V3 (Executor 0x5300A1a1...). Reachable token value: $…"
+            },
+            {
+              "name": "ProxyAdmin",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 29899391.677200682,
+              "tokens": 18488848668.042088,
+              "about": "Internal protocol contract (ProxyAdmin) holding admin-role privileges over 2 functions across 146 contracts; itself controlled by Aave Governance V3 (Executor 0x5300A1a1...). Reachable token value: $…"
+            },
+            {
+              "name": "ProxyAdmin",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 29899391.677200682,
+              "tokens": 18488848668.042088,
+              "about": "Internal protocol contract (ProxyAdmin) holding admin-role privileges over 2 functions across 151 contracts; itself controlled by Aave Governance V3 (Executor 0x5300A1a1...). Reachable token value: $…"
+            },
+            {
+              "name": "Aave Recovery Guardian (3-of-5 Multisig)",
+              "type": "Multisig",
+              "governance": null,
+              "capital": 29899391.677200682,
+              "tokens": 4395352267.092372,
+              "about": "3-of-5 Gnosis Safe sharing Umbrella's DEFAULT_ADMIN_ROLE with the Aave Governance V3 Executor. Can update slashing configs and the deficit offset on Umbrella, but cannot redirect slashed funds — SLAS…"
+            },
+            {
+              "name": "ProxyAdmin",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 1037.673600967855,
+              "tokens": 18488848668.042088,
+              "about": "Internal protocol contract (ProxyAdmin) holding admin-role privileges over 2 functions across 140 contracts; itself controlled by Aave Governance V3 (Executor 0x5300A1a1...). Reachable token value: $…"
+            },
+            {
+              "name": "Executor",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 1037.673600967855,
+              "tokens": 18488848668.042088,
+              "about": "Internal protocol contract (Executor) holding admin-role privileges over 1 function across 140 contracts; itself controlled by Aave Governance V3 (Executor 0x5300A1a1...). Reachable token value: $18.…"
+            },
+            {
+              "name": "Treasury Steward Guardian (3/5 Safe)",
+              "type": "Multisig",
+              "governance": null,
+              "capital": 20391106.674651567,
+              "tokens": 782025202.6748813,
+              "about": "3 of 5 Gnosis Safe acting as guardian on MainnetSwapSteward 0xb7D402... and PoolExposureSteward 0x22aC12..., which together hold FUNDS_ADMIN on the AaveCollector and execute treasury swaps and Pool d…"
+            },
+            {
+              "name": "Clinic Cleanup Safe (3/5)",
+              "type": "Multisig",
+              "governance": null,
+              "capital": 723638.0236884663,
+              "tokens": 37477804.78523453,
+              "about": "3 of 5 Gnosis Safe holding CLEANUP_ROLE on the four ClinicStewards (0x7571F4..., 0xf00E2d..., 0x6A14eB..., 0xE1e62c...). The role can call batchRepayBadDebt and batchLiquidate, which pull AaveCollect…"
+            },
+            {
+              "name": "Clinic Cleanup Bot (V1)",
+              "type": "EOA",
+              "governance": null,
+              "capital": 14808.206883306219,
+              "tokens": 831921.4998380294,
+              "about": "Hot-wallet operator key holding CLEANUP_ROLE on ClinicSteward 0x7571F4... and ClinicSteward 0xf00E2d..., used to automate batchRepayBadDebt / batchLiquidate / renewAllowance calls against insolvent p…"
+            },
+            {
+              "name": "Clinic Cleanup Bot (V2)",
+              "type": "EOA",
+              "governance": null,
+              "capital": 723638.0236884663,
+              "tokens": 37477804.785234526,
+              "about": "Hot-wallet operator key holding CLEANUP_ROLE on ClinicStewardV2 0x6A14eB... and ClinicStewardV2 0xE1e62c..., used to automate batchRepayBadDebt / batchLiquidate / renewAllowance calls against insolve…"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Audits",
+          "columns": [
+            {
+              "key": "author",
+              "label": "Auditor",
+              "href": "url"
+            },
+            {
+              "key": "date",
+              "label": "Date"
+            },
+            {
+              "key": "scope",
+              "label": "Scope"
+            }
+          ],
+          "rows": [
+            {
+              "author": "OpenZeppelin",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2021-11-01_OpenZeppelin_AaveV3.pdf",
+              "date": "2021-11",
+              "scope": "V3 core"
+            },
+            {
+              "author": "Trail of Bits",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2022-01-07_TrailOfBits_AaveV3.pdf",
+              "date": "2022-01",
+              "scope": "V3 core"
+            },
+            {
+              "author": "PeckShield",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2022-01-14_PeckShield_AaveV3.pdf",
+              "date": "2022-01",
+              "scope": "V3 core"
+            },
+            {
+              "author": "Certora",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2022-01-24_Certora_AaveV3.pdf",
+              "date": "2022-01",
+              "scope": "V3 formal verification"
+            },
+            {
+              "author": "ABDK",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2022-01-27_ABDK_AaveV3.pdf",
+              "date": "2022-01",
+              "scope": "V3 core"
+            },
+            {
+              "author": "Sigma Prime",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2022-01-27_SigmaPrime_AaveV3.pdf",
+              "date": "2022-01",
+              "scope": "V3 core"
+            },
+            {
+              "author": "OpenZeppelin",
+              "url": "https://github.com/aave/gho-core/blob/main/audits/2022-08-12_Openzeppelin-v1.pdf",
+              "date": "2022-08",
+              "scope": "GHO stablecoin V1"
+            },
+            {
+              "author": "OpenZeppelin",
+              "url": "https://github.com/aave/gho-core/blob/main/audits/2022-11-10_Openzeppelin-v2.pdf",
+              "date": "2022-11",
+              "scope": "GHO stablecoin V2"
+            },
+            {
+              "author": "PeckShield",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2022-12-09_PeckShield_AaveV3-0-1.pdf",
+              "date": "2022-12",
+              "scope": "V3.0.1 update"
+            },
+            {
+              "author": "Sigma Prime",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2022-12-23_SigmaPrime_AaveV3-0-1.pdf",
+              "date": "2022-12",
+              "scope": "V3.0.1 update"
+            },
+            {
+              "author": "Certora",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2022-12-25_Certora_AaveV3.0.1.pdf",
+              "date": "2022-12",
+              "scope": "V3.0.1 formal verification"
+            },
+            {
+              "author": "ABDK",
+              "url": "https://github.com/aave/gho-core/blob/main/audits/2023-03-01_ABDK.pdf",
+              "date": "2023-03",
+              "scope": "GHO stablecoin"
+            },
+            {
+              "author": "Certora",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2023-03_Certora_AaveV3-0-2.pdf",
+              "date": "2023-03",
+              "scope": "V3.0.2 update"
+            },
+            {
+              "author": "Sigma Prime",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2023-04-19_SigmaPrime_AaveV3-0-2.pdf",
+              "date": "2023-04",
+              "scope": "V3.0.2 update"
+            },
+            {
+              "author": "Sigma Prime",
+              "url": "https://github.com/aave/gho-core/blob/main/audits/2023-06-13_GhoSteward_SigmaPrime.pdf",
+              "date": "2023-06",
+              "scope": "GHO steward"
+            },
+            {
+              "author": "Sigma Prime",
+              "url": "https://github.com/aave/gho-core/blob/main/audits/2023-07-06_SigmaPrime.pdf",
+              "date": "2023-07",
+              "scope": "GHO stablecoin"
+            },
+            {
+              "author": "Sigma Prime",
+              "url": "https://github.com/aave/gho-core/blob/main/audits/2023-10-23_GSM_SigmaPrime.pdf",
+              "date": "2023-10",
+              "scope": "GHO stability module"
+            },
+            {
+              "author": "Certora",
+              "url": "https://github.com/aave/gho-core/blob/main/audits/2024-03-14_GhoStewardV2_Certora.pdf",
+              "date": "2024-03",
+              "scope": "GHO steward V2"
+            },
+            {
+              "author": "Certora",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2024-04-30_Certora_AaveV3.1.pdf",
+              "date": "2024-04",
+              "scope": "V3.1 update"
+            },
+            {
+              "author": "MixBytes",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2024-05-02_MixBytes_AaveV3.1.pdf",
+              "date": "2024-05",
+              "scope": "V3.1 update"
+            },
+            {
+              "author": "Cantina",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2024-06-02_Cantina-contest-AaveV3.1.pdf",
+              "date": "2024-06",
+              "scope": "V3.1 contest"
+            },
+            {
+              "author": "Certora",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2024-09-10_Certora_Aave-v3.2_Stable_Rate_Removal.pdf",
+              "date": "2024-09",
+              "scope": "stable rate removal"
+            },
+            {
+              "author": "Certora",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2024-09-11_Certora_StataTokenV2.pdf",
+              "date": "2024-09",
+              "scope": "StataToken V2"
+            },
+            {
+              "author": "Oxorio",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2024-09-12_Oxorio_Aav3-v3.2.pdf",
+              "date": "2024-09",
+              "scope": "liquid eModes"
+            },
+            {
+              "author": "Pashov Audit Group",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2024-09-15_Pashov_Aave-v3.2.pdf",
+              "date": "2024-09",
+              "scope": "V3.2 update"
+            },
+            {
+              "author": "Certora",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2024-09-19_Certora_Aave-v3.2_Liquid_eModes.pdf",
+              "date": "2024-09",
+              "scope": "liquid eModes"
+            },
+            {
+              "author": "Enigma Dark",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2024-09-30_Enigma_Aave-v3.2.pdf",
+              "date": "2024-09",
+              "scope": "V3.2 update"
+            },
+            {
+              "author": "StErMi",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2024-10-22_StErMi_Aave-v3.3.pdf",
+              "date": "2024-10",
+              "scope": "V3.3 update"
+            },
+            {
+              "author": "Certora",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2024-11-07_Certora_Aave-v3.3.0.pdf",
+              "date": "2024-11",
+              "scope": "V3.3 formal verification"
+            },
+            {
+              "author": "MixBytes",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2024-12-05_MixBytes_AaveStataToken(watoken)SecurityAuditReport.pdf",
+              "date": "2024-12",
+              "scope": "static aToken"
+            },
+            {
+              "author": "Certora",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2025-01-20_Certora_CollectorRev6.pdf",
+              "date": "2025-01",
+              "scope": "Collector Rev6"
+            },
+            {
+              "author": "Sherlock",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2025-01-22_Sherlock_Aave-v3.3.0.pdf",
+              "date": "2025-01",
+              "scope": "V3.3 contest"
+            },
+            {
+              "author": "Oxorio",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2025-01-29_Oxorio_Aave-v3.3.0.pdf",
+              "date": "2025-01",
+              "scope": "V3.3 update"
+            },
+            {
+              "author": "Enigma Dark",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2025-05-13_Enigma_Aave-v3.4.pdf",
+              "date": "2025-05",
+              "scope": "V3.4 update"
+            },
+            {
+              "author": "Certora",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2025-06-11_Certora_Aave-v3.4_Report.pdf",
+              "date": "2025-06",
+              "scope": "V3.4 update"
+            },
+            {
+              "author": "StErMi",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2025-06-11_Stermi_Aave-v3.4_Report.md",
+              "date": "2025-06",
+              "scope": "V3.4 update"
+            },
+            {
+              "author": "Blackthorn",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2025-06-12_Blackthorn-v3.4_Report.pdf",
+              "date": "2025-06",
+              "scope": "V3.4 update"
+            },
+            {
+              "author": "Certora",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2025-07-14_Certora_AaveV3.5.pdf",
+              "date": "2025-07",
+              "scope": "V3.5 update"
+            },
+            {
+              "author": "ABDK",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2025-07-17_ABDK_Aave-v3.5.pdf",
+              "date": "2025-07",
+              "scope": "V3.5 update"
+            },
+            {
+              "author": "StErMi",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2025-07-17_StErMi_Aave-v3.5.pdf",
+              "date": "2025-07",
+              "scope": "V3.5 update"
+            },
+            {
+              "author": "MixBytes",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2025-07-18_MixBytes_AaveV3.5.pdf",
+              "date": "2025-07",
+              "scope": "V3.5 update"
+            },
+            {
+              "author": "Blackthorn",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2025-11-16_Blackthorn_Aave-v3.6.pdf",
+              "date": "2025-11",
+              "scope": "V3.6 update"
+            },
+            {
+              "author": "Certora",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2025-11-18_Certora_Aave-v3.6.pdf",
+              "date": "2025-11",
+              "scope": "V3.6 update"
+            },
+            {
+              "author": "MixBytes",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2025-11-18_MixBytes_Aave-v3.6.pdf",
+              "date": "2025-11",
+              "scope": "V3.6 update"
+            },
+            {
+              "author": "Savant",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2025-11-18_Savant_Aave-v3.6.pdf",
+              "date": "2025-11",
+              "scope": "V3.6 update"
+            },
+            {
+              "author": "Pashov Audit Group",
+              "url": "https://github.com/aave-dao/aave-v3-origin/blob/main/audits/2025-11-29_Pashov_Aave-v3.6.pdf",
+              "date": "2025-11",
+              "scope": "V3.6 update"
+            },
+            {
+              "author": "MixBytes",
+              "url": "https://github.com/aave-dao/aave-umbrella/blob/main/audits/MixBytes/Aave%20Umbrella%20Security%20Audit%20Report.pdf",
+              "date": "2025-05",
+              "scope": "Umbrella system"
+            },
+            {
+              "author": "Ackee Blockchain",
+              "url": "https://github.com/aave-dao/aave-umbrella/blob/main/audits/Ackee/ackee-blockchain-aave-umbrella-report.pdf",
+              "date": "2025-05",
+              "scope": "Umbrella system"
+            },
+            {
+              "author": "StErMi",
+              "url": "https://github.com/aave-dao/aave-umbrella/blob/main/audits/Stermi/REPORT%20Aave%20Umbrella.md",
+              "date": "2025-03",
+              "scope": "Umbrella system"
+            },
+            {
+              "author": "Certora",
+              "url": "https://github.com/aave-dao/aave-umbrella/blob/main/audits/Certora/Umbrella.pdf",
+              "date": "2025-02",
+              "scope": "Umbrella formal verification"
+            },
+            {
+              "author": "Immunefi",
+              "url": "https://immunefi.com/bug-bounty/aave/",
+              "date": "2023-10",
+              "scope": "Bug Bounty Program"
+            }
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-11-18T23:25:44.696Z"
+      "since": "2026-12-01T20:51:22.509Z"
     },
     "defiscoring": {
-      "value": "43 · red",
+      "value": "41 · red",
       "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security",
       "details": [
         {
@@ -178,8 +1625,8 @@
         },
         {
           "name": "Liveness",
-          "value": "75",
-          "description": "tvl_change_7d_pct: 3.01"
+          "value": "70",
+          "description": "tvl_change_7d_pct: -1.85"
         },
         {
           "name": "Security",
@@ -190,494 +1637,558 @@
       "updatedAt": "2026-12-01",
       "url": "https://defiscoring.com/protocols/aave-v3",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
-      "extra": {
-        "facts": [
-          {
-            "name": "Score",
-            "value": "43"
-          },
-          {
-            "name": "Band",
-            "value": "red"
-          }
-        ],
-        "text": [
-          "Not financial advice. DeFi Scoring outputs are research opinions, not audits and not investment guidance. See https://defiscoring.com/disclaimer/."
-        ]
-      },
+      "blocks": [
+        {
+          "type": "bars",
+          "title": "Score and pillars",
+          "scale": "Out of 100: the score and each pillar, as DeFi Scoring publishes them",
+          "max": 100,
+          "items": [
+            {
+              "label": "Score",
+              "value": 41,
+              "display": "41 · red"
+            },
+            {
+              "label": "Trust",
+              "value": 50,
+              "display": "50"
+            },
+            {
+              "label": "Liveness",
+              "value": 70,
+              "display": "70"
+            },
+            {
+              "label": "Security",
+              "value": 0,
+              "display": "0 · real: false"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Disclaimer",
+          "paragraphs": [
+            "Not financial advice. DeFi Scoring outputs are research opinions, not audits and not investment guidance. See https://defiscoring.com/disclaimer/."
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-12-01T07:46:39.901Z"
+      "since": "2026-12-01T20:51:22.509Z"
     },
     "philidor": {
       "value": "38 vaults rated",
       "summary": "Philidor scores individual vaults rather than protocols. It rates 38 live Ethereum vault(s) of aave (version v3, v3-lido, v3-horizon).",
       "details": [
         {
-          "name": "Aave Ethereum USDC",
-          "value": "Prime 9.04",
-          "description": "Version v3 · TVL $4.16B · Scored 2026-12-01"
-        },
-        {
           "name": "Aave Ethereum WETH",
           "value": "Prime 8.89",
           "description": "Version v3 · TVL $3.78B · Scored 2026-12-01"
         },
         {
+          "name": "Aave Ethereum USDC",
+          "value": "Prime 9.04",
+          "description": "Version v3 · TVL $3.63B · Scored 2026-12-01"
+        },
+        {
           "name": "Aave Ethereum USDT",
           "value": "Prime 8.85",
-          "description": "Version v3 · TVL $2.87B · Scored 2026-12-01"
+          "description": "Version v3 · TVL $2.77B · Scored 2026-12-01"
         },
         {
           "name": "Aave Ethereum weETH",
           "value": "Core 7.90",
-          "description": "Version v3 · TVL $2.53B · Scored 2026-12-01"
+          "description": "Version v3 · TVL $2.50B · Scored 2026-12-01"
         },
         {
           "name": "Aave Ethereum WBTC",
           "value": "Prime 8.86",
-          "description": "Version v3 · TVL $2.25B · Scored 2026-12-01"
+          "description": "Version v3 · TVL $2.26B · Scored 2026-12-01"
         },
         {
           "name": "Aave Ethereum wstETH",
           "value": "Prime 8.89",
-          "description": "Version v3 · TVL $2.10B · Scored 2026-12-01"
+          "description": "Version v3 · TVL $2.11B · Scored 2026-12-01"
         },
         {
           "name": "Aave Ethereum cbBTC",
           "value": "Prime 8.91",
-          "description": "Version v3 · TVL $1.80B · Scored 2026-12-01"
+          "description": "Version v3 · TVL $1.81B · Scored 2026-12-01"
         },
         {
           "name": "Aave Ethereum USDe",
           "value": "Core 7.90",
-          "description": "Version v3 · TVL $910.0M · Scored 2026-12-01"
+          "description": "Version v3 · TVL $883.3M · Scored 2026-12-01"
         },
         {
           "name": "Aave Ethereum sUSDe",
           "value": "Core 7.90",
-          "description": "Version v3 · TVL $289.3M · Scored 2026-12-01"
+          "description": "Version v3 · TVL $289.5M · Scored 2026-12-01"
         },
         {
           "name": "Aave EthereumHorizon RLUSD",
-          "value": "Core 7.54",
-          "description": "Version v3-horizon · TVL $146.4M · Scored 2026-12-01"
+          "value": "Core 7.55",
+          "description": "Version v3-horizon · TVL $147.9M · Scored 2026-12-01"
         }
       ],
       "updatedAt": "2026-12-01",
       "url": "https://analytics.philidor.io/protocols/aave",
       "note": "Counted: 38 of the 38 live vault(s) Philidor lists for aave under version v3, v3-lido, v3-horizon, with 16 shut-down vault(s) left out. No vault stands in for the protocol and nothing is averaged — Philidor publishes no protocol-level score.",
-      "extra": {
-        "facts": [
-          {
-            "name": "Philidor protocol",
-            "value": "aave"
-          },
-          {
-            "name": "Versions",
-            "value": "v3, v3-lido, v3-horizon"
-          },
-          {
-            "name": "Vaults listed",
-            "value": "54"
-          },
-          {
-            "name": "Vaults live",
-            "value": "38"
-          },
-          {
-            "name": "Vaults shut down",
-            "value": "16"
-          },
-          {
-            "name": "Vaults rated",
-            "value": "38"
-          }
-        ],
-        "vaults": [
-          {
-            "name": "Aave Ethereum USDC",
-            "version": "v3",
-            "curator": null,
-            "tier": "Prime",
-            "score": 9.04,
-            "tvlUsd": 4162763573,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0x98c23e9d8f34fefb1b7bd6a91b7ff122f4e16f5c"
-          },
-          {
-            "name": "Aave Ethereum WETH",
-            "version": "v3",
-            "curator": null,
-            "tier": "Prime",
-            "score": 8.89,
-            "tvlUsd": 3784876142,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0x4d5f47fa6a74757f35c14fd3a6ef8e3c9bc514e8"
-          },
-          {
-            "name": "Aave Ethereum USDT",
-            "version": "v3",
-            "curator": null,
-            "tier": "Prime",
-            "score": 8.85,
-            "tvlUsd": 2866798799,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0x23878914efe38d27c4d67ab83ed1b93a74d4086a"
-          },
-          {
-            "name": "Aave Ethereum weETH",
-            "version": "v3",
-            "curator": null,
-            "tier": "Core",
-            "score": 7.9,
-            "tvlUsd": 2527549514,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0xbdfa7b7893081b35fb54027489e2bc7a38275129"
-          },
-          {
-            "name": "Aave Ethereum WBTC",
-            "version": "v3",
-            "curator": null,
-            "tier": "Prime",
-            "score": 8.86,
-            "tvlUsd": 2245293398,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0x5ee5bf7ae06d1be5997a1a72006fe6c607ec6de8"
-          },
-          {
-            "name": "Aave Ethereum wstETH",
-            "version": "v3",
-            "curator": null,
-            "tier": "Prime",
-            "score": 8.89,
-            "tvlUsd": 2100608219,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0x0b925ed163218f6662a35e0f0371ac234f9e9371"
-          },
-          {
-            "name": "Aave Ethereum cbBTC",
-            "version": "v3",
-            "curator": null,
-            "tier": "Prime",
-            "score": 8.91,
-            "tvlUsd": 1803790800,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0x5c647ce0ae10658ec44fa4e11a51c96e94efd1dd"
-          },
-          {
-            "name": "Aave Ethereum USDe",
-            "version": "v3",
-            "curator": null,
-            "tier": "Core",
-            "score": 7.9,
-            "tvlUsd": 909951642,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0x4f5923fc5fd4a93352581b38b7cd26943012decf"
-          },
-          {
-            "name": "Aave Ethereum sUSDe",
-            "version": "v3",
-            "curator": null,
-            "tier": "Core",
-            "score": 7.9,
-            "tvlUsd": 289267286,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0x4579a27af00a62c0eb156349f31b345c08386419"
-          },
-          {
-            "name": "Aave EthereumHorizon RLUSD",
-            "version": "v3-horizon",
-            "curator": null,
-            "tier": "Core",
-            "score": 7.54,
-            "tvlUsd": 146446320,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0xe3190143eb552456f88464662f0c0c4ac67a77eb"
-          },
-          {
-            "name": "Aave Ethereum GHO",
-            "version": "v3",
-            "curator": null,
-            "tier": "Prime",
-            "score": 8.83,
-            "tvlUsd": 135183613,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0x00907f9921424583e7ffbfedf84f92b7b2be4977"
-          },
-          {
-            "name": "Aave Ethereum DAI",
-            "version": "v3",
-            "curator": null,
-            "tier": "Prime",
-            "score": 8.99,
-            "tvlUsd": 123237586,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0x018008bfb33d285247a21d44e50697654f754e63"
-          },
-          {
-            "name": "Aave Ethereum syrupUSDT",
-            "version": "v3",
-            "curator": null,
-            "tier": "Core",
-            "score": 7.9,
-            "tvlUsd": 103848461,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0x24ab03a9a5bc2c49e5523e8d915a3536ac38b91d"
-          },
-          {
-            "name": "Aave EthereumLido wstETH",
-            "version": "v3-lido",
-            "curator": null,
-            "tier": "Prime",
-            "score": 8.59,
-            "tvlUsd": 102011076,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0xc035a7cf15375ce2706766804551791ad035e0c2"
-          },
-          {
-            "name": "Aave EthereumHorizon JAAA",
-            "version": "v3-horizon",
-            "curator": null,
-            "tier": "Core",
-            "score": 7.77,
-            "tvlUsd": 79492658,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0xb0ec6c4482ac1ef77be239c0ac833cf37a27c876"
-          },
-          {
-            "name": "Aave Ethereum AAVE",
-            "version": "v3",
-            "curator": null,
-            "tier": "Core",
-            "score": 7.9,
-            "tvlUsd": 76948509,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0xa700b4eb416be35b2911fd5dee80678ff64ff6c9"
-          },
-          {
-            "name": "Aave Ethereum LINK",
-            "version": "v3",
-            "curator": null,
-            "tier": "Core",
-            "score": 7.9,
-            "tvlUsd": 69941708,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0x5e8c8a7243651db1384c0ddfdbe39761e8e7e51a"
-          },
-          {
-            "name": "Aave EthereumHorizon GHO",
-            "version": "v3-horizon",
-            "curator": null,
-            "tier": "Core",
-            "score": 7.79,
-            "tvlUsd": 60145624,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0x946281a2d0dd6e650d08f74833323d66ae4c8b12"
-          },
-          {
-            "name": "Aave EthereumLido GHO",
-            "version": "v3-lido",
-            "curator": null,
-            "tier": "Core",
-            "score": 7.9,
-            "tvlUsd": 52414723,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0x18efe565a5373f430e2f809b97de30335b3ad96a"
-          },
-          {
-            "name": "Aave Ethereum XAUt",
-            "version": "v3",
-            "curator": null,
-            "tier": "Core",
-            "score": 7.9,
-            "tvlUsd": 50679294,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0x8a2b6f94ff3a89a03e8c02ee92b55af90c9454a2"
-          },
-          {
-            "name": "Aave EthereumHorizon mGLOBAL",
-            "version": "v3-horizon",
-            "curator": null,
-            "tier": "Core",
-            "score": 7.54,
-            "tvlUsd": 49680593,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0x49d3cde03813ee32dfd47f6aa3957d5f9cbab985"
-          },
-          {
-            "name": "Aave Ethereum EURC",
-            "version": "v3",
-            "curator": null,
-            "tier": "Prime",
-            "score": 8.92,
-            "tvlUsd": 43273259,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0xaa6e91c82942aeae040303bf96c15a6dbcb82ca0"
-          },
-          {
-            "name": "Aave EthereumLido tETH",
-            "version": "v3-lido",
-            "curator": null,
-            "tier": "Core",
-            "score": 7.9,
-            "tvlUsd": 32466793,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0xce8c60fd8390efcc3fc66a3f0bd64beb969e750e"
-          },
-          {
-            "name": "Aave EthereumLido WETH",
-            "version": "v3-lido",
-            "curator": null,
-            "tier": "Prime",
-            "score": 8.74,
-            "tvlUsd": 31783042,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0xfa1fdbbd71b0aa16162d76914d69cd8cb3ef92da"
-          },
-          {
-            "name": "Aave Ethereum USDtb",
-            "version": "v3",
-            "curator": null,
-            "tier": "Prime",
-            "score": 8.82,
-            "tvlUsd": 11249974,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0xec4ef66d4fceeba34abb4de69db391bc5476ccc8"
-          },
-          {
-            "name": "Aave EthereumHorizon HINC",
-            "version": "v3-horizon",
-            "curator": null,
-            "tier": "Core",
-            "score": 7.27,
-            "tvlUsd": 10031101,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0x30a62c38265b9df787d22e62e52c541051b4bcdf"
-          },
-          {
-            "name": "Aave Ethereum cbETH",
-            "version": "v3",
-            "curator": null,
-            "tier": "Prime",
-            "score": 8.87,
-            "tvlUsd": 7178247,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0x977b6fc5de62598b08c85ac8cf2b745874e8b78c"
-          },
-          {
-            "name": "Aave EthereumHorizon USCC",
-            "version": "v3-horizon",
-            "curator": null,
-            "tier": "Core",
-            "score": 7.5,
-            "tvlUsd": 6995780,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0x08b798c40b9ab931356d9ab4235f548325c4cb80"
-          },
-          {
-            "name": "Aave Ethereum PYUSD",
-            "version": "v3",
-            "curator": null,
-            "tier": "Prime",
-            "score": 8.91,
-            "tvlUsd": 6806460,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0x0c0d01abf3e6adfca0989ebba9d6e85dd58eab1e"
-          },
-          {
-            "name": "Aave EthereumHorizon mWIN",
-            "version": "v3-horizon",
-            "curator": null,
-            "tier": "Edge",
-            "score": 4.9,
-            "tvlUsd": 6496864,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0x6d094e48ee2e7c43787afa0ec5accc5f644f976c"
-          },
-          {
-            "name": "Aave EthereumHorizon USTB",
-            "version": "v3-horizon",
-            "curator": null,
-            "tier": "Core",
-            "score": 7.75,
-            "tvlUsd": 6458433,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0x4e58a2e433a739726134c83d2f07b2562e8dfdb3"
-          },
-          {
-            "name": "Aave Ethereum USDS",
-            "version": "v3",
-            "curator": null,
-            "tier": "Core",
-            "score": 7.9,
-            "tvlUsd": 4716348,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0x32a6268f9ba3642dda7892add74f1d34469a4259"
-          },
-          {
-            "name": "Aave EthereumLido USDC",
-            "version": "v3-lido",
-            "curator": null,
-            "tier": "Prime",
-            "score": 8.89,
-            "tvlUsd": 3794894,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0x2a1fbcb52ed4d9b23dad17e1e8aed4bb0e6079b8"
-          },
-          {
-            "name": "Aave Ethereum cirBTC",
-            "version": "v3",
-            "curator": null,
-            "tier": "Core",
-            "score": 7.9,
-            "tvlUsd": 2962429,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0x0914fc8025d04739aa9bf2fa6c454db159e78e35"
-          },
-          {
-            "name": "Aave EthereumHorizon USDC",
-            "version": "v3-horizon",
-            "curator": null,
-            "tier": "Prime",
-            "score": 8.01,
-            "tvlUsd": 2885921,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0x68215b6533c47ff9f7125ac95adf00fe4a62f79e"
-          },
-          {
-            "name": "Aave Ethereum RLUSD",
-            "version": "v3",
-            "curator": null,
-            "tier": "Prime",
-            "score": 8.88,
-            "tvlUsd": 2601017,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0xfa82580c16a31d0c1bc632a36f82e83efef3eec0"
-          },
-          {
-            "name": "Aave Ethereum USDG",
-            "version": "v3",
-            "curator": null,
-            "tier": "Core",
-            "score": 7.9,
-            "tvlUsd": 2173886,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0x7c0477d085ecb607cf8429f3ec91ae5e1e460f4f"
-          },
-          {
-            "name": "Aave EthereumHorizon VBILL",
-            "version": "v3-horizon",
-            "curator": null,
-            "tier": "Core",
-            "score": 7.72,
-            "tvlUsd": 1250000,
-            "scoredAt": "2026-12-01",
-            "url": "https://analytics.philidor.io/vault/ethereum/0xe1cfd16b8e4b1c86bb5b7a104cfefbc7b09326dd"
-          }
-        ]
-      },
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Philidor protocol",
+              "value": "aave"
+            },
+            {
+              "name": "Versions",
+              "value": "v3, v3-lido, v3-horizon"
+            },
+            {
+              "name": "Vaults listed",
+              "value": "54"
+            },
+            {
+              "name": "Vaults live",
+              "value": "38"
+            },
+            {
+              "name": "Vaults shut down",
+              "value": "16"
+            },
+            {
+              "name": "Vaults rated",
+              "value": "38"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Vaults (38)",
+          "note": "Score is out of 10, as Philidor publishes it; the bar only shows its length.",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Vault",
+              "href": "url"
+            },
+            {
+              "key": "version",
+              "label": "Version"
+            },
+            {
+              "key": "curator",
+              "label": "Curator"
+            },
+            {
+              "key": "tier",
+              "label": "Tier"
+            },
+            {
+              "key": "score",
+              "label": "Score",
+              "format": "bar",
+              "max": 10
+            },
+            {
+              "key": "tvl",
+              "label": "TVL",
+              "format": "usd"
+            },
+            {
+              "key": "scored",
+              "label": "Scored"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Aave Ethereum WETH",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x4d5f47fa6a74757f35c14fd3a6ef8e3c9bc514e8",
+              "version": "v3",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.89,
+              "tvl": 3776778292,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave Ethereum USDC",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x98c23e9d8f34fefb1b7bd6a91b7ff122f4e16f5c",
+              "version": "v3",
+              "curator": null,
+              "tier": "Prime",
+              "score": 9.04,
+              "tvl": 3626081935,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave Ethereum USDT",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x23878914efe38d27c4d67ab83ed1b93a74d4086a",
+              "version": "v3",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.85,
+              "tvl": 2772729084,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave Ethereum weETH",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xbdfa7b7893081b35fb54027489e2bc7a38275129",
+              "version": "v3",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.9,
+              "tvl": 2502248329,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave Ethereum WBTC",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x5ee5bf7ae06d1be5997a1a72006fe6c607ec6de8",
+              "version": "v3",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.86,
+              "tvl": 2259332666,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave Ethereum wstETH",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x0b925ed163218f6662a35e0f0371ac234f9e9371",
+              "version": "v3",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.89,
+              "tvl": 2112881324,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave Ethereum cbBTC",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x5c647ce0ae10658ec44fa4e11a51c96e94efd1dd",
+              "version": "v3",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.91,
+              "tvl": 1812228371,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave Ethereum USDe",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x4f5923fc5fd4a93352581b38b7cd26943012decf",
+              "version": "v3",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.9,
+              "tvl": 883270841,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave Ethereum sUSDe",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x4579a27af00a62c0eb156349f31b345c08386419",
+              "version": "v3",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.9,
+              "tvl": 289526217,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave EthereumHorizon RLUSD",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xe3190143eb552456f88464662f0c0c4ac67a77eb",
+              "version": "v3-horizon",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.55,
+              "tvl": 147946159,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave Ethereum GHO",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x00907f9921424583e7ffbfedf84f92b7b2be4977",
+              "version": "v3",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.86,
+              "tvl": 135189969,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave Ethereum DAI",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x018008bfb33d285247a21d44e50697654f754e63",
+              "version": "v3",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.98,
+              "tvl": 123251266,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave Ethereum syrupUSDT",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x24ab03a9a5bc2c49e5523e8d915a3536ac38b91d",
+              "version": "v3",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.9,
+              "tvl": 103847226,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave EthereumLido wstETH",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xc035a7cf15375ce2706766804551791ad035e0c2",
+              "version": "v3-lido",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.6,
+              "tvl": 101804354,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave EthereumHorizon JAAA",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xb0ec6c4482ac1ef77be239c0ac833cf37a27c876",
+              "version": "v3-horizon",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.78,
+              "tvl": 79503394,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave Ethereum AAVE",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xa700b4eb416be35b2911fd5dee80678ff64ff6c9",
+              "version": "v3",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.9,
+              "tvl": 78258011,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave Ethereum LINK",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x5e8c8a7243651db1384c0ddfdbe39761e8e7e51a",
+              "version": "v3",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.9,
+              "tvl": 68402579,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave EthereumHorizon GHO",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x946281a2d0dd6e650d08f74833323d66ae4c8b12",
+              "version": "v3-horizon",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.83,
+              "tvl": 60146150,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave EthereumLido GHO",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x18efe565a5373f430e2f809b97de30335b3ad96a",
+              "version": "v3-lido",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.27,
+              "tvl": 52416404,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave Ethereum XAUt",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x8a2b6f94ff3a89a03e8c02ee92b55af90c9454a2",
+              "version": "v3",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.9,
+              "tvl": 50279355,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave EthereumHorizon mGLOBAL",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x49d3cde03813ee32dfd47f6aa3957d5f9cbab985",
+              "version": "v3-horizon",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.55,
+              "tvl": 49680593,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave Ethereum EURC",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xaa6e91c82942aeae040303bf96c15a6dbcb82ca0",
+              "version": "v3",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.91,
+              "tvl": 42817555,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave EthereumLido tETH",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xce8c60fd8390efcc3fc66a3f0bd64beb969e750e",
+              "version": "v3-lido",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.9,
+              "tvl": 32399738,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave EthereumLido WETH",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xfa1fdbbd71b0aa16162d76914d69cd8cb3ef92da",
+              "version": "v3-lido",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.75,
+              "tvl": 31727179,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave Ethereum USDtb",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xec4ef66d4fceeba34abb4de69db391bc5476ccc8",
+              "version": "v3",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.82,
+              "tvl": 11250431,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave EthereumHorizon HINC",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x30a62c38265b9df787d22e62e52c541051b4bcdf",
+              "version": "v3-horizon",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.28,
+              "tvl": 10060795,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave EthereumHorizon USCC",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x08b798c40b9ab931356d9ab4235f548325c4cb80",
+              "version": "v3-horizon",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.5,
+              "tvl": 7729345,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave EthereumHorizon USTB",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x4e58a2e433a739726134c83d2f07b2562e8dfdb3",
+              "version": "v3-horizon",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.76,
+              "tvl": 7344121,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave Ethereum cbETH",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x977b6fc5de62598b08c85ac8cf2b745874e8b78c",
+              "version": "v3",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.87,
+              "tvl": 7163373,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave Ethereum PYUSD",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x0c0d01abf3e6adfca0989ebba9d6e85dd58eab1e",
+              "version": "v3",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.91,
+              "tvl": 6807420,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave EthereumHorizon mWIN",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x6d094e48ee2e7c43787afa0ec5accc5f644f976c",
+              "version": "v3-horizon",
+              "curator": null,
+              "tier": "Edge",
+              "score": 4.9,
+              "tvl": 6498495,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave Ethereum USDS",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x32a6268f9ba3642dda7892add74f1d34469a4259",
+              "version": "v3",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.9,
+              "tvl": 4716247,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave EthereumLido USDC",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x2a1fbcb52ed4d9b23dad17e1e8aed4bb0e6079b8",
+              "version": "v3-lido",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.9,
+              "tvl": 3794504,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave Ethereum cirBTC",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x0914fc8025d04739aa9bf2fa6c454db159e78e35",
+              "version": "v3",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.9,
+              "tvl": 2975367,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave EthereumHorizon USDC",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x68215b6533c47ff9f7125ac95adf00fe4a62f79e",
+              "version": "v3-horizon",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.01,
+              "tvl": 2761208,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave Ethereum RLUSD",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xfa82580c16a31d0c1bc632a36f82e83efef3eec0",
+              "version": "v3",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.88,
+              "tvl": 2600841,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave Ethereum USDG",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x7c0477d085ecb607cf8429f3ec91ae5e1e460f4f",
+              "version": "v3",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.9,
+              "tvl": 2174018,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Aave EthereumHorizon VBILL",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xe1cfd16b8e4b1c86bb5b7a104cfefbc7b09326dd",
+              "version": "v3-horizon",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.73,
+              "tvl": 1250000,
+              "scored": "2026-12-01"
+            }
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-12-01T07:46:39.901Z"
+      "since": "2026-12-01T20:51:22.509Z"
     },
     "pigi": {
       "value": "C 67.34/100",
@@ -702,295 +2213,311 @@
       "updatedAt": "2026-12-01",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: aave-v3-ethereum. Also rated, shown separately: aave-v3-ethereum-lido, aave-v3-ethereum-horizon. Vault score counts Ethereum vaults only.",
-      "extra": {
-        "facts": [
-          {
-            "name": "Aave v3 — Ethereum Prime (Lido) instance (pool rev 11)",
-            "value": "B 71.73/100 · 2026-12-01"
-          },
-          {
-            "name": "Aave Horizon — Ethereum RWA instance (Aave v3.3 fork, pool rev 7)",
-            "value": "C 62.96/100 · 2026-12-01"
-          }
-        ],
-        "vaults": [
-          {
-            "name": "Wrapped Ether",
-            "version": "Aave",
-            "curator": null,
-            "tier": "B",
-            "score": 77,
-            "tvlUsd": 4086120634,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/3251"
-          },
-          {
-            "name": "USD Coin",
-            "version": "Aave",
-            "curator": null,
-            "tier": "B",
-            "score": 77,
-            "tvlUsd": 3275798961,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/3276"
-          },
-          {
-            "name": "Wrapped eETH",
-            "version": "Aave",
-            "curator": null,
-            "tier": "B",
-            "score": 77,
-            "tvlUsd": 2884582577,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/3262"
-          },
-          {
-            "name": "Tether USD",
-            "version": "Aave",
-            "curator": null,
-            "tier": "B",
-            "score": 77,
-            "tvlUsd": 2787083004,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/3254"
-          },
-          {
-            "name": "Wrapped BTC",
-            "version": "Aave",
-            "curator": null,
-            "tier": "B",
-            "score": 77,
-            "tvlUsd": 2359955850,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/3275"
-          },
-          {
-            "name": "Wrapped Liquid Staked Ether 2.0",
-            "version": "Aave",
-            "curator": null,
-            "tier": "B",
-            "score": 77,
-            "tvlUsd": 1654577266,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/3252"
-          },
-          {
-            "name": "Coinbase Wrapped BTC",
-            "version": "Aave",
-            "curator": null,
-            "tier": "B",
-            "score": 77,
-            "tvlUsd": 1475064975,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/3267"
-          },
-          {
-            "name": "USDe",
-            "version": "Aave",
-            "curator": null,
-            "tier": "B",
-            "score": 73,
-            "tvlUsd": 692521196,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/3264"
-          },
-          {
-            "name": "Mellow stRATEGY",
-            "version": "Mellow",
-            "curator": null,
-            "tier": "F",
-            "score": 22,
-            "tvlUsd": 177938757,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/100010"
-          },
-          {
-            "name": "Lido Earn ETH",
-            "version": "Mellow",
-            "curator": null,
-            "tier": "F",
-            "score": 22,
-            "tvlUsd": 176430842,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/100009"
-          },
-          {
-            "name": "Instadapp ETH v2",
-            "version": "Fluid (InstaDapp)",
-            "curator": null,
-            "tier": "D",
-            "score": 51.55,
-            "tvlUsd": 139575705,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/9"
-          },
-          {
-            "name": "Dai Stablecoin",
-            "version": "Aave",
-            "curator": null,
-            "tier": "B",
-            "score": 77,
-            "tvlUsd": 125713999,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/3284"
-          },
-          {
-            "name": "tBTC v2",
-            "version": "Aave",
-            "curator": null,
-            "tier": "C",
-            "score": 67.9,
-            "tvlUsd": 97792655,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/3280"
-          },
-          {
-            "name": "Rocket Pool ETH",
-            "version": "Aave",
-            "curator": null,
-            "tier": "B",
-            "score": 74,
-            "tvlUsd": 74589429,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/3255"
-          },
-          {
-            "name": "ChainLink Token",
-            "version": "Aave",
-            "curator": null,
-            "tier": "B",
-            "score": 72.7,
-            "tvlUsd": 73270200,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/3277"
-          },
-          {
-            "name": "Lido Earn USD",
-            "version": "Mellow",
-            "curator": null,
-            "tier": "F",
-            "score": 22,
-            "tvlUsd": 58579865,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/100011"
-          },
-          {
-            "name": "Experimental earnUSD",
-            "version": "Mellow",
-            "curator": null,
-            "tier": "F",
-            "score": 30,
-            "tvlUsd": 54295532,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/100012"
-          },
-          {
-            "name": "Euro Coin",
-            "version": "Aave",
-            "curator": null,
-            "tier": "B",
-            "score": 77,
-            "tvlUsd": 43846166,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/3287"
-          },
-          {
-            "name": "USDtb",
-            "version": "Aave",
-            "curator": null,
-            "tier": "C",
-            "score": 75.8,
-            "tvlUsd": 11307607,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/3270"
-          },
-          {
-            "name": "Coinbase Wrapped Staked ETH",
-            "version": "Aave",
-            "curator": null,
-            "tier": "C",
-            "score": 69.4,
-            "tvlUsd": 9336717,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/3253"
-          },
-          {
-            "name": "PayPal USD",
-            "version": "Aave",
-            "curator": null,
-            "tier": "B",
-            "score": 75.8,
-            "tvlUsd": 7045477,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/3261"
-          },
-          {
-            "name": "USDS Stablecoin",
-            "version": "Aave",
-            "curator": null,
-            "tier": "B",
-            "score": 70.6,
-            "tvlUsd": 4935668,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/3293"
-          },
-          {
-            "name": "Conservative earnUSD",
-            "version": "Mellow",
-            "curator": null,
-            "tier": "F",
-            "score": 22,
-            "tvlUsd": 4462990,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/100013"
-          },
-          {
-            "name": "RLUSD",
-            "version": "Aave",
-            "curator": null,
-            "tier": "B",
-            "score": 74.2,
-            "tvlUsd": 2699957,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/3283"
-          },
-          {
-            "name": "Curve DAO Token",
-            "version": "Aave",
-            "curator": null,
-            "tier": "C",
-            "score": 63.6,
-            "tvlUsd": 1391499,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/3278"
-          },
-          {
-            "name": "Lido DAO Token",
-            "version": "Aave",
-            "curator": null,
-            "tier": "C",
-            "score": 62.7,
-            "tvlUsd": 200904,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/3279"
-          },
-          {
-            "name": "Theoriq AlphaVault ETH",
-            "version": "Mellow",
-            "curator": null,
-            "tier": "D",
-            "score": 43.4,
-            "tvlUsd": 157546,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/100016"
-          }
-        ],
-        "text": [
-          "score = 0.6 × the protocol node's own rating + 0.4 × the TVL-weighted mean (weight = tvl_30d_ma share) of the latest published score of every rated vault that deposits into it; with no rated vault the node rating stands alone (applied.k1 = 1). The band is read straight off the thresholds, without the dwell rule that smooths vault bands, so it can move on any day. A vault that deposits into more than one protocol node (every Morpho vault: the framework and the Blue instance) counts toward each. Vault scores are the published ones — their caps were computed against the node rating as of their own date, so after a node re-rate the two terms agree again at the next nightly. chain_id narrows the vault set only."
-        ]
-      },
+      "blocks": [
+        {
+          "type": "facts",
+          "title": "Other nodes of this row",
+          "items": [
+            {
+              "name": "Aave v3 — Ethereum Prime (Lido) instance (pool rev 11)",
+              "value": "B 71.73/100 · 2026-12-01"
+            },
+            {
+              "name": "Aave Horizon — Ethereum RWA instance (Aave v3.3 fork, pool rev 7)",
+              "value": "C 62.96/100 · 2026-12-01"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Vaults (27)",
+          "note": "Score is out of 100, as pigi publishes it; the bar only shows its length.",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Vault",
+              "href": "url"
+            },
+            {
+              "key": "protocol",
+              "label": "Protocol"
+            },
+            {
+              "key": "band",
+              "label": "Band"
+            },
+            {
+              "key": "score",
+              "label": "Score",
+              "format": "bar",
+              "max": 100
+            },
+            {
+              "key": "tvl",
+              "label": "TVL",
+              "format": "usd"
+            },
+            {
+              "key": "scored",
+              "label": "Scored"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Wrapped Ether",
+              "url": "https://app.pigi.finance/vault/3251",
+              "protocol": "Aave",
+              "band": "B",
+              "score": 77,
+              "tvl": 4086120634,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "USD Coin",
+              "url": "https://app.pigi.finance/vault/3276",
+              "protocol": "Aave",
+              "band": "B",
+              "score": 77,
+              "tvl": 3275798961,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Wrapped eETH",
+              "url": "https://app.pigi.finance/vault/3262",
+              "protocol": "Aave",
+              "band": "B",
+              "score": 77,
+              "tvl": 2884582577,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Tether USD",
+              "url": "https://app.pigi.finance/vault/3254",
+              "protocol": "Aave",
+              "band": "B",
+              "score": 77,
+              "tvl": 2787083004,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Wrapped BTC",
+              "url": "https://app.pigi.finance/vault/3275",
+              "protocol": "Aave",
+              "band": "B",
+              "score": 77,
+              "tvl": 2359955850,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Wrapped Liquid Staked Ether 2.0",
+              "url": "https://app.pigi.finance/vault/3252",
+              "protocol": "Aave",
+              "band": "B",
+              "score": 77,
+              "tvl": 1654577266,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Coinbase Wrapped BTC",
+              "url": "https://app.pigi.finance/vault/3267",
+              "protocol": "Aave",
+              "band": "B",
+              "score": 77,
+              "tvl": 1475064975,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "USDe",
+              "url": "https://app.pigi.finance/vault/3264",
+              "protocol": "Aave",
+              "band": "B",
+              "score": 73,
+              "tvl": 692521196,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Mellow stRATEGY",
+              "url": "https://app.pigi.finance/vault/100010",
+              "protocol": "Mellow",
+              "band": "F",
+              "score": 22,
+              "tvl": 177938757,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Lido Earn ETH",
+              "url": "https://app.pigi.finance/vault/100009",
+              "protocol": "Mellow",
+              "band": "F",
+              "score": 22,
+              "tvl": 176430842,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Instadapp ETH v2",
+              "url": "https://app.pigi.finance/vault/9",
+              "protocol": "Fluid (InstaDapp)",
+              "band": "D",
+              "score": 51.55,
+              "tvl": 139575705,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Dai Stablecoin",
+              "url": "https://app.pigi.finance/vault/3284",
+              "protocol": "Aave",
+              "band": "B",
+              "score": 77,
+              "tvl": 125713999,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "tBTC v2",
+              "url": "https://app.pigi.finance/vault/3280",
+              "protocol": "Aave",
+              "band": "C",
+              "score": 67.9,
+              "tvl": 97792655,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Rocket Pool ETH",
+              "url": "https://app.pigi.finance/vault/3255",
+              "protocol": "Aave",
+              "band": "B",
+              "score": 74,
+              "tvl": 74589429,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "ChainLink Token",
+              "url": "https://app.pigi.finance/vault/3277",
+              "protocol": "Aave",
+              "band": "B",
+              "score": 72.7,
+              "tvl": 73270200,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Lido Earn USD",
+              "url": "https://app.pigi.finance/vault/100011",
+              "protocol": "Mellow",
+              "band": "F",
+              "score": 22,
+              "tvl": 58579865,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Experimental earnUSD",
+              "url": "https://app.pigi.finance/vault/100012",
+              "protocol": "Mellow",
+              "band": "F",
+              "score": 30,
+              "tvl": 54295532,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Euro Coin",
+              "url": "https://app.pigi.finance/vault/3287",
+              "protocol": "Aave",
+              "band": "B",
+              "score": 77,
+              "tvl": 43846166,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "USDtb",
+              "url": "https://app.pigi.finance/vault/3270",
+              "protocol": "Aave",
+              "band": "C",
+              "score": 75.8,
+              "tvl": 11307607,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Coinbase Wrapped Staked ETH",
+              "url": "https://app.pigi.finance/vault/3253",
+              "protocol": "Aave",
+              "band": "C",
+              "score": 69.4,
+              "tvl": 9336717,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "PayPal USD",
+              "url": "https://app.pigi.finance/vault/3261",
+              "protocol": "Aave",
+              "band": "B",
+              "score": 75.8,
+              "tvl": 7045477,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "USDS Stablecoin",
+              "url": "https://app.pigi.finance/vault/3293",
+              "protocol": "Aave",
+              "band": "B",
+              "score": 70.6,
+              "tvl": 4935668,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Conservative earnUSD",
+              "url": "https://app.pigi.finance/vault/100013",
+              "protocol": "Mellow",
+              "band": "F",
+              "score": 22,
+              "tvl": 4462990,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "RLUSD",
+              "url": "https://app.pigi.finance/vault/3283",
+              "protocol": "Aave",
+              "band": "B",
+              "score": 74.2,
+              "tvl": 2699957,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Curve DAO Token",
+              "url": "https://app.pigi.finance/vault/3278",
+              "protocol": "Aave",
+              "band": "C",
+              "score": 63.6,
+              "tvl": 1391499,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Lido DAO Token",
+              "url": "https://app.pigi.finance/vault/3279",
+              "protocol": "Aave",
+              "band": "C",
+              "score": 62.7,
+              "tvl": 200904,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "Theoriq AlphaVault ETH",
+              "url": "https://app.pigi.finance/vault/100016",
+              "protocol": "Mellow",
+              "band": "D",
+              "score": 43.4,
+              "tvl": 157546,
+              "scored": "2026-12-01"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "pigi’s formula",
+          "paragraphs": [
+            "score = 0.6 × the protocol node's own rating + 0.4 × the TVL-weighted mean (weight = tvl_30d_ma share) of the latest published score of every rated vault that deposits into it; with no rated vault the node rating stands alone (applied.k1 = 1). The band is read straight off the thresholds, without the dwell rule that smooths vault bands, so it can move on any day. A vault that deposits into more than one protocol node (every Morpho vault: the framework and the Blue instance) counts toward each. Vault scores are the published ones — their caps were computed against the node rating as of their own date, so after a node re-rate the two terms agree again at the next nightly. chain_id narrows the vault set only."
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-12-01T07:46:39.901Z"
+      "since": "2026-12-01T20:51:22.509Z"
     }
   }
 }

@@ -28,7 +28,7 @@
         {
           "name": "Liveness",
           "value": "92",
-          "description": "tvl_change_7d_pct: -3.17"
+          "description": "tvl_change_7d_pct: -3.31"
         },
         {
           "name": "Security",
@@ -39,23 +39,45 @@
       "updatedAt": "2026-12-01",
       "url": "https://defiscoring.com/protocols/euler",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
-      "extra": {
-        "facts": [
-          {
-            "name": "Score",
-            "value": "28"
-          },
-          {
-            "name": "Band",
-            "value": "red"
-          }
-        ],
-        "text": [
-          "Not financial advice. DeFi Scoring outputs are research opinions, not audits and not investment guidance. See https://defiscoring.com/disclaimer/."
-        ]
-      },
+      "blocks": [
+        {
+          "type": "bars",
+          "title": "Score and pillars",
+          "scale": "Out of 100: the score and each pillar, as DeFi Scoring publishes them",
+          "max": 100,
+          "items": [
+            {
+              "label": "Score",
+              "value": 28,
+              "display": "28 · red"
+            },
+            {
+              "label": "Trust",
+              "value": 0,
+              "display": "0"
+            },
+            {
+              "label": "Liveness",
+              "value": 92,
+              "display": "92"
+            },
+            {
+              "label": "Security",
+              "value": 0,
+              "display": "0 · real: false"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Disclaimer",
+          "paragraphs": [
+            "Not financial advice. DeFi Scoring outputs are research opinions, not audits and not investment guidance. See https://defiscoring.com/disclaimer/."
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-12-01T07:46:39.901Z"
+      "since": "2026-12-01T20:51:22.509Z"
     },
     "philidor": {
       "status": "none",
@@ -85,185 +107,207 @@
       "updatedAt": "2026-12-01",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: euler-v2. Vault score counts Ethereum vaults only.",
-      "extra": {
-        "vaults": [
-          {
-            "name": "EVK Vault eUSDC-47 (Ethereum Mainnet)",
-            "version": "Euler",
-            "curator": null,
-            "tier": "F",
-            "score": 17,
-            "tvlUsd": 3829874,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/2006"
-          },
-          {
-            "name": "EVK Vault eUSDC-132",
-            "version": "Euler",
-            "curator": null,
-            "tier": "D",
-            "score": 47,
-            "tvlUsd": 2624604,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/30011"
-          },
-          {
-            "name": "EVK Vault ewstETH-2",
-            "version": "Euler",
-            "curator": null,
-            "tier": "D",
-            "score": 51,
-            "tvlUsd": 2567783,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/30013"
-          },
-          {
-            "name": "EVK Vault eUSDC-2 (Ethereum Mainnet)",
-            "version": "Euler",
-            "curator": null,
-            "tier": "D",
-            "score": 51,
-            "tvlUsd": 1850181,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/2009"
-          },
-          {
-            "name": "EVK Vault eUSDC-58 (Ethereum Mainnet)",
-            "version": "Euler",
-            "curator": null,
-            "tier": "F",
-            "score": 17,
-            "tvlUsd": 1488917,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/2015"
-          },
-          {
-            "name": "EVK Vault eWETH-2",
-            "version": "Euler",
-            "curator": null,
-            "tier": "D",
-            "score": 51,
-            "tvlUsd": 1349625,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/30015"
-          },
-          {
-            "name": "EVK Vault eUSDC-69",
-            "version": "Euler",
-            "curator": null,
-            "tier": "C",
-            "score": 58,
-            "tvlUsd": 784379,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/2002"
-          },
-          {
-            "name": "EVK Vault eUSDC-70",
-            "version": "Euler",
-            "curator": null,
-            "tier": "F",
-            "score": 22,
-            "tvlUsd": 634377,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/2013"
-          },
-          {
-            "name": "EVK Vault eWBTC-3",
-            "version": "Euler",
-            "curator": null,
-            "tier": "D",
-            "score": 51,
-            "tvlUsd": 446701,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/30030"
-          },
-          {
-            "name": "EVK Vault eUSDC-22 (Ethereum Mainnet)",
-            "version": "Euler",
-            "curator": null,
-            "tier": "D",
-            "score": 51,
-            "tvlUsd": 423834,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/2017"
-          },
-          {
-            "name": "EVK Vault eUSDT-2 (Ethereum Mainnet)",
-            "version": "Euler",
-            "curator": null,
-            "tier": "D",
-            "score": 51,
-            "tvlUsd": 319842,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/2003"
-          },
-          {
-            "name": "EVK Vault ePYUSD-6",
-            "version": "Euler",
-            "curator": null,
-            "tier": "F",
-            "score": 22,
-            "tvlUsd": 226492,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/30000"
-          },
-          {
-            "name": "EVK Vault eUSDC-80",
-            "version": "Euler",
-            "curator": null,
-            "tier": "F",
-            "score": 22,
-            "tvlUsd": 179772,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/30001"
-          },
-          {
-            "name": "EVK Vault eRLUSD-7",
-            "version": "Euler",
-            "curator": null,
-            "tier": "F",
-            "score": 22,
-            "tvlUsd": 171182,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/30002"
-          },
-          {
-            "name": "K3 Capital Yield Market (e1ce9a)",
-            "version": "Euler",
-            "curator": null,
-            "tier": "D",
-            "score": 51,
-            "tvlUsd": 148399,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/200208"
-          },
-          {
-            "name": "EVK Vault eUSDT-9",
-            "version": "Euler",
-            "curator": null,
-            "tier": "D",
-            "score": 51,
-            "tvlUsd": 40903,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/2010"
-          },
-          {
-            "name": "EVK Vault eUSDC-42 (Ethereum Mainnet)",
-            "version": "Euler",
-            "curator": null,
-            "tier": "C",
-            "score": 58,
-            "tvlUsd": 21093,
-            "scoredAt": "2026-12-01",
-            "url": "https://app.pigi.finance/vault/2016"
-          }
-        ],
-        "text": [
-          "score = 0.6 × the protocol node's own rating + 0.4 × the TVL-weighted mean (weight = tvl_30d_ma share) of the latest published score of every rated vault that deposits into it; with no rated vault the node rating stands alone (applied.k1 = 1). The band is read straight off the thresholds, without the dwell rule that smooths vault bands, so it can move on any day. A vault that deposits into more than one protocol node (every Morpho vault: the framework and the Blue instance) counts toward each. Vault scores are the published ones — their caps were computed against the node rating as of their own date, so after a node re-rate the two terms agree again at the next nightly. chain_id narrows the vault set only."
-        ]
-      },
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Vaults (17)",
+          "note": "Score is out of 100, as pigi publishes it; the bar only shows its length.",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Vault",
+              "href": "url"
+            },
+            {
+              "key": "protocol",
+              "label": "Protocol"
+            },
+            {
+              "key": "band",
+              "label": "Band"
+            },
+            {
+              "key": "score",
+              "label": "Score",
+              "format": "bar",
+              "max": 100
+            },
+            {
+              "key": "tvl",
+              "label": "TVL",
+              "format": "usd"
+            },
+            {
+              "key": "scored",
+              "label": "Scored"
+            }
+          ],
+          "rows": [
+            {
+              "name": "EVK Vault eUSDC-47 (Ethereum Mainnet)",
+              "url": "https://app.pigi.finance/vault/2006",
+              "protocol": "Euler",
+              "band": "F",
+              "score": 17,
+              "tvl": 3829874,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "EVK Vault eUSDC-132",
+              "url": "https://app.pigi.finance/vault/30011",
+              "protocol": "Euler",
+              "band": "D",
+              "score": 47,
+              "tvl": 2624604,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "EVK Vault ewstETH-2",
+              "url": "https://app.pigi.finance/vault/30013",
+              "protocol": "Euler",
+              "band": "D",
+              "score": 51,
+              "tvl": 2567783,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "EVK Vault eUSDC-2 (Ethereum Mainnet)",
+              "url": "https://app.pigi.finance/vault/2009",
+              "protocol": "Euler",
+              "band": "D",
+              "score": 51,
+              "tvl": 1850181,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "EVK Vault eUSDC-58 (Ethereum Mainnet)",
+              "url": "https://app.pigi.finance/vault/2015",
+              "protocol": "Euler",
+              "band": "F",
+              "score": 17,
+              "tvl": 1488917,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "EVK Vault eWETH-2",
+              "url": "https://app.pigi.finance/vault/30015",
+              "protocol": "Euler",
+              "band": "D",
+              "score": 51,
+              "tvl": 1349625,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "EVK Vault eUSDC-69",
+              "url": "https://app.pigi.finance/vault/2002",
+              "protocol": "Euler",
+              "band": "C",
+              "score": 58,
+              "tvl": 784379,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "EVK Vault eUSDC-70",
+              "url": "https://app.pigi.finance/vault/2013",
+              "protocol": "Euler",
+              "band": "F",
+              "score": 22,
+              "tvl": 634377,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "EVK Vault eWBTC-3",
+              "url": "https://app.pigi.finance/vault/30030",
+              "protocol": "Euler",
+              "band": "D",
+              "score": 51,
+              "tvl": 446701,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "EVK Vault eUSDC-22 (Ethereum Mainnet)",
+              "url": "https://app.pigi.finance/vault/2017",
+              "protocol": "Euler",
+              "band": "D",
+              "score": 51,
+              "tvl": 423834,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "EVK Vault eUSDT-2 (Ethereum Mainnet)",
+              "url": "https://app.pigi.finance/vault/2003",
+              "protocol": "Euler",
+              "band": "D",
+              "score": 51,
+              "tvl": 319842,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "EVK Vault ePYUSD-6",
+              "url": "https://app.pigi.finance/vault/30000",
+              "protocol": "Euler",
+              "band": "F",
+              "score": 22,
+              "tvl": 226492,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "EVK Vault eUSDC-80",
+              "url": "https://app.pigi.finance/vault/30001",
+              "protocol": "Euler",
+              "band": "F",
+              "score": 22,
+              "tvl": 179772,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "EVK Vault eRLUSD-7",
+              "url": "https://app.pigi.finance/vault/30002",
+              "protocol": "Euler",
+              "band": "F",
+              "score": 22,
+              "tvl": 171182,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "K3 Capital Yield Market (e1ce9a)",
+              "url": "https://app.pigi.finance/vault/200208",
+              "protocol": "Euler",
+              "band": "D",
+              "score": 51,
+              "tvl": 148399,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "EVK Vault eUSDT-9",
+              "url": "https://app.pigi.finance/vault/2010",
+              "protocol": "Euler",
+              "band": "D",
+              "score": 51,
+              "tvl": 40903,
+              "scored": "2026-12-01"
+            },
+            {
+              "name": "EVK Vault eUSDC-42 (Ethereum Mainnet)",
+              "url": "https://app.pigi.finance/vault/2016",
+              "protocol": "Euler",
+              "band": "C",
+              "score": 58,
+              "tvl": 21093,
+              "scored": "2026-12-01"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "pigi’s formula",
+          "paragraphs": [
+            "score = 0.6 × the protocol node's own rating + 0.4 × the TVL-weighted mean (weight = tvl_30d_ma share) of the latest published score of every rated vault that deposits into it; with no rated vault the node rating stands alone (applied.k1 = 1). The band is read straight off the thresholds, without the dwell rule that smooths vault bands, so it can move on any day. A vault that deposits into more than one protocol node (every Morpho vault: the framework and the Blue instance) counts toward each. Vault scores are the published ones — their caps were computed against the node rating as of their own date, so after a node re-rate the two terms agree again at the next nightly. chain_id narrows the vault set only."
+          ]
+        }
+      ],
       "status": "ok",
-      "since": "2026-12-01T07:46:39.901Z"
+      "since": "2026-12-01T20:51:22.509Z"
     }
   }
 }
