@@ -2,21 +2,21 @@
   "aave-v4": {
     "ack3": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defi-crime-landscape": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defihacklabs": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "governance": {
       "value": 86400,
-      "updatedAt": "2026-12-02T14:30:11.000Z",
+      "updatedAt": "2026-12-03T18:56:35.000Z",
       "url": "https://etherscan.io/address/0xdAbad81aF85554E9ae636395611C58F7eC1aAEc5",
-      "note": "The headline is the delay the Payloads Controller of Aave Governance V3 enforces before a scheduled action executes, in seconds. Read from Ethereum mainnet at block 26543042.",
+      "note": "The headline is the delay the Payloads Controller of Aave Governance V3 enforces before a scheduled action executes, in seconds. Read from Ethereum mainnet at block 26551551.",
       "extra": {
         "facts": [
           {
@@ -110,7 +110,7 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "incidents": {
       "value": 0,
@@ -119,247 +119,21 @@
       "extra": {
         "incidents": []
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "tvl": {
-      "value": 697295939,
+      "value": 676581467,
       "url": "https://defillama.com/protocol/aave-v4",
       "extra": {
         "components": [
           {
             "id": "7594",
             "name": "Aave V4",
-            "tvl": 697295939
+            "tvl": 676581467
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
-    }
-  },
-  "balancer-v2": {
-    "ack3": {
-      "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
-    },
-    "defi-crime-landscape": {
-      "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
-    },
-    "defihacklabs": {
-      "value": 2,
-      "url": "https://github.com/SunWeb3Sec/DeFiHackLabs",
-      "note": "As DeFiHackLabs lists it, matched to this version by the entry names in mapping.json. Absence from the list is not proof that nothing happened.",
-      "extra": {
-        "incidents": [
-          {
-            "id": "defihacklabs:698b7740030c",
-            "date": "2025-11-03",
-            "name": "BalancerV2",
-            "amountUsd": 120000000,
-            "lossText": "120M USD",
-            "classification": "Precision Loss",
-            "returnedFunds": null,
-            "source": "https://x.com/BlockSecTeam/status/1986057732810518640"
-          },
-          {
-            "id": "defihacklabs:4b086cc4e6a7",
-            "date": "2023-08-27",
-            "name": "Balancer",
-            "amountUsd": 2000000,
-            "lossText": "~$2M",
-            "classification": "Rounding Error && Business Logic Flaw",
-            "returnedFunds": null,
-            "source": "https://medium.com/balancer-protocol/rate-manipulation-in-balancer-boosted-pools-technical-postmortem-53db4b642492"
-          }
-        ]
-      },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
-    },
-    "governance": {
-      "value": null,
-      "updatedAt": "2026-12-02T14:30:11.000Z",
-      "url": "https://etherscan.io/address/0x10A19e7eE7d7F8a52822f6817de8ea18204F2e4f",
-      "note": "None of the contracts read for Balancer DAO is a timelock, so the headline stays empty; the facts list what they report. Read from Ethereum mainnet at block 26543042. BAL holders vote off-chain on Snapshot; the multisigs listed execute. (https://snapshot.box/#/s:balancer.eth)",
-      "extra": {
-        "facts": [
-          {
-            "name": "DAO multisig",
-            "value": "6 of 11 signers",
-            "description": "getThreshold() + getOwners() on DAO multisig 0x10A19e7eE7d7F8a52822f6817de8ea18204F2e4f"
-          },
-          {
-            "name": "Emergency subDAO",
-            "value": "3 of 7 signers",
-            "description": "getThreshold() + getOwners() on Emergency subDAO 0xA29F61256e948F3FB707b4b3B138C5cCb9EF9888"
-          },
-          {
-            "name": "Treasury",
-            "value": "5 of 7 signers",
-            "description": "getThreshold() + getOwners() on Treasury 0x0EFcCBb9E2C09Ea29551879bd9Da32362b32fc89"
-          }
-        ],
-        "bodies": [
-          {
-            "name": "DAO multisig",
-            "address": "0x10A19e7eE7d7F8a52822f6817de8ea18204F2e4f",
-            "kind": "multisig",
-            "threshold": 6,
-            "signers": 11
-          },
-          {
-            "name": "Emergency subDAO",
-            "address": "0xA29F61256e948F3FB707b4b3B138C5cCb9EF9888",
-            "kind": "multisig",
-            "threshold": 3,
-            "signers": 7
-          },
-          {
-            "name": "Treasury",
-            "address": "0x0EFcCBb9E2C09Ea29551879bd9Da32362b32fc89",
-            "kind": "multisig",
-            "threshold": 5,
-            "signers": 7
-          }
-        ]
-      },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
-    },
-    "incidents": {
-      "value": 3,
-      "url": "https://defillama.com/hacks",
-      "note": "Absence from DefiLlama’s registry is not proof that nothing happened.",
-      "extra": {
-        "incidents": [
-          {
-            "date": "2025-11-03",
-            "name": "Balancer V2",
-            "amountUsd": 128000000,
-            "classification": "Token & Share Accounting",
-            "technique": "Rounding Error",
-            "returnedFunds": null,
-            "source": null
-          },
-          {
-            "date": "2023-09-19",
-            "name": "Balancer V2",
-            "amountUsd": 238000,
-            "classification": "Frontend & Infrastructure",
-            "technique": "Frontend Compromise",
-            "returnedFunds": null,
-            "source": null
-          },
-          {
-            "date": "2023-08-27",
-            "name": "Balancer V2",
-            "amountUsd": 800000,
-            "classification": "Oracle Manipulation",
-            "technique": "Spot Price Manipulation",
-            "returnedFunds": null,
-            "source": null
-          }
-        ]
-      },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
-    },
-    "tvl": {
-      "value": 9909000,
-      "url": "https://defillama.com/protocol/balancer-v2",
-      "extra": {
-        "components": [
-          {
-            "id": "2611",
-            "name": "Balancer V2",
-            "tvl": 9909000
-          }
-        ]
-      },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
-    }
-  },
-  "balancer-v3": {
-    "ack3": {
-      "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
-    },
-    "defi-crime-landscape": {
-      "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
-    },
-    "defihacklabs": {
-      "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
-    },
-    "governance": {
-      "value": null,
-      "updatedAt": "2026-12-02T14:30:11.000Z",
-      "url": "https://etherscan.io/address/0x10A19e7eE7d7F8a52822f6817de8ea18204F2e4f",
-      "note": "None of the contracts read for Balancer DAO is a timelock, so the headline stays empty; the facts list what they report. Read from Ethereum mainnet at block 26543042. BAL holders vote off-chain on Snapshot; the multisigs listed execute. (https://snapshot.box/#/s:balancer.eth)",
-      "extra": {
-        "facts": [
-          {
-            "name": "DAO multisig",
-            "value": "6 of 11 signers",
-            "description": "getThreshold() + getOwners() on DAO multisig 0x10A19e7eE7d7F8a52822f6817de8ea18204F2e4f"
-          },
-          {
-            "name": "Emergency subDAO",
-            "value": "3 of 7 signers",
-            "description": "getThreshold() + getOwners() on Emergency subDAO 0xA29F61256e948F3FB707b4b3B138C5cCb9EF9888"
-          },
-          {
-            "name": "Treasury",
-            "value": "5 of 7 signers",
-            "description": "getThreshold() + getOwners() on Treasury 0x0EFcCBb9E2C09Ea29551879bd9Da32362b32fc89"
-          }
-        ],
-        "bodies": [
-          {
-            "name": "DAO multisig",
-            "address": "0x10A19e7eE7d7F8a52822f6817de8ea18204F2e4f",
-            "kind": "multisig",
-            "threshold": 6,
-            "signers": 11
-          },
-          {
-            "name": "Emergency subDAO",
-            "address": "0xA29F61256e948F3FB707b4b3B138C5cCb9EF9888",
-            "kind": "multisig",
-            "threshold": 3,
-            "signers": 7
-          },
-          {
-            "name": "Treasury",
-            "address": "0x0EFcCBb9E2C09Ea29551879bd9Da32362b32fc89",
-            "kind": "multisig",
-            "threshold": 5,
-            "signers": 7
-          }
-        ]
-      },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
-    },
-    "incidents": {
-      "value": 0,
-      "url": "https://defillama.com/hacks",
-      "note": "Absence from DefiLlama’s registry is not proof that nothing happened.",
-      "extra": {
-        "incidents": []
-      },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
-    },
-    "tvl": {
-      "value": 2234513,
-      "url": "https://defillama.com/protocol/balancer-v3",
-      "extra": {
-        "components": [
-          {
-            "id": "5491",
-            "name": "Balancer V3",
-            "tvl": 2234513
-          }
-        ]
-      },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     }
   },
   "aave-v3": {
@@ -399,11 +173,11 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defi-crime-landscape": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defihacklabs": {
       "value": 1,
@@ -423,13 +197,13 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "governance": {
       "value": 86400,
-      "updatedAt": "2026-12-02T14:30:11.000Z",
+      "updatedAt": "2026-12-03T18:56:35.000Z",
       "url": "https://etherscan.io/address/0xdAbad81aF85554E9ae636395611C58F7eC1aAEc5",
-      "note": "The headline is the delay the Payloads Controller of Aave Governance V3 enforces before a scheduled action executes, in seconds. Read from Ethereum mainnet at block 26543042.",
+      "note": "The headline is the delay the Payloads Controller of Aave Governance V3 enforces before a scheduled action executes, in seconds. Read from Ethereum mainnet at block 26551551.",
       "extra": {
         "facts": [
           {
@@ -523,7 +297,7 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "incidents": {
       "value": 1,
@@ -542,41 +316,267 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "tvl": {
-      "value": 12553052927,
+      "value": 12007570625,
       "url": "https://defillama.com/protocol/aave-v3",
       "extra": {
         "components": [
           {
             "id": "1599",
             "name": "Aave V3",
-            "tvl": 12553052927
+            "tvl": 12007570625
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
+    }
+  },
+  "balancer-v3": {
+    "ack3": {
+      "value": null,
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
+    },
+    "defi-crime-landscape": {
+      "value": null,
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
+    },
+    "defihacklabs": {
+      "value": null,
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
+    },
+    "governance": {
+      "value": null,
+      "updatedAt": "2026-12-03T18:56:35.000Z",
+      "url": "https://etherscan.io/address/0x10A19e7eE7d7F8a52822f6817de8ea18204F2e4f",
+      "note": "None of the contracts read for Balancer DAO is a timelock, so the headline stays empty; the facts list what they report. Read from Ethereum mainnet at block 26551551. BAL holders vote off-chain on Snapshot; the multisigs listed execute. (https://snapshot.box/#/s:balancer.eth)",
+      "extra": {
+        "facts": [
+          {
+            "name": "DAO multisig",
+            "value": "6 of 11 signers",
+            "description": "getThreshold() + getOwners() on DAO multisig 0x10A19e7eE7d7F8a52822f6817de8ea18204F2e4f"
+          },
+          {
+            "name": "Emergency subDAO",
+            "value": "3 of 7 signers",
+            "description": "getThreshold() + getOwners() on Emergency subDAO 0xA29F61256e948F3FB707b4b3B138C5cCb9EF9888"
+          },
+          {
+            "name": "Treasury",
+            "value": "5 of 7 signers",
+            "description": "getThreshold() + getOwners() on Treasury 0x0EFcCBb9E2C09Ea29551879bd9Da32362b32fc89"
+          }
+        ],
+        "bodies": [
+          {
+            "name": "DAO multisig",
+            "address": "0x10A19e7eE7d7F8a52822f6817de8ea18204F2e4f",
+            "kind": "multisig",
+            "threshold": 6,
+            "signers": 11
+          },
+          {
+            "name": "Emergency subDAO",
+            "address": "0xA29F61256e948F3FB707b4b3B138C5cCb9EF9888",
+            "kind": "multisig",
+            "threshold": 3,
+            "signers": 7
+          },
+          {
+            "name": "Treasury",
+            "address": "0x0EFcCBb9E2C09Ea29551879bd9Da32362b32fc89",
+            "kind": "multisig",
+            "threshold": 5,
+            "signers": 7
+          }
+        ]
+      },
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
+    },
+    "incidents": {
+      "value": 0,
+      "url": "https://defillama.com/hacks",
+      "note": "Absence from DefiLlama’s registry is not proof that nothing happened.",
+      "extra": {
+        "incidents": []
+      },
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
+    },
+    "tvl": {
+      "value": 2148490,
+      "url": "https://defillama.com/protocol/balancer-v3",
+      "extra": {
+        "components": [
+          {
+            "id": "5491",
+            "name": "Balancer V3",
+            "tvl": 2148490
+          }
+        ]
+      },
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
+    }
+  },
+  "balancer-v2": {
+    "ack3": {
+      "value": null,
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
+    },
+    "defi-crime-landscape": {
+      "value": null,
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
+    },
+    "defihacklabs": {
+      "value": 2,
+      "url": "https://github.com/SunWeb3Sec/DeFiHackLabs",
+      "note": "As DeFiHackLabs lists it, matched to this version by the entry names in mapping.json. Absence from the list is not proof that nothing happened.",
+      "extra": {
+        "incidents": [
+          {
+            "id": "defihacklabs:698b7740030c",
+            "date": "2025-11-03",
+            "name": "BalancerV2",
+            "amountUsd": 120000000,
+            "lossText": "120M USD",
+            "classification": "Precision Loss",
+            "returnedFunds": null,
+            "source": "https://x.com/BlockSecTeam/status/1986057732810518640"
+          },
+          {
+            "id": "defihacklabs:4b086cc4e6a7",
+            "date": "2023-08-27",
+            "name": "Balancer",
+            "amountUsd": 2000000,
+            "lossText": "~$2M",
+            "classification": "Rounding Error && Business Logic Flaw",
+            "returnedFunds": null,
+            "source": "https://medium.com/balancer-protocol/rate-manipulation-in-balancer-boosted-pools-technical-postmortem-53db4b642492"
+          }
+        ]
+      },
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
+    },
+    "governance": {
+      "value": null,
+      "updatedAt": "2026-12-03T18:56:35.000Z",
+      "url": "https://etherscan.io/address/0x10A19e7eE7d7F8a52822f6817de8ea18204F2e4f",
+      "note": "None of the contracts read for Balancer DAO is a timelock, so the headline stays empty; the facts list what they report. Read from Ethereum mainnet at block 26551551. BAL holders vote off-chain on Snapshot; the multisigs listed execute. (https://snapshot.box/#/s:balancer.eth)",
+      "extra": {
+        "facts": [
+          {
+            "name": "DAO multisig",
+            "value": "6 of 11 signers",
+            "description": "getThreshold() + getOwners() on DAO multisig 0x10A19e7eE7d7F8a52822f6817de8ea18204F2e4f"
+          },
+          {
+            "name": "Emergency subDAO",
+            "value": "3 of 7 signers",
+            "description": "getThreshold() + getOwners() on Emergency subDAO 0xA29F61256e948F3FB707b4b3B138C5cCb9EF9888"
+          },
+          {
+            "name": "Treasury",
+            "value": "5 of 7 signers",
+            "description": "getThreshold() + getOwners() on Treasury 0x0EFcCBb9E2C09Ea29551879bd9Da32362b32fc89"
+          }
+        ],
+        "bodies": [
+          {
+            "name": "DAO multisig",
+            "address": "0x10A19e7eE7d7F8a52822f6817de8ea18204F2e4f",
+            "kind": "multisig",
+            "threshold": 6,
+            "signers": 11
+          },
+          {
+            "name": "Emergency subDAO",
+            "address": "0xA29F61256e948F3FB707b4b3B138C5cCb9EF9888",
+            "kind": "multisig",
+            "threshold": 3,
+            "signers": 7
+          },
+          {
+            "name": "Treasury",
+            "address": "0x0EFcCBb9E2C09Ea29551879bd9Da32362b32fc89",
+            "kind": "multisig",
+            "threshold": 5,
+            "signers": 7
+          }
+        ]
+      },
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
+    },
+    "incidents": {
+      "value": 3,
+      "url": "https://defillama.com/hacks",
+      "note": "Absence from DefiLlama’s registry is not proof that nothing happened.",
+      "extra": {
+        "incidents": [
+          {
+            "date": "2025-11-03",
+            "name": "Balancer V2",
+            "amountUsd": 128000000,
+            "classification": "Token & Share Accounting",
+            "technique": "Rounding Error",
+            "returnedFunds": null,
+            "source": null
+          },
+          {
+            "date": "2023-09-19",
+            "name": "Balancer V2",
+            "amountUsd": 238000,
+            "classification": "Frontend & Infrastructure",
+            "technique": "Frontend Compromise",
+            "returnedFunds": null,
+            "source": null
+          },
+          {
+            "date": "2023-08-27",
+            "name": "Balancer V2",
+            "amountUsd": 800000,
+            "classification": "Oracle Manipulation",
+            "technique": "Spot Price Manipulation",
+            "returnedFunds": null,
+            "source": null
+          }
+        ]
+      },
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
+    },
+    "tvl": {
+      "value": 9381181,
+      "url": "https://defillama.com/protocol/balancer-v2",
+      "extra": {
+        "components": [
+          {
+            "id": "2611",
+            "name": "Balancer V2",
+            "tvl": 9381181
+          }
+        ]
+      },
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     }
   },
   "compound-v3": {
     "ack3": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defi-crime-landscape": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defihacklabs": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "governance": {
       "value": 172800,
-      "updatedAt": "2026-12-02T14:30:11.000Z",
+      "updatedAt": "2026-12-03T18:56:35.000Z",
       "url": "https://etherscan.io/address/0x6d903f6003cca6255D85CcA4D3B5E5146dC33925",
-      "note": "The headline is the delay the Timelock of Compound governance enforces before a scheduled action executes, in seconds. Read from Ethereum mainnet at block 26543042.",
+      "note": "The headline is the delay the Timelock of Compound governance enforces before a scheduled action executes, in seconds. Read from Ethereum mainnet at block 26551551.",
       "extra": {
         "facts": [
           {
@@ -631,7 +631,7 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "incidents": {
       "value": 0,
@@ -640,27 +640,27 @@
       "extra": {
         "incidents": []
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "tvl": {
-      "value": 966679848,
+      "value": 875646592,
       "url": "https://defillama.com/protocol/compound-v3",
       "extra": {
         "components": [
           {
             "id": "2088",
             "name": "Compound V3",
-            "tvl": 966679848
+            "tvl": 875646592
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     }
   },
   "compound-v2": {
     "ack3": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defi-crime-landscape": {
       "value": 3,
@@ -767,7 +767,7 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defihacklabs": {
       "value": 2,
@@ -796,13 +796,13 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "governance": {
       "value": 172800,
-      "updatedAt": "2026-12-02T14:30:11.000Z",
+      "updatedAt": "2026-12-03T18:56:35.000Z",
       "url": "https://etherscan.io/address/0x6d903f6003cca6255D85CcA4D3B5E5146dC33925",
-      "note": "The headline is the delay the Timelock of Compound governance enforces before a scheduled action executes, in seconds. Read from Ethereum mainnet at block 26543042.",
+      "note": "The headline is the delay the Timelock of Compound governance enforces before a scheduled action executes, in seconds. Read from Ethereum mainnet at block 26551551.",
       "extra": {
         "facts": [
           {
@@ -857,7 +857,7 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "incidents": {
       "value": 1,
@@ -876,21 +876,21 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "tvl": {
-      "value": 74831207,
+      "value": 71577309,
       "url": "https://defillama.com/protocol/compound-v2",
       "extra": {
         "components": [
           {
             "id": "114",
             "name": "Compound V2",
-            "tvl": 74831207
+            "tvl": 71577309
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     }
   },
   "cowswap": {
@@ -930,11 +930,11 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defi-crime-landscape": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defihacklabs": {
       "value": 2,
@@ -964,13 +964,13 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "governance": {
       "value": null,
-      "updatedAt": "2026-12-02T14:30:11.000Z",
+      "updatedAt": "2026-12-03T18:56:35.000Z",
       "url": "https://etherscan.io/address/0x2c4c28DDBdAc9C5E7055b4C863b72eA0149D8aFE",
-      "note": "None of the contracts read for CoW DAO is a timelock, so the headline stays empty; the facts list what they report. Read from Ethereum mainnet at block 26543042. COW holders vote off-chain on Snapshot; the CoW DAO Safe executes. (https://snapshot.box/#/s:cow.eth)",
+      "note": "None of the contracts read for CoW DAO is a timelock, so the headline stays empty; the facts list what they report. Read from Ethereum mainnet at block 26551551. COW holders vote off-chain on Snapshot; the CoW DAO Safe executes. (https://snapshot.box/#/s:cow.eth)",
       "extra": {
         "facts": [
           {
@@ -989,7 +989,7 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "incidents": {
       "value": 1,
@@ -1008,7 +1008,7 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "tvl": {
       "value": null,
@@ -1023,7 +1023,7 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     }
   },
   "curve": {
@@ -1063,7 +1063,7 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defi-crime-landscape": {
       "value": 1,
@@ -1102,7 +1102,7 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defihacklabs": {
       "value": 3,
@@ -1142,13 +1142,13 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "governance": {
       "value": null,
-      "updatedAt": "2026-12-02T14:30:11.000Z",
+      "updatedAt": "2026-12-03T18:56:35.000Z",
       "url": "https://etherscan.io/address/0xE478de485ad2fe566d49342Cbd03E49ed7DB3356",
-      "note": "None of the contracts read for Curve DAO is a timelock, so the headline stays empty; the facts list what they report. Read from Ethereum mainnet at block 26543042.",
+      "note": "None of the contracts read for Curve DAO is a timelock, so the headline stays empty; the facts list what they report. Read from Ethereum mainnet at block 26551551.",
       "extra": {
         "facts": [
           {
@@ -1209,7 +1209,7 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "incidents": {
       "value": 2,
@@ -1237,46 +1237,46 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "tvl": {
-      "value": 1005185079,
+      "value": 949872333,
       "url": "https://defillama.com/protocol/curve-dex",
       "extra": {
         "components": [
           {
             "id": "3",
             "name": "Curve DEX",
-            "tvl": 944611945
+            "tvl": 894966715
           },
           {
             "id": "2994",
             "name": "crvUSD",
-            "tvl": 60573134
+            "tvl": 54905618
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     }
   },
   "euler": {
     "ack3": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defi-crime-landscape": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defihacklabs": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "governance": {
       "value": 345600,
-      "updatedAt": "2026-12-02T14:30:11.000Z",
+      "updatedAt": "2026-12-03T18:56:35.000Z",
       "url": "https://etherscan.io/address/0xfb034c1C6c7F42171b2d1Cb8486E0f43ED07A968",
-      "note": "The headline is the delay the eVaultFactory timelock of Euler DAO enforces before a scheduled action executes, in seconds. Read from Ethereum mainnet at block 26543042. EUL holders vote off-chain on Snapshot; the DAO multisig executes through the timelock. (https://snapshot.box/#/s:eulerdao.eth)",
+      "note": "The headline is the delay the eVaultFactory timelock of Euler DAO enforces before a scheduled action executes, in seconds. Read from Ethereum mainnet at block 26551551. EUL holders vote off-chain on Snapshot; the DAO multisig executes through the timelock. (https://snapshot.box/#/s:eulerdao.eth)",
       "extra": {
         "facts": [
           {
@@ -1312,7 +1312,7 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "incidents": {
       "value": 0,
@@ -1321,21 +1321,21 @@
       "extra": {
         "incidents": []
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "tvl": {
-      "value": 32442590,
+      "value": 31161175,
       "url": "https://defillama.com/protocol/euler-v2",
       "extra": {
         "components": [
           {
             "id": "5044",
             "name": "Euler V2",
-            "tvl": 32442590
+            "tvl": 31161175
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     }
   },
   "fluid": {
@@ -1375,21 +1375,21 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defi-crime-landscape": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defihacklabs": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "governance": {
       "value": 86400,
-      "updatedAt": "2026-12-02T14:30:11.000Z",
+      "updatedAt": "2026-12-03T18:56:35.000Z",
       "url": "https://etherscan.io/address/0x2386DC45AdDed673317eF068992F19421B481F4c",
-      "note": "The headline is the delay the InstaTimelock of Fluid governance enforces before a scheduled action executes, in seconds. Read from Ethereum mainnet at block 26543042.",
+      "note": "The headline is the delay the InstaTimelock of Fluid governance enforces before a scheduled action executes, in seconds. Read from Ethereum mainnet at block 26551551.",
       "extra": {
         "facts": [
           {
@@ -1437,7 +1437,7 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "incidents": {
       "value": 1,
@@ -1456,46 +1456,46 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "tvl": {
-      "value": 573228965,
+      "value": 543157799,
       "url": "https://defillama.com/protocol/fluid-lending",
       "extra": {
         "components": [
           {
             "id": "4167",
             "name": "Fluid Lending",
-            "tvl": 424661222
+            "tvl": 400971060
           },
           {
             "id": "5317",
             "name": "Fluid DEX",
-            "tvl": 148567743
+            "tvl": 142186739
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     }
   },
   "gearbox": {
     "ack3": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defi-crime-landscape": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defihacklabs": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "governance": {
       "value": null,
-      "updatedAt": "2026-12-02T14:30:11.000Z",
+      "updatedAt": "2026-12-03T18:56:35.000Z",
       "url": "https://etherscan.io/address/0x523dA3a8961E4dD4f6206DBf7E6c749f51796bb3",
-      "note": "None of the contracts read for Gearbox DAO is a timelock, so the headline stays empty; the facts list what they report. Read from Ethereum mainnet at block 26543042. GEAR holders vote off-chain on Snapshot; the multisigs behind the ACL execute. (https://snapshot.box/#/s:gearbox.eth)",
+      "note": "None of the contracts read for Gearbox DAO is a timelock, so the headline stays empty; the facts list what they report. Read from Ethereum mainnet at block 26551551. GEAR holders vote off-chain on Snapshot; the multisigs behind the ACL execute. (https://snapshot.box/#/s:gearbox.eth)",
       "extra": {
         "facts": [
           {
@@ -1505,7 +1505,7 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "incidents": {
       "value": 0,
@@ -1514,41 +1514,41 @@
       "extra": {
         "incidents": []
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "tvl": {
-      "value": 14255797,
+      "value": 13652225,
       "url": "https://defillama.com/protocol/gearbox",
       "extra": {
         "components": [
           {
             "id": "1108",
             "name": "Gearbox",
-            "tvl": 14255797
+            "tvl": 13652225
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     }
   },
   "lido": {
     "ack3": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defi-crime-landscape": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defihacklabs": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "governance": {
       "value": 345600,
-      "updatedAt": "2026-12-02T14:30:11.000Z",
+      "updatedAt": "2026-12-03T18:56:35.000Z",
       "url": "https://etherscan.io/address/0xCE0425301C85c5Ea2A0873A2dEe44d78E02D2316",
-      "note": "The headline is the sum of the delays the Emergency Protected Timelock of Lido DAO enforces one after the other (After-submit delay, After-schedule delay) before a scheduled action executes, in seconds. Read from Ethereum mainnet at block 26543042.",
+      "note": "The headline is the sum of the delays the Emergency Protected Timelock of Lido DAO enforces one after the other (After-submit delay, After-schedule delay) before a scheduled action executes, in seconds. Read from Ethereum mainnet at block 26551551.",
       "extra": {
         "facts": [
           {
@@ -1638,7 +1638,7 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "incidents": {
       "value": 0,
@@ -1647,39 +1647,39 @@
       "extra": {
         "incidents": []
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "tvl": {
-      "value": 16240460307,
+      "value": 15532504293,
       "url": "https://defillama.com/protocol/lido",
       "extra": {
         "components": [
           {
             "id": "182",
             "name": "Lido",
-            "tvl": 16240460307
+            "tvl": 15532504293
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     }
   },
   "liquity-v1": {
     "ack3": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defi-crime-landscape": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defihacklabs": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "governance": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "incidents": {
       "value": 0,
@@ -1688,39 +1688,39 @@
       "extra": {
         "incidents": []
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "tvl": {
-      "value": 117438281,
+      "value": 112101750,
       "url": "https://defillama.com/protocol/liquity-v1",
       "extra": {
         "components": [
           {
             "id": "270",
             "name": "Liquity V1",
-            "tvl": 117438281
+            "tvl": 112101750
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     }
   },
   "liquity-v2": {
     "ack3": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defi-crime-landscape": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defihacklabs": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "governance": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "incidents": {
       "value": 0,
@@ -1729,39 +1729,39 @@
       "extra": {
         "incidents": []
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "tvl": {
-      "value": 59437929,
+      "value": 56692331,
       "url": "https://defillama.com/protocol/liquity-v2",
       "extra": {
         "components": [
           {
             "id": "5656",
             "name": "Liquity V2",
-            "tvl": 59437929
+            "tvl": 56692331
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     }
   },
   "mellow": {
     "ack3": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defi-crime-landscape": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defihacklabs": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "governance": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "incidents": {
       "value": 0,
@@ -1770,41 +1770,41 @@
       "extra": {
         "incidents": []
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "tvl": {
-      "value": 219149052,
+      "value": 213488223,
       "url": "https://defillama.com/protocol/mellow-core",
       "extra": {
         "components": [
           {
             "id": "7330",
             "name": "Mellow Core",
-            "tvl": 209164713
+            "tvl": 203889629
           },
           {
             "id": "4756",
             "name": "Mellow Restaking",
-            "tvl": 9911504
+            "tvl": 9527877
           },
           {
             "id": "2613",
             "name": "Mellow Yield",
-            "tvl": 72835
+            "tvl": 70717
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     }
   },
   "morpho-blue": {
     "ack3": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defi-crime-landscape": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defihacklabs": {
       "value": 1,
@@ -1824,13 +1824,13 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "governance": {
       "value": null,
-      "updatedAt": "2026-12-02T14:30:11.000Z",
+      "updatedAt": "2026-12-03T18:56:35.000Z",
       "url": "https://etherscan.io/address/0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
-      "note": "None of the contracts read for Morpho DAO is a timelock, so the headline stays empty; the facts list what they report. Read from Ethereum mainnet at block 26543042. MORPHO holders vote off-chain on Snapshot; the owner Safe executes. (https://snapshot.box/#/s:morpho.eth)",
+      "note": "None of the contracts read for Morpho DAO is a timelock, so the headline stays empty; the facts list what they report. Read from Ethereum mainnet at block 26551551. MORPHO holders vote off-chain on Snapshot; the owner Safe executes. (https://snapshot.box/#/s:morpho.eth)",
       "extra": {
         "facts": [
           {
@@ -1849,7 +1849,7 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "incidents": {
       "value": 0,
@@ -1858,31 +1858,31 @@
       "extra": {
         "incidents": []
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "tvl": {
-      "value": 4173160997,
+      "value": 3945763632,
       "url": "https://defillama.com/protocol/morpho-blue",
       "extra": {
         "components": [
           {
             "id": "4025",
             "name": "Morpho Blue",
-            "tvl": 4173160997
+            "tvl": 3945763632
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     }
   },
   "morpho-vaults": {
     "ack3": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defi-crime-landscape": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defihacklabs": {
       "value": 1,
@@ -1902,29 +1902,29 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "governance": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "incidents": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "tvl": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     }
   },
   "oneinch": {
     "ack3": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defi-crime-landscape": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defihacklabs": {
       "value": 1,
@@ -1944,13 +1944,13 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "governance": {
       "value": null,
-      "updatedAt": "2026-12-02T14:30:11.000Z",
+      "updatedAt": "2026-12-03T18:56:35.000Z",
       "url": "https://etherscan.io/address/0x111111125421cA6dc452d289314280a0f8842A65",
-      "note": "None of the contracts read for 1inch is a timelock, so the headline stays empty; the facts list what they report. Read from Ethereum mainnet at block 26543042. 1INCH holders vote off-chain on Snapshot; the owner Safe executes. (https://snapshot.box/#/s:1inch.eth)",
+      "note": "None of the contracts read for 1inch is a timelock, so the headline stays empty; the facts list what they report. Read from Ethereum mainnet at block 26551551. 1INCH holders vote off-chain on Snapshot; the owner Safe executes. (https://snapshot.box/#/s:1inch.eth)",
       "extra": {
         "facts": [
           {
@@ -1969,7 +1969,7 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "incidents": {
       "value": 2,
@@ -1997,41 +1997,41 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "tvl": {
-      "value": 2050410,
+      "value": 1895048,
       "url": "https://defillama.com/protocol/1inch-swap",
       "extra": {
         "components": [
           {
             "id": "189",
             "name": "1inch Swap",
-            "tvl": 2050410
+            "tvl": 1895048
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     }
   },
   "pendle": {
     "ack3": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defi-crime-landscape": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defihacklabs": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "governance": {
       "value": 172800,
-      "updatedAt": "2026-12-02T14:30:11.000Z",
+      "updatedAt": "2026-12-03T18:56:35.000Z",
       "url": "https://etherscan.io/address/0x68d8D192dF476bC01895E16b0ED3945673d777AC",
-      "note": "The headline is the delay the Timelock controller of Pendle governance enforces before a scheduled action executes, in seconds. Read from Ethereum mainnet at block 26543042. Pendle publishes no token vote over these contracts; the governance multisig and the timelock decide.",
+      "note": "The headline is the delay the Timelock controller of Pendle governance enforces before a scheduled action executes, in seconds. Read from Ethereum mainnet at block 26551551. Pendle publishes no token vote over these contracts; the governance multisig and the timelock decide.",
       "extra": {
         "facts": [
           {
@@ -2067,7 +2067,7 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "incidents": {
       "value": 0,
@@ -2076,41 +2076,41 @@
       "extra": {
         "incidents": []
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "tvl": {
-      "value": 573812185,
+      "value": 556781233,
       "url": "https://defillama.com/protocol/pendle-v2",
       "extra": {
         "components": [
           {
             "id": "382",
             "name": "Pendle V2",
-            "tvl": 573812185
+            "tvl": 556781233
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     }
   },
   "rocketpool": {
     "ack3": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defi-crime-landscape": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defihacklabs": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "governance": {
       "value": null,
-      "updatedAt": "2026-12-02T14:30:11.000Z",
+      "updatedAt": "2026-12-03T18:56:35.000Z",
       "url": "https://etherscan.io/address/0x1d8f8f00cfa6758d7bE78336684788Fb0ee0Fa46",
-      "note": "None of the contracts read for Rocket Pool DAO is a timelock, so the headline stays empty; the facts list what they report. Read from Ethereum mainnet at block 26543042.",
+      "note": "None of the contracts read for Rocket Pool DAO is a timelock, so the headline stays empty; the facts list what they report. Read from Ethereum mainnet at block 26551551.",
       "extra": {
         "facts": [
           {
@@ -2183,7 +2183,7 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "incidents": {
       "value": 1,
@@ -2202,41 +2202,41 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "tvl": {
-      "value": 803640637,
+      "value": 756285043,
       "url": "https://defillama.com/protocol/rocket-pool",
       "extra": {
         "components": [
           {
             "id": "900",
             "name": "Rocket Pool",
-            "tvl": 803640637
+            "tvl": 756285043
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     }
   },
   "spark": {
     "ack3": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defi-crime-landscape": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defihacklabs": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "governance": {
       "value": 172800,
-      "updatedAt": "2026-12-02T14:30:11.000Z",
+      "updatedAt": "2026-12-03T18:56:35.000Z",
       "url": "https://etherscan.io/address/0xbE286431454714F511008713973d3B053A2d38f3",
-      "note": "The headline is the delay the Sky governance pause (MCD_PAUSE) of Sky governance (Spark spells) enforces before a scheduled action executes, in seconds. Read from Ethereum mainnet at block 26543042.",
+      "note": "The headline is the delay the Sky governance pause (MCD_PAUSE) of Sky governance (Spark spells) enforces before a scheduled action executes, in seconds. Read from Ethereum mainnet at block 26551551.",
       "extra": {
         "facts": [
           {
@@ -2251,7 +2251,7 @@
           },
           {
             "name": "Elected hat (spell with most votes)",
-            "value": "0xabc702420dcc1868f7f8df06a89da766bcb01136",
+            "value": "0x8c7ee657fcbeda789f45a6660dc592a6e30fe88c",
             "description": "hat() on Chief 0x929d9A1435662357F54AdcF64DcEE4d6b867a6f9"
           },
           {
@@ -2305,7 +2305,7 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "incidents": {
       "value": 0,
@@ -2314,51 +2314,51 @@
       "extra": {
         "incidents": []
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "tvl": {
-      "value": 5243417094,
+      "value": 5243740172,
       "url": "https://defillama.com/protocol/sparklend",
       "extra": {
         "components": [
           {
             "id": "2929",
             "name": "SparkLend",
-            "tvl": 2994799252
+            "tvl": 2982100379
           },
           {
             "id": "6716",
             "name": "Spark Savings",
-            "tvl": 702085041
+            "tvl": 690527509
           },
           {
             "id": "5989",
             "name": "Spark Liquidity Layer",
-            "tvl": 1546532801
+            "tvl": 1571112284
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     }
   },
   "uniswap-v2": {
     "ack3": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defi-crime-landscape": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defihacklabs": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "governance": {
       "value": 172800,
-      "updatedAt": "2026-12-02T14:30:11.000Z",
+      "updatedAt": "2026-12-03T18:56:35.000Z",
       "url": "https://etherscan.io/address/0x1a9C8182C09F50C8318d769245beA52c32BE35BC",
-      "note": "The headline is the delay the Timelock of Uniswap governance enforces before a scheduled action executes, in seconds. Read from Ethereum mainnet at block 26543042.",
+      "note": "The headline is the delay the Timelock of Uniswap governance enforces before a scheduled action executes, in seconds. Read from Ethereum mainnet at block 26551551.",
       "extra": {
         "facts": [
           {
@@ -2401,7 +2401,7 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "incidents": {
       "value": 0,
@@ -2410,41 +2410,41 @@
       "extra": {
         "incidents": []
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "tvl": {
-      "value": 560341822,
+      "value": 545107763,
       "url": "https://defillama.com/protocol/uniswap-v2",
       "extra": {
         "components": [
           {
             "id": "2197",
             "name": "Uniswap V2",
-            "tvl": 560341822
+            "tvl": 545107763
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     }
   },
   "uniswap-v3": {
     "ack3": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defi-crime-landscape": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defihacklabs": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "governance": {
       "value": 172800,
-      "updatedAt": "2026-12-02T14:30:11.000Z",
+      "updatedAt": "2026-12-03T18:56:35.000Z",
       "url": "https://etherscan.io/address/0x1a9C8182C09F50C8318d769245beA52c32BE35BC",
-      "note": "The headline is the delay the Timelock of Uniswap governance enforces before a scheduled action executes, in seconds. Read from Ethereum mainnet at block 26543042.",
+      "note": "The headline is the delay the Timelock of Uniswap governance enforces before a scheduled action executes, in seconds. Read from Ethereum mainnet at block 26551551.",
       "extra": {
         "facts": [
           {
@@ -2487,7 +2487,7 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "incidents": {
       "value": 0,
@@ -2496,41 +2496,41 @@
       "extra": {
         "incidents": []
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "tvl": {
-      "value": 669218254,
+      "value": 625321257,
       "url": "https://defillama.com/protocol/uniswap-v3",
       "extra": {
         "components": [
           {
             "id": "2198",
             "name": "Uniswap V3",
-            "tvl": 669218254
+            "tvl": 625321257
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     }
   },
   "uniswap-v4": {
     "ack3": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defi-crime-landscape": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defihacklabs": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "governance": {
       "value": 172800,
-      "updatedAt": "2026-12-02T14:30:11.000Z",
+      "updatedAt": "2026-12-03T18:56:35.000Z",
       "url": "https://etherscan.io/address/0x1a9C8182C09F50C8318d769245beA52c32BE35BC",
-      "note": "The headline is the delay the Timelock of Uniswap governance enforces before a scheduled action executes, in seconds. Read from Ethereum mainnet at block 26543042.",
+      "note": "The headline is the delay the Timelock of Uniswap governance enforces before a scheduled action executes, in seconds. Read from Ethereum mainnet at block 26551551.",
       "extra": {
         "facts": [
           {
@@ -2573,7 +2573,7 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "incidents": {
       "value": 0,
@@ -2582,31 +2582,31 @@
       "extra": {
         "incidents": []
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "tvl": {
-      "value": 610645090,
+      "value": 583176593,
       "url": "https://defillama.com/protocol/uniswap-v4",
       "extra": {
         "components": [
           {
             "id": "5690",
             "name": "Uniswap V4",
-            "tvl": 610645090
+            "tvl": 583176593
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     }
   },
   "yearn": {
     "ack3": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defi-crime-landscape": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defihacklabs": {
       "value": 1,
@@ -2626,13 +2626,13 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "governance": {
       "value": null,
-      "updatedAt": "2026-12-02T14:30:11.000Z",
+      "updatedAt": "2026-12-03T18:56:35.000Z",
       "url": "https://etherscan.io/address/0xFEB4acf3df3cDEA7399794D0869ef76A6EfAff52",
-      "note": "None of the contracts read for Yearn governance is a timelock, so the headline stays empty; the facts list what they report. Read from Ethereum mainnet at block 26543042. YFI holders vote off-chain on Snapshot; the yChad multisig executes. (https://snapshot.box/#/s:veyfi.eth)",
+      "note": "None of the contracts read for Yearn governance is a timelock, so the headline stays empty; the facts list what they report. Read from Ethereum mainnet at block 26551551. YFI holders vote off-chain on Snapshot; the yChad multisig executes. (https://snapshot.box/#/s:veyfi.eth)",
       "extra": {
         "facts": [
           {
@@ -2663,7 +2663,7 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "incidents": {
       "value": 3,
@@ -2700,31 +2700,31 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "tvl": {
-      "value": 130972452,
+      "value": 126325846,
       "url": "https://defillama.com/protocol/yearn-finance",
       "extra": {
         "components": [
           {
             "id": "113",
             "name": "Yearn Finance",
-            "tvl": 130972452
+            "tvl": 126325846
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     }
   },
   "zerox": {
     "ack3": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defi-crime-landscape": {
       "value": null,
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "defihacklabs": {
       "value": 1,
@@ -2744,13 +2744,13 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "governance": {
       "value": null,
-      "updatedAt": "2026-12-02T14:30:11.000Z",
+      "updatedAt": "2026-12-03T18:56:35.000Z",
       "url": "https://etherscan.io/address/0x00000000000004533Fe15556B1E086BB1A72cEae",
-      "note": "None of the contracts read for 0x Settler is a timelock, so the headline stays empty; the facts list what they report. Read from Ethereum mainnet at block 26543042. 0x publishes no token vote over the Settler registry; its owner decides.",
+      "note": "None of the contracts read for 0x Settler is a timelock, so the headline stays empty; the facts list what they report. Read from Ethereum mainnet at block 26551551. 0x publishes no token vote over the Settler registry; its owner decides.",
       "extra": {
         "facts": [
           {
@@ -2769,7 +2769,7 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "incidents": {
       "value": 0,
@@ -2778,7 +2778,7 @@
       "extra": {
         "incidents": []
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     },
     "tvl": {
       "value": null,
@@ -2793,7 +2793,7 @@
           }
         ]
       },
-      "fetchedAt": "2026-12-02T14:28:19.553Z"
+      "fetchedAt": "2026-12-03T18:53:04.517Z"
     }
   }
 }

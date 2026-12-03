@@ -327,7 +327,7 @@
       "since": "2026-12-01T20:51:22.509Z"
     },
     "defiscoring": {
-      "value": "40 · red",
+      "value": "38 · red",
       "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security",
       "details": [
         {
@@ -337,8 +337,8 @@
         },
         {
           "name": "Liveness",
-          "value": "68",
-          "description": "tvl_change_7d_pct: -2.7"
+          "value": "59",
+          "description": "tvl_change_7d_pct: -6.53"
         },
         {
           "name": "Security",
@@ -346,7 +346,7 @@
           "description": "Source code unavailable · real: false"
         }
       ],
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-03",
       "url": "https://defiscoring.com/protocols/liquity-v1",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -358,8 +358,8 @@
           "items": [
             {
               "label": "Score",
-              "value": 40,
-              "display": "40 · red"
+              "value": 38,
+              "display": "38 · red"
             },
             {
               "label": "Trust",
@@ -368,8 +368,8 @@
             },
             {
               "label": "Liveness",
-              "value": 68,
-              "display": "68"
+              "value": 59,
+              "display": "59"
             },
             {
               "label": "Security",
@@ -387,7 +387,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-02T14:28:19.553Z"
+      "since": "2026-12-03T18:53:04.517Z"
     },
     "philidor": {
       "status": "none",
@@ -414,7 +414,7 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-03",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: liquity-v1-protocol. Vault score counts Ethereum vaults only.",
       "blocks": [
@@ -459,8 +459,8 @@
               "protocol": "Liquity v1",
               "band": "B",
               "score": 80.4,
-              "tvl": 6233313,
-              "scored": "2026-12-02"
+              "tvl": 6212190,
+              "scored": "2026-12-03"
             }
           ]
         },
@@ -473,7 +473,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-02T14:28:19.553Z"
+      "since": "2026-12-03T18:53:04.517Z"
     }
   }
 }

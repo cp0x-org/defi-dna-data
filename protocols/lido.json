@@ -894,7 +894,7 @@
       "since": "2026-12-01T20:51:22.509Z"
     },
     "defiscoring": {
-      "value": "49 · red",
+      "value": "46 · red",
       "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security",
       "details": [
         {
@@ -904,8 +904,8 @@
         },
         {
           "name": "Liveness",
-          "value": "95",
-          "description": "tvl_change_7d_pct: -1.85"
+          "value": "86",
+          "description": "tvl_change_7d_pct: -5.55"
         },
         {
           "name": "Security",
@@ -913,7 +913,7 @@
           "description": "Source code unavailable · real: false"
         }
       ],
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-03",
       "url": "https://defiscoring.com/protocols/lido",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -925,8 +925,8 @@
           "items": [
             {
               "label": "Score",
-              "value": 49,
-              "display": "49 · red"
+              "value": 46,
+              "display": "46 · red"
             },
             {
               "label": "Trust",
@@ -935,8 +935,8 @@
             },
             {
               "label": "Liveness",
-              "value": 95,
-              "display": "95"
+              "value": 86,
+              "display": "86"
             },
             {
               "label": "Security",
@@ -954,7 +954,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-02T14:28:19.553Z"
+      "since": "2026-12-03T18:53:04.517Z"
     },
     "philidor": {
       "status": "none",
@@ -973,7 +973,7 @@
         {
           "name": "Vault score, TVL-weighted",
           "value": "82.15",
-          "description": "The mean of pigi’s latest scores of the 4 rated Ethereum vault(s) that deposit into lido-protocol, weighted by their 30-day average TVL ($18.75B in all). Weight in the score: 0.4. Vaults by band: A 0, B 1, C 0, D 1, F 2."
+          "description": "The mean of pigi’s latest scores of the 4 rated Ethereum vault(s) that deposit into lido-protocol, weighted by their 30-day average TVL ($18.55B in all). Weight in the score: 0.4. Vaults by band: A 0, B 1, C 0, D 1, F 2."
         },
         {
           "name": "Weights",
@@ -981,7 +981,7 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2026-12-02",
+      "updatedAt": "2026-12-03",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: lido-protocol. Vault score counts Ethereum vaults only.",
       "blocks": [
@@ -1026,8 +1026,8 @@
               "protocol": "Lido",
               "band": "B",
               "score": 83.3,
-              "tvl": 18396765885,
-              "scored": "2026-12-02"
+              "tvl": 18199161738,
+              "scored": "2026-12-03"
             },
             {
               "name": "Mellow stRATEGY",
@@ -1035,8 +1035,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 176678886,
-              "scored": "2026-12-02"
+              "tvl": 175411331,
+              "scored": "2026-12-03"
             },
             {
               "name": "Lido Earn ETH",
@@ -1044,8 +1044,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 175191889,
-              "scored": "2026-12-02"
+              "tvl": 173882685,
+              "scored": "2026-12-03"
             },
             {
               "name": "Theoriq AlphaVault ETH",
@@ -1053,8 +1053,8 @@
               "protocol": "Mellow",
               "band": "D",
               "score": 43.4,
-              "tvl": 154601,
-              "scored": "2026-12-02"
+              "tvl": 151706,
+              "scored": "2026-12-03"
             }
           ]
         },
@@ -1067,7 +1067,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-02T14:28:19.553Z"
+      "since": "2026-12-03T18:53:04.517Z"
     }
   }
 }
