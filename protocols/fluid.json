@@ -87,7 +87,7 @@
       "since": "2026-10-11T16:59:48.502Z"
     },
     "defiscoring": {
-      "value": "26 · red",
+      "value": "25 · red",
       "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security",
       "details": [
         {
@@ -97,8 +97,8 @@
         },
         {
           "name": "Liveness",
-          "value": "88",
-          "description": "tvl_change_7d_pct: -4.68"
+          "value": "84",
+          "description": "tvl_change_7d_pct: -6.41"
         },
         {
           "name": "Security",
@@ -106,7 +106,7 @@
           "description": "Source code unavailable · real: false"
         }
       ],
-      "updatedAt": "2026-12-03",
+      "updatedAt": "2026-12-04",
       "url": "https://defiscoring.com/protocols/fluid",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -118,8 +118,8 @@
           "items": [
             {
               "label": "Score",
-              "value": 26,
-              "display": "26 · red"
+              "value": 25,
+              "display": "25 · red"
             },
             {
               "label": "Trust",
@@ -128,8 +128,8 @@
             },
             {
               "label": "Liveness",
-              "value": 88,
-              "display": "88"
+              "value": 84,
+              "display": "84"
             },
             {
               "label": "Security",
@@ -147,7 +147,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-03T18:53:04.517Z"
+      "since": "2026-12-04T14:02:10.554Z"
     },
     "philidor": {
       "status": "none",
@@ -165,8 +165,8 @@
         },
         {
           "name": "Vault score, TVL-weighted",
-          "value": "47.66",
-          "description": "The mean of pigi’s latest scores of the 3 rated Ethereum vault(s) that deposit into fluid, weighted by their 30-day average TVL ($197.5M in all). Weight in the score: 0.4. Vaults by band: A 0, B 0, C 1, D 1, F 1."
+          "value": "47.64",
+          "description": "The mean of pigi’s latest scores of the 3 rated Ethereum vault(s) that deposit into fluid, weighted by their 30-day average TVL ($196.2M in all). Weight in the score: 0.4. Vaults by band: A 0, B 0, C 1, D 1, F 1."
         },
         {
           "name": "Weights",
@@ -174,7 +174,7 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2026-12-03",
+      "updatedAt": "2026-12-04",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: fluid. Vault score counts Ethereum vaults only.",
       "blocks": [
@@ -219,8 +219,8 @@
               "protocol": "Fluid (InstaDapp)",
               "band": "D",
               "score": 51.55,
-              "tvl": 137314297,
-              "scored": "2026-12-03"
+              "tvl": 136023672,
+              "scored": "2026-12-04"
             },
             {
               "name": "Fluid Lite - USD Vault",
@@ -228,8 +228,8 @@
               "protocol": "Fluid Lite",
               "band": "F",
               "score": 25,
-              "tvl": 39430705,
-              "scored": "2026-12-03"
+              "tvl": 39428911,
+              "scored": "2026-12-04"
             },
             {
               "name": "Fluid (InstaDapp) - GHO Lending",
@@ -237,8 +237,8 @@
               "protocol": "Fluid (InstaDapp)",
               "band": "C",
               "score": 65,
-              "tvl": 20766488,
-              "scored": "2026-12-03"
+              "tvl": 20759082,
+              "scored": "2026-12-04"
             }
           ]
         },
@@ -251,7 +251,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-03T18:53:04.517Z"
+      "since": "2026-12-04T14:02:10.554Z"
     }
   }
 }
