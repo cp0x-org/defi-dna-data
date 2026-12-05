@@ -95,7 +95,7 @@
       "since": "2026-10-11T16:59:48.502Z"
     },
     "defiscoring": {
-      "value": "38 · red",
+      "value": "33 · red",
       "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security",
       "details": [
         {
@@ -105,8 +105,8 @@
         },
         {
           "name": "Liveness",
-          "value": "59",
-          "description": "tvl_change_7d_pct: -6.58"
+          "value": "43",
+          "description": "tvl_change_7d_pct: -12.62"
         },
         {
           "name": "Security",
@@ -126,8 +126,8 @@
           "items": [
             {
               "label": "Score",
-              "value": 38,
-              "display": "38 · red"
+              "value": 33,
+              "display": "33 · red"
             },
             {
               "label": "Trust",
@@ -136,8 +136,8 @@
             },
             {
               "label": "Liveness",
-              "value": 59,
-              "display": "59"
+              "value": 43,
+              "display": "43"
             },
             {
               "label": "Security",
@@ -155,7 +155,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-04T14:02:10.554Z"
+      "since": "2026-12-04T23:57:49.683Z"
     },
     "philidor": {
       "status": "none",
@@ -174,7 +174,7 @@
         {
           "name": "Vault score, TVL-weighted",
           "value": "39.63",
-          "description": "The mean of pigi’s latest scores of the 112 rated Ethereum vault(s) that deposit into morpho-blue-ethereum, weighted by their 30-day average TVL ($2.71B in all). Weight in the score: 0.4. Vaults by band: A 0, B 20, C 41, D 8, F 43. 1 vault(s) left out as stale (no rating for over a week)."
+          "description": "The mean of pigi’s latest scores of the 111 rated Ethereum vault(s) that deposit into morpho-blue-ethereum, weighted by their 30-day average TVL ($2.71B in all). Weight in the score: 0.4. Vaults by band: A 0, B 20, C 41, D 7, F 43. 2 vault(s) left out as stale (no rating for over a week)."
         },
         {
           "name": "Weights",
@@ -184,7 +184,7 @@
       ],
       "updatedAt": "2026-12-04",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
-      "note": "Headline: morpho-blue-ethereum. Vault score counts Ethereum vaults only. Top 100 vaults by TVL shown, 12 more at pigi.",
+      "note": "Headline: morpho-blue-ethereum. Vault score counts Ethereum vaults only. Top 100 vaults by TVL shown, 11 more at pigi.",
       "blocks": [
         {
           "type": "table",
@@ -1059,15 +1059,6 @@
               "scored": "2026-12-04"
             },
             {
-              "name": "Gauntlet WBTC Core",
-              "url": "https://app.pigi.finance/vault/20007",
-              "protocol": "Morpho",
-              "band": "D",
-              "score": 50.1,
-              "tvl": 838933,
-              "scored": "2026-11-27"
-            },
-            {
               "name": "Sentora mWIN Main",
               "url": "https://app.pigi.finance/vault/50022",
               "protocol": "Morpho v2",
@@ -1120,6 +1111,15 @@
               "score": 64.2,
               "tvl": 352634,
               "scored": "2026-12-04"
+            },
+            {
+              "name": "Steakhouse Prime Instant (beef00)",
+              "url": "https://app.pigi.finance/vault/200171",
+              "protocol": "Morpho v2",
+              "band": "B",
+              "score": 72.2,
+              "tvl": 328266,
+              "scored": "2026-12-04"
             }
           ]
         },
@@ -1132,7 +1132,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-04T14:02:10.554Z"
+      "since": "2026-12-04T23:57:49.683Z"
     }
   }
 }

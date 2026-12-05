@@ -1,60 +1,60 @@
 {
-  "generatedAt": "2026-12-04T14:02:10.554Z",
+  "generatedAt": "2026-12-04T23:57:49.683Z",
   "sources": {
     "credora": {
-      "lastRunAt": "2026-12-04T14:02:10.554Z",
+      "lastRunAt": "2026-12-04T23:57:49.683Z",
       "lastOkAt": "2026-11-20T14:06:34.445Z",
       "note": "1 of 26 protocols could not be read."
     },
     "defipunkd": {
-      "lastRunAt": "2026-12-04T14:02:10.554Z",
-      "lastOkAt": "2026-12-04T14:02:10.554Z"
+      "lastRunAt": "2026-12-04T23:57:49.683Z",
+      "lastOkAt": "2026-12-04T23:57:49.683Z"
     },
     "defiscan": {
-      "lastRunAt": "2026-12-04T14:02:10.554Z",
-      "lastOkAt": "2026-12-04T14:02:10.554Z"
+      "lastRunAt": "2026-12-04T23:57:49.683Z",
+      "lastOkAt": "2026-12-04T23:57:49.683Z"
     },
     "defiscoring": {
-      "lastRunAt": "2026-12-04T14:02:10.554Z",
-      "lastOkAt": "2026-12-04T14:02:10.554Z"
+      "lastRunAt": "2026-12-04T23:57:49.683Z",
+      "lastOkAt": "2026-12-04T23:57:49.683Z"
     },
     "philidor": {
-      "lastRunAt": "2026-12-04T14:02:10.554Z",
-      "lastOkAt": "2026-12-04T14:02:10.554Z"
+      "lastRunAt": "2026-12-04T23:57:49.683Z",
+      "lastOkAt": "2026-12-04T23:57:49.683Z"
     },
     "pigi": {
-      "lastRunAt": "2026-12-04T14:02:10.554Z",
-      "lastOkAt": "2026-12-04T14:02:10.554Z"
+      "lastRunAt": "2026-12-04T23:57:49.683Z",
+      "lastOkAt": "2026-12-04T23:57:49.683Z"
     },
     "ack3": {
-      "lastRunAt": "2026-12-04T14:02:10.554Z",
-      "lastOkAt": "2026-12-04T14:02:10.554Z"
+      "lastRunAt": "2026-12-04T23:57:49.683Z",
+      "lastOkAt": "2026-12-04T23:57:49.683Z"
     },
     "defi-crime-landscape": {
-      "lastRunAt": "2026-12-04T14:02:10.554Z",
-      "lastOkAt": "2026-12-04T14:02:10.554Z"
+      "lastRunAt": "2026-12-04T23:57:49.683Z",
+      "lastOkAt": "2026-12-04T23:57:49.683Z"
     },
     "defihacklabs": {
-      "lastRunAt": "2026-12-04T14:02:10.554Z",
-      "lastOkAt": "2026-12-04T14:02:10.554Z"
+      "lastRunAt": "2026-12-04T23:57:49.683Z",
+      "lastOkAt": "2026-12-04T23:57:49.683Z"
     },
     "governance": {
-      "lastRunAt": "2026-12-04T14:02:10.554Z",
-      "lastOkAt": "2026-12-04T14:02:10.554Z"
+      "lastRunAt": "2026-12-04T23:57:49.683Z",
+      "lastOkAt": "2026-12-04T23:57:49.683Z"
     },
     "incidents": {
-      "lastRunAt": "2026-12-04T14:02:10.554Z",
-      "lastOkAt": "2026-12-04T14:02:10.554Z"
+      "lastRunAt": "2026-12-04T23:57:49.683Z",
+      "lastOkAt": "2026-12-04T23:57:49.683Z"
     },
     "tvl": {
-      "lastRunAt": "2026-12-04T14:02:10.554Z",
-      "lastOkAt": "2026-12-04T14:02:10.554Z"
+      "lastRunAt": "2026-12-04T23:57:49.683Z",
+      "lastOkAt": "2026-12-04T23:57:49.683Z"
     }
   },
   "rows": [
     {
       "id": "aave-v3",
-      "tvl": 11854648425,
+      "tvl": 11473494487,
       "feeds": {
         "credora": false,
         "defipunkd": true,
@@ -126,7 +126,7 @@
           "summary": "Aave V3 is a multi-pool overcollateralised lending market on Ethereum with four parallel deployments — Main, Lido, Prime/EtherFi, and Horizon RWA — each with its own Pool/PoolConfigurator/ACLManager triplet and a shared…"
         },
         "defiscoring": {
-          "value": "35 · red",
+          "value": "29 · red",
           "details": [
             {
               "name": "Trust",
@@ -134,7 +134,7 @@
             },
             {
               "name": "Liveness",
-              "value": "49"
+              "value": "30"
             },
             {
               "name": "Security",
@@ -147,12 +147,12 @@
           "value": "38 vaults rated",
           "details": [
             {
-              "name": "Aave Ethereum WETH",
-              "value": "Prime 8.89"
-            },
-            {
               "name": "Aave Ethereum USDC",
               "value": "Prime 9.04"
+            },
+            {
+              "name": "Aave Ethereum WETH",
+              "value": "Prime 8.89"
             },
             {
               "name": "Aave Ethereum USDT",
@@ -196,7 +196,7 @@
     },
     {
       "id": "aave-v4",
-      "tvl": 657043080,
+      "tvl": 644726852,
       "feeds": {
         "credora": false,
         "defipunkd": false,
@@ -211,7 +211,7 @@
       },
       "briefs": {
         "defiscoring": {
-          "value": "38 · red",
+          "value": "35 · red",
           "details": [
             {
               "name": "Trust",
@@ -219,7 +219,7 @@
             },
             {
               "name": "Liveness",
-              "value": "60"
+              "value": "49"
             },
             {
               "name": "Security",
@@ -236,6 +236,10 @@
               "value": "Prime 8.27"
             },
             {
+              "name": "Aave V4 RLUSD Yield RLUSD",
+              "value": "Core 7.90"
+            },
+            {
               "name": "Aave V4 Main wstETH",
               "value": "Prime 8.10"
             },
@@ -244,16 +248,12 @@
               "value": "Prime 8.10"
             },
             {
-              "name": "Aave V4 RLUSD Yield RLUSD",
-              "value": "Core 7.90"
-            },
-            {
               "name": "Aave V4 Etherfi weETH",
               "value": "Core 7.90"
             },
             {
-              "name": "Aave V4 Main WBTC",
-              "value": "Prime 8.08"
+              "name": "Aave V4 Maple SyrupUSDG syrupUSDG",
+              "value": "Edge 4.90"
             }
           ],
           "more": 4,
@@ -281,7 +281,7 @@
     },
     {
       "id": "balancer-v2",
-      "tvl": 9392537,
+      "tvl": 9063374,
       "feeds": {
         "credora": false,
         "defipunkd": false,
@@ -295,7 +295,7 @@
       },
       "briefs": {
         "defiscoring": {
-          "value": "39 · red",
+          "value": "33 · red",
           "details": [
             {
               "name": "Trust",
@@ -303,7 +303,7 @@
             },
             {
               "name": "Liveness",
-              "value": "63"
+              "value": "44"
             },
             {
               "name": "Security",
@@ -316,7 +316,7 @@
     },
     {
       "id": "balancer-v3",
-      "tvl": 2060419,
+      "tvl": 1984341,
       "feeds": {
         "credora": false,
         "defipunkd": true,
@@ -377,7 +377,7 @@
     },
     {
       "id": "compound-v3",
-      "tvl": 906775683,
+      "tvl": 866772778,
       "feeds": {
         "credora": false,
         "defipunkd": false,
@@ -453,7 +453,7 @@
     },
     {
       "id": "compound-v2",
-      "tvl": 70386655,
+      "tvl": 67720957,
       "feeds": {
         "credora": false,
         "defipunkd": false,
@@ -467,7 +467,7 @@
       },
       "briefs": {
         "defiscoring": {
-          "value": "37 · red",
+          "value": "31 · red",
           "details": [
             {
               "name": "Trust",
@@ -475,7 +475,7 @@
             },
             {
               "name": "Liveness",
-              "value": "57"
+              "value": "37"
             },
             {
               "name": "Security",
@@ -523,7 +523,7 @@
     },
     {
       "id": "curve",
-      "tvl": 941239091,
+      "tvl": 918439763,
       "feeds": {
         "credora": false,
         "defipunkd": true,
@@ -585,7 +585,7 @@
     },
     {
       "id": "euler",
-      "tvl": 31138755,
+      "tvl": 30744193,
       "feeds": {
         "credora": false,
         "defipunkd": false,
@@ -600,7 +600,7 @@
       },
       "briefs": {
         "defiscoring": {
-          "value": "20 · red",
+          "value": "17 · red",
           "details": [
             {
               "name": "Trust",
@@ -608,7 +608,7 @@
             },
             {
               "name": "Liveness",
-              "value": "66"
+              "value": "56"
             },
             {
               "name": "Security",
@@ -639,7 +639,7 @@
     },
     {
       "id": "fluid",
-      "tvl": 541399629,
+      "tvl": 524140792,
       "feeds": {
         "credora": false,
         "defipunkd": true,
@@ -680,7 +680,7 @@
           "summary": "Fluid DEX is a decentralized exchange built by Instadapp (rebranded from Instadapp in late 2024) on top of the Fluid Liquidity Layer — a unified liquidity primitive shared across lending, vaulting, and DEX protocols…"
         },
         "defiscoring": {
-          "value": "25 · red",
+          "value": "19 · red",
           "details": [
             {
               "name": "Trust",
@@ -688,7 +688,7 @@
             },
             {
               "name": "Liveness",
-              "value": "84"
+              "value": "63"
             },
             {
               "name": "Security",
@@ -719,7 +719,7 @@
     },
     {
       "id": "gearbox",
-      "tvl": 13508163,
+      "tvl": 12510648,
       "feeds": {
         "credora": false,
         "defipunkd": false,
@@ -734,7 +734,7 @@
       },
       "briefs": {
         "defiscoring": {
-          "value": "47 · red",
+          "value": "41 · red",
           "details": [
             {
               "name": "Trust",
@@ -742,7 +742,7 @@
             },
             {
               "name": "Liveness",
-              "value": "90"
+              "value": "71"
             },
             {
               "name": "Security",
@@ -769,7 +769,7 @@
     },
     {
       "id": "lido",
-      "tvl": 15301968760,
+      "tvl": 12957952165,
       "feeds": {
         "credora": false,
         "defipunkd": true,
@@ -841,7 +841,7 @@
           "summary": "Lido is a liquid staking protocol that allows users to stake ETH and receive stETH, a rebasing liquid staking token representing their staked position. Governance operates through an Aragon-based DAO (LDO token voting)…"
         },
         "defiscoring": {
-          "value": "46 · red",
+          "value": "35 · red",
           "details": [
             {
               "name": "Trust",
@@ -849,7 +849,7 @@
             },
             {
               "name": "Liveness",
-              "value": "87"
+              "value": "51"
             },
             {
               "name": "Security",
@@ -880,7 +880,7 @@
     },
     {
       "id": "liquity-v1",
-      "tvl": 108873815,
+      "tvl": 104589677,
       "feeds": {
         "credora": false,
         "defipunkd": true,
@@ -952,7 +952,7 @@
           "summary": "Liquity V1 is an immutable, governance-free borrowing protocol on Ethereum that issues LUSD stablecoins against ETH collateral at a minimum 110% collateralization ratio. All smart contracts are non-upgradeable with…"
         },
         "defiscoring": {
-          "value": "37 · red",
+          "value": "30 · red",
           "details": [
             {
               "name": "Trust",
@@ -960,7 +960,7 @@
             },
             {
               "name": "Liveness",
-              "value": "58"
+              "value": "32"
             },
             {
               "name": "Security",
@@ -991,7 +991,7 @@
     },
     {
       "id": "liquity-v2",
-      "tvl": 55220633,
+      "tvl": 53311115,
       "feeds": {
         "credora": false,
         "defipunkd": false,
@@ -1037,7 +1037,7 @@
           "summary": "Liquity V2 is an immutable borrowing protocol that lets users open collateralized debt positions (Troves) against wstETH, rETH, or WETH to mint BOLD, a USD-pegged stablecoin. All 44 smart contracts are deployed as…"
         },
         "defiscoring": {
-          "value": "38 · red",
+          "value": "28 · red",
           "details": [
             {
               "name": "Trust",
@@ -1045,7 +1045,7 @@
             },
             {
               "name": "Liveness",
-              "value": "59"
+              "value": "25"
             },
             {
               "name": "Security",
@@ -1076,7 +1076,7 @@
     },
     {
       "id": "mellow",
-      "tvl": 194609967,
+      "tvl": 177247868,
       "feeds": {
         "credora": false,
         "defipunkd": false,
@@ -1091,7 +1091,7 @@
       },
       "briefs": {
         "defiscoring": {
-          "value": "17 · red",
+          "value": "11 · red",
           "details": [
             {
               "name": "Trust",
@@ -1099,7 +1099,7 @@
             },
             {
               "name": "Liveness",
-              "value": "57"
+              "value": "35"
             },
             {
               "name": "Security",
@@ -1130,7 +1130,7 @@
     },
     {
       "id": "morpho-blue",
-      "tvl": 3917908461,
+      "tvl": 3816139788,
       "feeds": {
         "credora": false,
         "defipunkd": true,
@@ -1171,7 +1171,7 @@
           "summary": "Morpho Blue is an immutable, permissionless lending primitive that allows anyone to create isolated lending markets. Users supply or borrow assets in markets defined by a loan token, collateral token, oracle, interest…"
         },
         "defiscoring": {
-          "value": "38 · red",
+          "value": "33 · red",
           "details": [
             {
               "name": "Trust",
@@ -1179,7 +1179,7 @@
             },
             {
               "name": "Liveness",
-              "value": "59"
+              "value": "43"
             },
             {
               "name": "Security",
@@ -1306,7 +1306,7 @@
     },
     {
       "id": "oneinch",
-      "tvl": 1893920,
+      "tvl": 1802179,
       "feeds": {
         "credora": false,
         "defipunkd": false,
@@ -1320,7 +1320,7 @@
     },
     {
       "id": "pendle",
-      "tvl": 553686249,
+      "tvl": 551938541,
       "feeds": {
         "credora": false,
         "defipunkd": true,
@@ -1360,7 +1360,7 @@
           "summary": "Pendle V2 splits yield-bearing assets into PT/YT via SY wrappers and trades them on a time-decay AMM. The Router V3 and PendleMarketV3 contracts are immutable; SY adapters and several factories are upgradable via a…"
         },
         "defiscoring": {
-          "value": "26 · red",
+          "value": "25 · red",
           "details": [
             {
               "name": "Trust",
@@ -1368,7 +1368,7 @@
             },
             {
               "name": "Liveness",
-              "value": "85"
+              "value": "83"
             },
             {
               "name": "Security",
@@ -1381,7 +1381,7 @@
     },
     {
       "id": "rocketpool",
-      "tvl": 754881543,
+      "tvl": 639414678,
       "feeds": {
         "credora": false,
         "defipunkd": true,
@@ -1422,7 +1422,7 @@
     },
     {
       "id": "spark",
-      "tvl": 5215879662,
+      "tvl": 5087672467,
       "feeds": {
         "credora": true,
         "defipunkd": true,
@@ -1523,7 +1523,7 @@
           "summary": "Spark is a lending protocol built on an Aave V3 fork (SparkLend) with an integrated savings layer that routes deposits through the Sky (formerly MakerDAO) DAI Savings Rate (DSR) via the Pot contract. Governance…"
         },
         "defiscoring": {
-          "value": "28 · red",
+          "value": "25 · red",
           "details": [
             {
               "name": "Trust",
@@ -1531,7 +1531,7 @@
             },
             {
               "name": "Liveness",
-              "value": "93"
+              "value": "84"
             },
             {
               "name": "Security",
@@ -1593,7 +1593,7 @@
     },
     {
       "id": "uniswap-v2",
-      "tvl": 527716841,
+      "tvl": 517682853,
       "feeds": {
         "credora": false,
         "defipunkd": false,
@@ -1638,7 +1638,7 @@
           "summary": "Uniswap V2 is an automated market maker (AMM) DEX that uses constant-product (x*y=k) liquidity pools for permissionless token swaps on Ethereum. All 9 protocol contracts are immutable with no upgradeability. Governance…"
         },
         "defiscoring": {
-          "value": "38 · red",
+          "value": "37 · red",
           "details": [
             {
               "name": "Trust",
@@ -1646,7 +1646,7 @@
             },
             {
               "name": "Liveness",
-              "value": "60"
+              "value": "55"
             },
             {
               "name": "Security",
@@ -1690,7 +1690,7 @@
     },
     {
       "id": "uniswap-v3",
-      "tvl": 622509504,
+      "tvl": 607348532,
       "feeds": {
         "credora": false,
         "defipunkd": false,
@@ -1736,7 +1736,7 @@
           "summary": "Uniswap V3 is an automated market maker built around concentrated liquidity, where LP positions are issued as NFTs by the NonfungiblePositionManager and traded against pools deployed by the UniswapV3Factory. Governance…"
         },
         "defiscoring": {
-          "value": "38 · red",
+          "value": "36 · red",
           "details": [
             {
               "name": "Trust",
@@ -1744,7 +1744,7 @@
             },
             {
               "name": "Liveness",
-              "value": "61"
+              "value": "54"
             },
             {
               "name": "Security",
@@ -1777,8 +1777,8 @@
               "value": "Prime 8.69"
             },
             {
-              "name": "Uniswap V3 WBTC/WETH 0.05%",
-              "value": "Prime 8.54"
+              "name": "Uniswap V3 WETH/USDT 0.05%",
+              "value": "Prime 8.53"
             }
           ],
           "more": 4,
@@ -1806,7 +1806,7 @@
     },
     {
       "id": "uniswap-v4",
-      "tvl": 593026687,
+      "tvl": 578497681,
       "feeds": {
         "credora": false,
         "defipunkd": true,
@@ -1847,7 +1847,7 @@
           "summary": "Uniswap v4 is a non-custodial automated market maker where users swap tokens and provide liquidity to pools. Its singleton PoolManager holds pool state and uses flash accounting so swaps, liquidity changes, settlement…"
         },
         "defiscoring": {
-          "value": "37 · red",
+          "value": "35 · red",
           "details": [
             {
               "name": "Trust",
@@ -1855,7 +1855,7 @@
             },
             {
               "name": "Liveness",
-              "value": "55"
+              "value": "50"
             },
             {
               "name": "Security",
@@ -1917,7 +1917,7 @@
     },
     {
       "id": "yearn",
-      "tvl": 125756198,
+      "tvl": 121744309,
       "feeds": {
         "credora": false,
         "defipunkd": false,
