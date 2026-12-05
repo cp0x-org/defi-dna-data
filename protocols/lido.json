@@ -894,18 +894,18 @@
       "since": "2026-12-01T20:51:22.509Z"
     },
     "defiscoring": {
-      "value": "35 · red",
+      "value": "15 · red",
       "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security",
       "details": [
         {
           "name": "Trust",
-          "value": "50",
-          "description": "audit_count: 2"
+          "value": "0",
+          "description": "audit_count: 0"
         },
         {
           "name": "Liveness",
-          "value": "51",
-          "description": "tvl_change_7d_pct: -19.78"
+          "value": "50",
+          "description": "tvl_change_7d_pct: -22.15"
         },
         {
           "name": "Security",
@@ -913,7 +913,7 @@
           "description": "Source code unavailable · real: false"
         }
       ],
-      "updatedAt": "2026-12-04",
+      "updatedAt": "2026-12-05",
       "url": "https://defiscoring.com/protocols/lido",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -925,18 +925,18 @@
           "items": [
             {
               "label": "Score",
-              "value": 35,
-              "display": "35 · red"
+              "value": 15,
+              "display": "15 · red"
             },
             {
               "label": "Trust",
-              "value": 50,
-              "display": "50"
+              "value": 0,
+              "display": "0"
             },
             {
               "label": "Liveness",
-              "value": 51,
-              "display": "51"
+              "value": 50,
+              "display": "50"
             },
             {
               "label": "Security",
@@ -954,7 +954,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-04T23:57:49.683Z"
+      "since": "2026-12-05T14:28:00.529Z"
     },
     "philidor": {
       "status": "none",
@@ -962,7 +962,7 @@
       "since": "2026-10-11T16:59:48.502Z"
     },
     "pigi": {
-      "value": "B 81.12/100",
+      "value": "B 82.06/100",
       "summary": "Lido",
       "details": [
         {
@@ -972,8 +972,8 @@
         },
         {
           "name": "Vault score, TVL-weighted",
-          "value": "79.79",
-          "description": "The mean of pigi’s latest scores of the 4 rated Ethereum vault(s) that deposit into lido-protocol, weighted by their 30-day average TVL ($18.33B in all). Weight in the score: 0.4. Vaults by band: A 0, B 1, C 0, D 1, F 2."
+          "value": "82.14",
+          "description": "The mean of pigi’s latest scores of the 4 rated Ethereum vault(s) that deposit into lido-protocol, weighted by their 30-day average TVL ($17.99B in all). Weight in the score: 0.4. Vaults by band: A 0, B 1, C 0, D 1, F 2."
         },
         {
           "name": "Weights",
@@ -981,7 +981,7 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2026-12-04",
+      "updatedAt": "2026-12-05",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: lido-protocol. Vault score counts Ethereum vaults only.",
       "blocks": [
@@ -1025,9 +1025,9 @@
               "url": "https://app.pigi.finance/vault/13",
               "protocol": "Lido",
               "band": "B",
-              "score": 80.9,
-              "tvl": 17982800736,
-              "scored": "2026-12-04"
+              "score": 83.3,
+              "tvl": 17651776057,
+              "scored": "2026-12-05"
             },
             {
               "name": "Mellow stRATEGY",
@@ -1035,8 +1035,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 173896077,
-              "scored": "2026-12-04"
+              "tvl": 171261818,
+              "scored": "2026-12-05"
             },
             {
               "name": "Lido Earn ETH",
@@ -1044,17 +1044,17 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 172358990,
-              "scored": "2026-12-04"
+              "tvl": 169404815,
+              "scored": "2026-12-05"
             },
             {
               "name": "Theoriq AlphaVault ETH",
               "url": "https://app.pigi.finance/vault/100016",
               "protocol": "Mellow",
               "band": "D",
-              "score": 43.4,
-              "tvl": 148827,
-              "scored": "2026-12-04"
+              "score": 41.8,
+              "tvl": 145549,
+              "scored": "2026-12-05"
             }
           ]
         },
@@ -1067,7 +1067,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-04T14:02:10.554Z"
+      "since": "2026-12-05T14:28:00.529Z"
     }
   }
 }

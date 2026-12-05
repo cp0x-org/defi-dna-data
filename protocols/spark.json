@@ -1004,7 +1004,7 @@
       "since": "2026-12-01T20:51:22.509Z"
     },
     "defiscoring": {
-      "value": "25 · red",
+      "value": "19 · red",
       "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security",
       "details": [
         {
@@ -1014,8 +1014,8 @@
         },
         {
           "name": "Liveness",
-          "value": "84",
-          "description": "tvl_change_7d_pct: -6.33"
+          "value": "64",
+          "description": "tvl_change_7d_pct: -14.57"
         },
         {
           "name": "Security",
@@ -1023,7 +1023,7 @@
           "description": "Source code unavailable · real: false"
         }
       ],
-      "updatedAt": "2026-12-04",
+      "updatedAt": "2026-12-05",
       "url": "https://defiscoring.com/protocols/spark",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -1035,8 +1035,8 @@
           "items": [
             {
               "label": "Score",
-              "value": 25,
-              "display": "25 · red"
+              "value": 19,
+              "display": "19 · red"
             },
             {
               "label": "Trust",
@@ -1045,8 +1045,8 @@
             },
             {
               "label": "Liveness",
-              "value": 84,
-              "display": "84"
+              "value": 64,
+              "display": "64"
             },
             {
               "label": "Security",
@@ -1064,7 +1064,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-04T23:57:49.683Z"
+      "since": "2026-12-05T14:28:00.529Z"
     },
     "philidor": {
       "value": "19 vaults rated",
@@ -1073,55 +1073,55 @@
         {
           "name": "USDS Savings Vault",
           "value": "Core 7.90",
-          "description": "Version v2 · TVL $2.53B · Scored 2026-12-04"
+          "description": "Version v2 · TVL $2.39B · Scored 2026-12-05"
         },
         {
           "name": "SparkLend wstETH",
-          "value": "Prime 8.73",
-          "description": "Version v1 · TVL $1.68B · Scored 2026-12-04"
+          "value": "Prime 8.74",
+          "description": "Version v1 · TVL $1.67B · Scored 2026-12-05"
         },
         {
           "name": "SparkLend WETH",
-          "value": "Prime 8.88",
-          "description": "Version v1 · TVL $676.9M · Scored 2026-12-04"
+          "value": "Prime 8.89",
+          "description": "Version v1 · TVL $734.6M · Scored 2026-12-05"
         },
         {
           "name": "SparkLend USDS",
           "value": "Core 7.90",
-          "description": "Version v1 · TVL $638.2M · Scored 2026-12-04"
-        },
-        {
-          "name": "Spark Savings USDT",
-          "value": "Prime 8.35",
-          "description": "Version v2 · TVL $415.1M · Scored 2026-12-04"
+          "description": "Version v1 · TVL $522.2M · Scored 2026-12-05"
         },
         {
           "name": "SparkLend USDT",
           "value": "Prime 8.12",
-          "description": "Version v1 · TVL $297.5M · Scored 2026-12-04"
+          "description": "Version v1 · TVL $289.6M · Scored 2026-12-05"
+        },
+        {
+          "name": "Spark Savings USDT",
+          "value": "Prime 8.36",
+          "description": "Version v2 · TVL $287.1M · Scored 2026-12-05"
         },
         {
           "name": "SparkLend DAI",
-          "value": "Prime 8.89",
-          "description": "Version v1 · TVL $256.5M · Scored 2026-12-04"
+          "value": "Prime 8.90",
+          "description": "Version v1 · TVL $271.2M · Scored 2026-12-05"
         },
         {
           "name": "Spark Savings USDC",
           "value": "Prime 8.74",
-          "description": "Version v2 · TVL $167.8M · Scored 2026-12-04"
+          "description": "Version v2 · TVL $173.2M · Scored 2026-12-05"
         },
         {
           "name": "DAI Savings Vault",
-          "value": "Prime 8.55",
-          "description": "Version v2 · TVL $156.0M · Scored 2026-12-04"
+          "value": "Prime 8.63",
+          "description": "Version v2 · TVL $155.9M · Scored 2026-12-05"
         },
         {
           "name": "USDC Savings Vault",
           "value": "Prime 8.47",
-          "description": "Version v2 · TVL $106.5M · Scored 2026-12-04"
+          "description": "Version v2 · TVL $101.7M · Scored 2026-12-05"
         }
       ],
-      "updatedAt": "2026-12-04",
+      "updatedAt": "2026-12-05",
       "url": "https://analytics.philidor.io/protocols/spark",
       "note": "Counted: 19 of the 19 live vault(s) Philidor lists for spark under every version it files, with 2 shut-down vault(s) left out. No vault stands in for the protocol and nothing is averaged — Philidor publishes no protocol-level score.",
       "blocks": [
@@ -1200,8 +1200,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 2525955407,
-              "scored": "2026-12-04"
+              "tvl": 2394571568,
+              "scored": "2026-12-05"
             },
             {
               "name": "SparkLend wstETH",
@@ -1209,9 +1209,9 @@
               "version": "v1",
               "curator": null,
               "tier": "Prime",
-              "score": 8.73,
-              "tvl": 1679927612,
-              "scored": "2026-12-04"
+              "score": 8.74,
+              "tvl": 1674585770,
+              "scored": "2026-12-05"
             },
             {
               "name": "SparkLend WETH",
@@ -1219,9 +1219,9 @@
               "version": "v1",
               "curator": null,
               "tier": "Prime",
-              "score": 8.88,
-              "tvl": 676863886,
-              "scored": "2026-12-04"
+              "score": 8.89,
+              "tvl": 734602232,
+              "scored": "2026-12-05"
             },
             {
               "name": "SparkLend USDS",
@@ -1230,18 +1230,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 638178210,
-              "scored": "2026-12-04"
-            },
-            {
-              "name": "Spark Savings USDT",
-              "url": "https://analytics.philidor.io/vault/ethereum/0xe2e7a17dff93280dec073c995595155283e3c372",
-              "version": "v2",
-              "curator": null,
-              "tier": "Prime",
-              "score": 8.35,
-              "tvl": 415089777,
-              "scored": "2026-12-04"
+              "tvl": 522246584,
+              "scored": "2026-12-05"
             },
             {
               "name": "SparkLend USDT",
@@ -1250,8 +1240,18 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.12,
-              "tvl": 297529752,
-              "scored": "2026-12-04"
+              "tvl": 289633511,
+              "scored": "2026-12-05"
+            },
+            {
+              "name": "Spark Savings USDT",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xe2e7a17dff93280dec073c995595155283e3c372",
+              "version": "v2",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.36,
+              "tvl": 287101925,
+              "scored": "2026-12-05"
             },
             {
               "name": "SparkLend DAI",
@@ -1259,9 +1259,9 @@
               "version": "v1",
               "curator": null,
               "tier": "Prime",
-              "score": 8.89,
-              "tvl": 256532957,
-              "scored": "2026-12-04"
+              "score": 8.9,
+              "tvl": 271217000,
+              "scored": "2026-12-05"
             },
             {
               "name": "Spark Savings USDC",
@@ -1270,8 +1270,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.74,
-              "tvl": 167762295,
-              "scored": "2026-12-04"
+              "tvl": 173199603,
+              "scored": "2026-12-05"
             },
             {
               "name": "DAI Savings Vault",
@@ -1279,9 +1279,9 @@
               "version": "v2",
               "curator": null,
               "tier": "Prime",
-              "score": 8.55,
-              "tvl": 155957490,
-              "scored": "2026-12-04"
+              "score": 8.63,
+              "tvl": 155919444,
+              "scored": "2026-12-05"
             },
             {
               "name": "USDC Savings Vault",
@@ -1290,8 +1290,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.47,
-              "tvl": 106454758,
-              "scored": "2026-12-04"
+              "tvl": 101727391,
+              "scored": "2026-12-05"
             },
             {
               "name": "SparkLend PYUSD",
@@ -1299,9 +1299,9 @@
               "version": "v1",
               "curator": null,
               "tier": "Prime",
-              "score": 8.9,
-              "tvl": 100001652,
-              "scored": "2026-12-04"
+              "score": 8.91,
+              "tvl": 100003182,
+              "scored": "2026-12-05"
             },
             {
               "name": "SparkLend cbBTC",
@@ -1309,9 +1309,9 @@
               "version": "v1",
               "curator": null,
               "tier": "Prime",
-              "score": 8.9,
-              "tvl": 89267937,
-              "scored": "2026-12-04"
+              "score": 8.91,
+              "tvl": 94404424,
+              "scored": "2026-12-05"
             },
             {
               "name": "SparkLend WBTC",
@@ -1320,18 +1320,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.85,
-              "tvl": 76402037,
-              "scored": "2026-12-04"
-            },
-            {
-              "name": "SparkLend weETH",
-              "url": "https://analytics.philidor.io/vault/ethereum/0x3cfd5c0d4acaa8faee335842e4f31159fc76b008",
-              "version": "v1",
-              "curator": null,
-              "tier": "Core",
-              "score": 7.9,
-              "tvl": 57886090,
-              "scored": "2026-12-04"
+              "tvl": 72298289,
+              "scored": "2026-12-05"
             },
             {
               "name": "SparkLend LBTC",
@@ -1340,8 +1330,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 36791996,
-              "scored": "2026-12-04"
+              "tvl": 35950043,
+              "scored": "2026-12-05"
             },
             {
               "name": "Spark Savings ETH",
@@ -1350,8 +1340,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.44,
-              "tvl": 35985450,
-              "scored": "2026-12-04"
+              "tvl": 34547559,
+              "scored": "2026-12-05"
             },
             {
               "name": "SparkLend USDC",
@@ -1360,8 +1350,18 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.31,
-              "tvl": 28042697,
-              "scored": "2026-12-04"
+              "tvl": 24197714,
+              "scored": "2026-12-05"
+            },
+            {
+              "name": "SparkLend weETH",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x3cfd5c0d4acaa8faee335842e4f31159fc76b008",
+              "version": "v1",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.9,
+              "tvl": 23139209,
+              "scored": "2026-12-05"
             },
             {
               "name": "SparkLend RLUSD",
@@ -1370,8 +1370,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.87,
-              "tvl": 15000891,
-              "scored": "2026-12-04"
+              "tvl": 15001046,
+              "scored": "2026-12-05"
             },
             {
               "name": "SparkLend sUSDS",
@@ -1380,17 +1380,17 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 3331597,
-              "scored": "2026-12-04"
+              "tvl": 3331810,
+              "scored": "2026-12-05"
             }
           ]
         }
       ],
       "status": "ok",
-      "since": "2026-12-04T23:57:49.683Z"
+      "since": "2026-12-05T14:28:00.529Z"
     },
     "pigi": {
-      "value": "B 78.13/100",
+      "value": "B 77.8/100",
       "summary": "SparkLend — Aave v3.0.2 fork under Sky governance (Ethereum)",
       "details": [
         {
@@ -1400,8 +1400,8 @@
         },
         {
           "name": "Vault score, TVL-weighted",
-          "value": "75.32",
-          "description": "The mean of pigi’s latest scores of the 11 rated Ethereum vault(s) that deposit into sparklend, weighted by their 30-day average TVL ($3.15B in all). Weight in the score: 0.4. Vaults by band: A 2, B 4, C 2, D 1, F 2."
+          "value": "74.51",
+          "description": "The mean of pigi’s latest scores of the 11 rated Ethereum vault(s) that deposit into sparklend, weighted by their 30-day average TVL ($3.09B in all). Weight in the score: 0.4. Vaults by band: A 2, B 4, C 2, D 1, F 2."
         },
         {
           "name": "Weights",
@@ -1409,7 +1409,7 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2026-12-04",
+      "updatedAt": "2026-12-05",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: sparklend. Vault score counts Ethereum vaults only.",
       "blocks": [
@@ -1453,9 +1453,9 @@
               "url": "https://app.pigi.finance/vault/3906",
               "protocol": "SparkLend",
               "band": "B",
-              "score": 83,
-              "tvl": 1021094579,
-              "scored": "2026-12-04"
+              "score": 81.4,
+              "tvl": 993480422,
+              "scored": "2026-12-05"
             },
             {
               "name": "SparkLend USDS",
@@ -1463,17 +1463,17 @@
               "protocol": "SparkLend",
               "band": "B",
               "score": 82.2,
-              "tvl": 899344077,
-              "scored": "2026-12-04"
+              "tvl": 871235434,
+              "scored": "2026-12-05"
             },
             {
               "name": "SparkLend USDT",
               "url": "https://app.pigi.finance/vault/3902",
               "protocol": "SparkLend",
               "band": "A",
-              "score": 89.8,
-              "tvl": 322109118,
-              "scored": "2026-12-04"
+              "score": 87.8,
+              "tvl": 321796044,
+              "scored": "2026-12-05"
             },
             {
               "name": "SparkLend DAI",
@@ -1481,8 +1481,8 @@
               "protocol": "SparkLend",
               "band": "A",
               "score": 85,
-              "tvl": 260155066,
-              "scored": "2026-12-04"
+              "tvl": 259048302,
+              "scored": "2026-12-05"
             },
             {
               "name": "Mellow stRATEGY",
@@ -1490,8 +1490,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 173896077,
-              "scored": "2026-12-04"
+              "tvl": 171261818,
+              "scored": "2026-12-05"
             },
             {
               "name": "Lido Earn ETH",
@@ -1499,8 +1499,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 172358990,
-              "scored": "2026-12-04"
+              "tvl": 169404815,
+              "scored": "2026-12-05"
             },
             {
               "name": "Instadapp ETH v2",
@@ -1508,17 +1508,17 @@
               "protocol": "Fluid (InstaDapp)",
               "band": "D",
               "score": 51.55,
-              "tvl": 136023672,
-              "scored": "2026-12-04"
+              "tvl": 133898514,
+              "scored": "2026-12-05"
             },
             {
               "name": "SparkLend PYUSD",
               "url": "https://app.pigi.finance/vault/3904",
               "protocol": "SparkLend",
               "band": "B",
-              "score": 81,
-              "tvl": 100000647,
-              "scored": "2026-12-04"
+              "score": 79,
+              "tvl": 100000631,
+              "scored": "2026-12-05"
             },
             {
               "name": "SparkLend USDC",
@@ -1526,8 +1526,8 @@
               "protocol": "SparkLend",
               "band": "B",
               "score": 81,
-              "tvl": 42631986,
-              "scored": "2026-12-04"
+              "tvl": 41711369,
+              "scored": "2026-12-05"
             },
             {
               "name": "Yearn v3 yvUSDC-1",
@@ -1535,8 +1535,8 @@
               "protocol": "Yearn v3",
               "band": "C",
               "score": 62,
-              "tvl": 18244070,
-              "scored": "2026-12-04"
+              "tvl": 18231412,
+              "scored": "2026-12-05"
             },
             {
               "name": "Yearn v3 yvUSDT-1",
@@ -1544,8 +1544,8 @@
               "protocol": "Yearn v3",
               "band": "C",
               "score": 62,
-              "tvl": 5410013,
-              "scored": "2026-12-04"
+              "tvl": 5399408,
+              "scored": "2026-12-05"
             }
           ]
         },
@@ -1558,7 +1558,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-04T14:02:10.554Z"
+      "since": "2026-12-05T14:28:00.529Z"
     }
   }
 }
