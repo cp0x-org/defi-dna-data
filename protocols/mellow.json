@@ -17,7 +17,7 @@
       "since": "2026-10-11T16:59:48.502Z"
     },
     "defiscoring": {
-      "value": "9 · red",
+      "value": "11 · red",
       "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security",
       "details": [
         {
@@ -27,8 +27,8 @@
         },
         {
           "name": "Liveness",
-          "value": "30",
-          "description": "tvl_change_7d_pct: -18.02"
+          "value": "35",
+          "description": "tvl_change_7d_pct: -15.81"
         },
         {
           "name": "Security",
@@ -36,7 +36,7 @@
           "description": "Source code unavailable · real: false"
         }
       ],
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-06",
       "url": "https://defiscoring.com/protocols/mellow",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -48,8 +48,8 @@
           "items": [
             {
               "label": "Score",
-              "value": 9,
-              "display": "9 · red"
+              "value": 11,
+              "display": "11 · red"
             },
             {
               "label": "Trust",
@@ -58,8 +58,8 @@
             },
             {
               "label": "Liveness",
-              "value": 30,
-              "display": "30"
+              "value": 35,
+              "display": "35"
             },
             {
               "label": "Security",
@@ -77,7 +77,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-05T23:18:06.652Z"
+      "since": "2026-12-06T14:29:55.054Z"
     },
     "philidor": {
       "status": "none",
@@ -95,8 +95,8 @@
         },
         {
           "name": "Vault score, TVL-weighted",
-          "value": "22.97",
-          "description": "The mean of pigi’s latest scores of the 6 rated Ethereum vault(s) that deposit into mellow-core, weighted by their 30-day average TVL ($459.2M in all). Weight in the score: 0.4. Vaults by band: A 0, B 0, C 0, D 1, F 5."
+          "value": "22.98",
+          "description": "The mean of pigi’s latest scores of the 6 rated Ethereum vault(s) that deposit into mellow-core, weighted by their 30-day average TVL ($454.3M in all). Weight in the score: 0.4. Vaults by band: A 0, B 0, C 0, D 1, F 5."
         },
         {
           "name": "Weights",
@@ -104,7 +104,7 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2026-12-05",
+      "updatedAt": "2026-12-06",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: mellow-core. Vault score counts Ethereum vaults only.",
       "blocks": [
@@ -149,8 +149,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 171261818,
-              "scored": "2026-12-05"
+              "tvl": 168590730,
+              "scored": "2026-12-06"
             },
             {
               "name": "Lido Earn ETH",
@@ -158,8 +158,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 169404815,
-              "scored": "2026-12-05"
+              "tvl": 166749505,
+              "scored": "2026-12-06"
             },
             {
               "name": "Lido Earn USD",
@@ -167,8 +167,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 59092644,
-              "scored": "2026-12-05"
+              "tvl": 59249083,
+              "scored": "2026-12-06"
             },
             {
               "name": "Experimental earnUSD",
@@ -176,8 +176,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 30,
-              "tvl": 55250152,
-              "scored": "2026-12-05"
+              "tvl": 55430613,
+              "scored": "2026-12-06"
             },
             {
               "name": "Conservative earnUSD",
@@ -185,8 +185,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 4085489,
-              "scored": "2026-12-05"
+              "tvl": 4136043,
+              "scored": "2026-12-06"
             },
             {
               "name": "Theoriq AlphaVault ETH",
@@ -194,8 +194,8 @@
               "protocol": "Mellow",
               "band": "D",
               "score": 41.8,
-              "tvl": 145549,
-              "scored": "2026-12-05"
+              "tvl": 142035,
+              "scored": "2026-12-06"
             }
           ]
         },
@@ -208,7 +208,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-05T14:28:00.529Z"
+      "since": "2026-12-06T14:29:55.054Z"
     }
   }
 }
