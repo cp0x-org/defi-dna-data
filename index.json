@@ -1,69 +1,73 @@
 {
-  "generatedAt": "2026-12-06T14:29:55.054Z",
+  "generatedAt": "2026-12-06T23:26:05.998Z",
   "sources": {
     "credora": {
-      "lastRunAt": "2026-12-06T14:29:55.054Z",
-      "lastOkAt": "2026-11-20T14:06:34.445Z",
-      "note": "1 of 26 protocols could not be read: morpho-vaults."
+      "lastRunAt": "2026-12-06T23:26:05.998Z",
+      "lastOkAt": "2026-12-06T23:26:05.998Z"
     },
     "defipunkd": {
-      "lastRunAt": "2026-12-06T14:29:55.054Z",
-      "lastOkAt": "2026-12-06T14:29:55.054Z"
+      "lastRunAt": "2026-12-06T23:26:05.998Z",
+      "lastOkAt": "2026-12-06T23:26:05.998Z"
     },
     "defiscan": {
-      "lastRunAt": "2026-12-06T14:29:55.054Z",
-      "lastOkAt": "2026-12-06T14:29:55.054Z"
+      "lastRunAt": "2026-12-06T23:26:05.998Z",
+      "lastOkAt": "2026-12-06T23:26:05.998Z"
     },
     "defiscoring": {
-      "lastRunAt": "2026-12-06T14:29:55.054Z",
-      "lastOkAt": "2026-12-06T14:29:55.054Z"
+      "lastRunAt": "2026-12-06T23:26:05.998Z",
+      "lastOkAt": "2026-12-06T23:26:05.998Z"
+    },
+    "ethbeat": {
+      "lastRunAt": "2026-12-06T23:26:05.998Z",
+      "lastOkAt": "2026-12-06T23:26:05.998Z"
     },
     "philidor": {
-      "lastRunAt": "2026-12-06T14:29:55.054Z",
-      "lastOkAt": "2026-12-06T14:29:55.054Z"
+      "lastRunAt": "2026-12-06T23:26:05.998Z",
+      "lastOkAt": "2026-12-06T23:26:05.998Z"
     },
     "pigi": {
-      "lastRunAt": "2026-12-06T14:29:55.054Z",
-      "lastOkAt": "2026-12-06T14:29:55.054Z"
+      "lastRunAt": "2026-12-06T23:26:05.998Z",
+      "lastOkAt": "2026-12-06T23:26:05.998Z"
     },
     "ack3": {
-      "lastRunAt": "2026-12-06T14:29:55.054Z",
-      "lastOkAt": "2026-12-06T14:29:55.054Z"
+      "lastRunAt": "2026-12-06T23:26:05.998Z",
+      "lastOkAt": "2026-12-06T23:26:05.998Z"
     },
     "defi-crime-landscape": {
-      "lastRunAt": "2026-12-06T14:29:55.054Z",
-      "lastOkAt": "2026-12-06T14:29:55.054Z"
+      "lastRunAt": "2026-12-06T23:26:05.998Z",
+      "lastOkAt": "2026-12-06T23:26:05.998Z"
     },
     "defihacklabs": {
-      "lastRunAt": "2026-12-06T14:29:55.054Z",
-      "lastOkAt": "2026-12-06T14:29:55.054Z"
+      "lastRunAt": "2026-12-06T23:26:05.998Z",
+      "lastOkAt": "2026-12-06T23:26:05.998Z"
     },
     "governance": {
-      "lastRunAt": "2026-12-06T14:29:55.054Z",
-      "lastOkAt": "2026-12-06T14:29:55.054Z"
+      "lastRunAt": "2026-12-06T23:26:05.998Z",
+      "lastOkAt": "2026-12-06T23:26:05.998Z"
     },
     "incidents": {
-      "lastRunAt": "2026-12-06T14:29:55.054Z",
-      "lastOkAt": "2026-12-06T14:29:55.054Z"
+      "lastRunAt": "2026-12-06T23:26:05.998Z",
+      "lastOkAt": "2026-12-06T23:26:05.998Z"
     },
     "tvl": {
-      "lastRunAt": "2026-12-06T14:29:55.054Z",
-      "lastOkAt": "2026-12-06T14:29:55.054Z"
+      "lastRunAt": "2026-12-06T23:26:05.998Z",
+      "lastOkAt": "2026-12-06T23:26:05.998Z"
     },
     "volume": {
-      "lastRunAt": "2026-12-06T14:29:55.054Z",
-      "lastOkAt": "2026-12-06T14:29:55.054Z"
+      "lastRunAt": "2026-12-06T23:26:05.998Z",
+      "lastOkAt": "2026-12-06T23:26:05.998Z"
     }
   },
   "rows": [
     {
       "id": "aave-v3",
-      "tvl": 11120855383,
+      "tvl": 10775543867,
       "feeds": {
         "credora": false,
         "defipunkd": true,
         "defiscan": true,
         "defiscoring": true,
+        "ethbeat": false,
         "philidor": true,
         "pigi": true
       },
@@ -130,7 +134,7 @@
           "summary": "Aave V3 is a multi-pool overcollateralised lending market on Ethereum with four parallel deployments — Main, Lido, Prime/EtherFi, and Horizon RWA — each with its own Pool/PoolConfigurator/ACLManager triplet and a shared…"
         },
         "defiscoring": {
-          "value": "31 · red",
+          "value": "29 · red",
           "details": [
             {
               "name": "Trust",
@@ -138,7 +142,7 @@
             },
             {
               "name": "Liveness",
-              "value": "36"
+              "value": "31"
             },
             {
               "name": "Security",
@@ -172,7 +176,7 @@
             },
             {
               "name": "Aave Ethereum WBTC",
-              "value": "Prime 8.86"
+              "value": "Prime 8.85"
             }
           ],
           "more": 4,
@@ -200,12 +204,13 @@
     },
     {
       "id": "aave-v4",
-      "tvl": 649512849,
+      "tvl": 661904094,
       "feeds": {
         "credora": false,
         "defipunkd": false,
         "defiscan": false,
         "defiscoring": true,
+        "ethbeat": false,
         "philidor": true,
         "pigi": true
       },
@@ -215,7 +220,7 @@
       },
       "briefs": {
         "defiscoring": {
-          "value": "37 · red",
+          "value": "38 · red",
           "details": [
             {
               "name": "Trust",
@@ -223,7 +228,7 @@
             },
             {
               "name": "Liveness",
-              "value": "58"
+              "value": "59"
             },
             {
               "name": "Security",
@@ -285,12 +290,13 @@
     },
     {
       "id": "balancer-v2",
-      "tvl": 8999383,
+      "tvl": 9106694,
       "feeds": {
         "credora": false,
         "defipunkd": false,
         "defiscan": false,
         "defiscoring": true,
+        "ethbeat": false,
         "philidor": false,
         "pigi": false
       },
@@ -307,7 +313,7 @@
             },
             {
               "name": "Liveness",
-              "value": "55"
+              "value": "57"
             },
             {
               "name": "Security",
@@ -320,12 +326,13 @@
     },
     {
       "id": "balancer-v3",
-      "tvl": 1719263,
+      "tvl": 1757505,
       "feeds": {
         "credora": false,
         "defipunkd": true,
         "defiscan": false,
         "defiscoring": true,
+        "ethbeat": false,
         "philidor": false,
         "pigi": false
       },
@@ -381,12 +388,13 @@
     },
     {
       "id": "compound-v3",
-      "tvl": 876714459,
+      "tvl": 884232791,
       "feeds": {
         "credora": false,
         "defipunkd": false,
         "defiscan": true,
         "defiscoring": false,
+        "ethbeat": false,
         "philidor": true,
         "pigi": false
       },
@@ -457,12 +465,13 @@
     },
     {
       "id": "compound-v2",
-      "tvl": 64844632,
+      "tvl": 64674990,
       "feeds": {
         "credora": false,
         "defipunkd": false,
         "defiscan": false,
         "defiscoring": true,
+        "ethbeat": false,
         "philidor": false,
         "pigi": false
       },
@@ -479,7 +488,7 @@
             },
             {
               "name": "Liveness",
-              "value": "43"
+              "value": "42"
             },
             {
               "name": "Security",
@@ -498,6 +507,7 @@
         "defipunkd": false,
         "defiscan": false,
         "defiscoring": true,
+        "ethbeat": false,
         "philidor": false,
         "pigi": false
       },
@@ -527,12 +537,13 @@
     },
     {
       "id": "curve",
-      "tvl": 879698592,
+      "tvl": 882721021,
       "feeds": {
         "credora": false,
         "defipunkd": true,
         "defiscan": false,
         "defiscoring": false,
+        "ethbeat": false,
         "philidor": false,
         "pigi": true
       },
@@ -589,12 +600,13 @@
     },
     {
       "id": "euler",
-      "tvl": 29965385,
+      "tvl": 29336643,
       "feeds": {
         "credora": false,
         "defipunkd": false,
         "defiscan": false,
         "defiscoring": true,
+        "ethbeat": false,
         "philidor": false,
         "pigi": true
       },
@@ -643,12 +655,13 @@
     },
     {
       "id": "fluid",
-      "tvl": 465243369,
+      "tvl": 464427552,
       "feeds": {
         "credora": false,
         "defipunkd": true,
         "defiscan": false,
         "defiscoring": true,
+        "ethbeat": false,
         "philidor": false,
         "pigi": true
       },
@@ -723,12 +736,13 @@
     },
     {
       "id": "gearbox",
-      "tvl": 12493393,
+      "tvl": 12582624,
       "feeds": {
         "credora": false,
         "defipunkd": false,
         "defiscan": false,
         "defiscoring": true,
+        "ethbeat": false,
         "philidor": false,
         "pigi": true
       },
@@ -746,7 +760,7 @@
             },
             {
               "name": "Liveness",
-              "value": "76"
+              "value": "77"
             },
             {
               "name": "Security",
@@ -773,12 +787,13 @@
     },
     {
       "id": "lido",
-      "tvl": 13812573679,
+      "tvl": 13978201729,
       "feeds": {
         "credora": false,
         "defipunkd": true,
         "defiscan": true,
         "defiscoring": true,
+        "ethbeat": true,
         "philidor": false,
         "pigi": true
       },
@@ -853,7 +868,7 @@
             },
             {
               "name": "Liveness",
-              "value": "65"
+              "value": "67"
             },
             {
               "name": "Security",
@@ -861,6 +876,36 @@
             }
           ],
           "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security"
+        },
+        "ethbeat": {
+          "value": "Minting: Permissionless · Node operators: Hybrid · Backing: Protocol vault · Oracle: 5 of 9 · Exit: Oracle-gated · Upgrades: Lido DAO",
+          "details": [
+            {
+              "name": "Minting",
+              "value": "Permissionless · gated by DSM 4/6 · good"
+            },
+            {
+              "name": "Node operators",
+              "value": "Hybrid · no bond; CSM bonded · neutral"
+            },
+            {
+              "name": "Backing",
+              "value": "Protocol vault · creds: protocol · good"
+            },
+            {
+              "name": "Oracle",
+              "value": "5 of 9 · daily · ≤0.075% · warning"
+            },
+            {
+              "name": "Exit",
+              "value": "Oracle-gated · daily batches · pausable · warning"
+            },
+            {
+              "name": "Upgrades",
+              "value": "Lido DAO · 4d min · stETH veto · neutral"
+            }
+          ],
+          "summary": "Lido is Ethereum’s largest liquid staking protocol. Users deposit ETH and receive stETH, a rebasing token whose supply tracks the protocol’s total pooled ETH staked across 5 node-operator modules. Because staked ETH…"
         },
         "pigi": {
           "value": "B 80.02/100",
@@ -884,12 +929,13 @@
     },
     {
       "id": "liquity-v1",
-      "tvl": 100002900,
+      "tvl": 100288271,
       "feeds": {
         "credora": false,
         "defipunkd": true,
         "defiscan": true,
         "defiscoring": true,
+        "ethbeat": false,
         "philidor": false,
         "pigi": true
       },
@@ -964,7 +1010,7 @@
             },
             {
               "name": "Liveness",
-              "value": "38"
+              "value": "37"
             },
             {
               "name": "Security",
@@ -995,12 +1041,13 @@
     },
     {
       "id": "liquity-v2",
-      "tvl": 43982826,
+      "tvl": 44582363,
       "feeds": {
         "credora": false,
         "defipunkd": false,
         "defiscan": true,
         "defiscoring": true,
+        "ethbeat": false,
         "philidor": false,
         "pigi": true
       },
@@ -1080,12 +1127,13 @@
     },
     {
       "id": "mellow",
-      "tvl": 178154114,
+      "tvl": 174927227,
       "feeds": {
         "credora": false,
         "defipunkd": false,
         "defiscan": false,
         "defiscoring": true,
+        "ethbeat": false,
         "philidor": false,
         "pigi": true
       },
@@ -1095,7 +1143,7 @@
       },
       "briefs": {
         "defiscoring": {
-          "value": "11 · red",
+          "value": "12 · red",
           "details": [
             {
               "name": "Trust",
@@ -1103,7 +1151,7 @@
             },
             {
               "name": "Liveness",
-              "value": "35"
+              "value": "41"
             },
             {
               "name": "Security",
@@ -1134,12 +1182,13 @@
     },
     {
       "id": "morpho-blue",
-      "tvl": 3656871180,
+      "tvl": 3660191949,
       "feeds": {
         "credora": false,
         "defipunkd": true,
         "defiscan": false,
         "defiscoring": true,
+        "ethbeat": false,
         "philidor": false,
         "pigi": true
       },
@@ -1220,6 +1269,7 @@
         "defipunkd": false,
         "defiscan": false,
         "defiscoring": false,
+        "ethbeat": false,
         "philidor": true,
         "pigi": true
       },
@@ -1228,31 +1278,31 @@
       },
       "briefs": {
         "credora": {
-          "value": "24 vaults rated",
+          "value": "130 vaults rated",
           "details": [
             {
-              "name": "Gauntlet USDC Prime",
-              "value": "A · PSL 0.002567206435"
+              "name": " Usual Boosted USDC",
+              "value": "B · PSL 0.019772926962"
             },
             {
-              "name": "Gauntlet USDT Frontier",
-              "value": "A · PSL 0.002250013946"
+              "name": "0x5e577eFb2807D106e2A8BDDE3fC5FCFffFC9ec13",
+              "value": "A- · PSL 0.005744926833033844"
             },
             {
-              "name": "Gauntlet USDT Prime",
-              "value": "A · PSL 0.00262476336"
+              "name": "3Jane Ecosystem Vault",
+              "value": "B- · PSL 0.04048560455862594"
             },
             {
-              "name": "Gauntlet WETH Prime",
-              "value": "A- · PSL 0.004353405608"
+              "name": "Api3 Core USDC",
+              "value": "A · PSL 0.0030974117956271735"
             },
             {
-              "name": "KPK ETH Prime",
-              "value": "A- · PSL 0.007919498213783684"
+              "name": "Apyx apxUSD",
+              "value": "C- · PSL 0.6072760666181131"
             },
             {
-              "name": "KPK ETH Yield",
-              "value": "B- · PSL 0.05019333772727032"
+              "name": "Apyx USDC",
+              "value": "C- · PSL 0.6053486242942273"
             }
           ],
           "more": 4
@@ -1310,12 +1360,13 @@
     },
     {
       "id": "oneinch",
-      "tvl": 1744135,
+      "tvl": 1728197,
       "feeds": {
         "credora": false,
         "defipunkd": false,
         "defiscan": false,
         "defiscoring": false,
+        "ethbeat": false,
         "philidor": false,
         "pigi": false
       },
@@ -1324,12 +1375,13 @@
     },
     {
       "id": "pendle",
-      "tvl": 535537807,
+      "tvl": 535015804,
       "feeds": {
         "credora": false,
         "defipunkd": true,
         "defiscan": false,
         "defiscoring": true,
+        "ethbeat": false,
         "philidor": false,
         "pigi": false
       },
@@ -1372,7 +1424,7 @@
             },
             {
               "name": "Liveness",
-              "value": "79"
+              "value": "80"
             },
             {
               "name": "Security",
@@ -1385,12 +1437,13 @@
     },
     {
       "id": "rocketpool",
-      "tvl": 681088437,
+      "tvl": 689064749,
       "feeds": {
         "credora": false,
         "defipunkd": true,
         "defiscan": false,
         "defiscoring": false,
+        "ethbeat": true,
         "philidor": false,
         "pigi": false
       },
@@ -1421,17 +1474,48 @@
             }
           ],
           "summary": "Rocket Pool lets users stake ETH and receive rETH, a transferable receipt whose ETH exchange rate incorporates validator rewards. Permissionless node operators bond ETH and RPL while pooled liquid-staker ETH supplies…"
+        },
+        "ethbeat": {
+          "value": "Minting: Permissionless · Node operators: Permissionless · Backing: Minipools · Oracle: 5 of 8 · Exit: Burn from buffer · Upgrades: Oracle DAO (5/8)",
+          "details": [
+            {
+              "name": "Minting",
+              "value": "Permissionless · ungated FIFO queue · good"
+            },
+            {
+              "name": "Node operators",
+              "value": "Permissionless · ETH bond · good"
+            },
+            {
+              "name": "Backing",
+              "value": "Minipools · creds: minipool · good"
+            },
+            {
+              "name": "Oracle",
+              "value": "5 of 8 · daily · ≤2% · warning"
+            },
+            {
+              "name": "Exit",
+              "value": "Burn from buffer · instant · no pause · good"
+            },
+            {
+              "name": "Upgrades",
+              "value": "Oracle DAO (5/8) · 14d · council veto · warning"
+            }
+          ],
+          "summary": "Rocket Pool is an Ethereum liquid staking protocol. Users deposit ETH and receive rETH, a token whose value tracks the protocol's pooled ETH and staking rewards. Validators are run by registered node operators who…"
         }
       }
     },
     {
       "id": "spark",
-      "tvl": 4636083371,
+      "tvl": 4637126968,
       "feeds": {
         "credora": true,
         "defipunkd": true,
         "defiscan": true,
         "defiscoring": true,
+        "ethbeat": false,
         "philidor": true,
         "pigi": true
       },
@@ -1527,7 +1611,7 @@
           "summary": "Spark is a lending protocol built on an Aave V3 fork (SparkLend) with an integrated savings layer that routes deposits through the Sky (formerly MakerDAO) DAI Savings Rate (DSR) via the Pot contract. Governance…"
         },
         "defiscoring": {
-          "value": "23 · red",
+          "value": "22 · red",
           "details": [
             {
               "name": "Trust",
@@ -1535,7 +1619,7 @@
             },
             {
               "name": "Liveness",
-              "value": "75"
+              "value": "74"
             },
             {
               "name": "Security",
@@ -1561,7 +1645,7 @@
             },
             {
               "name": "SparkLend USDS",
-              "value": "Prime 8.20"
+              "value": "Prime 8.69"
             },
             {
               "name": "Spark Savings USDT",
@@ -1569,7 +1653,7 @@
             },
             {
               "name": "SparkLend USDT",
-              "value": "Prime 8.12"
+              "value": "Prime 8.13"
             }
           ],
           "more": 4,
@@ -1597,12 +1681,13 @@
     },
     {
       "id": "uniswap-v2",
-      "tvl": 485010898,
+      "tvl": 493653963,
       "feeds": {
         "credora": false,
         "defipunkd": false,
         "defiscan": true,
         "defiscoring": true,
+        "ethbeat": false,
         "philidor": true,
         "pigi": false
       },
@@ -1642,7 +1727,7 @@
           "summary": "Uniswap V2 is an automated market maker (AMM) DEX that uses constant-product (x*y=k) liquidity pools for permissionless token swaps on Ethereum. All 9 protocol contracts are immutable with no upgradeability. Governance…"
         },
         "defiscoring": {
-          "value": "31 · red",
+          "value": "34 · red",
           "details": [
             {
               "name": "Trust",
@@ -1650,7 +1735,7 @@
             },
             {
               "name": "Liveness",
-              "value": "38"
+              "value": "46"
             },
             {
               "name": "Security",
@@ -1694,12 +1779,13 @@
     },
     {
       "id": "uniswap-v3",
-      "tvl": 579335731,
+      "tvl": 581002105,
       "feeds": {
         "credora": false,
         "defipunkd": false,
         "defiscan": true,
         "defiscoring": true,
+        "ethbeat": false,
         "philidor": true,
         "pigi": true
       },
@@ -1748,7 +1834,7 @@
             },
             {
               "name": "Liveness",
-              "value": "39"
+              "value": "40"
             },
             {
               "name": "Security",
@@ -1810,12 +1896,13 @@
     },
     {
       "id": "uniswap-v4",
-      "tvl": 557284115,
+      "tvl": 567502206,
       "feeds": {
         "credora": false,
         "defipunkd": true,
         "defiscan": false,
         "defiscoring": true,
+        "ethbeat": false,
         "philidor": true,
         "pigi": true
       },
@@ -1921,12 +2008,13 @@
     },
     {
       "id": "yearn",
-      "tvl": 114203614,
+      "tvl": 114625399,
       "feeds": {
         "credora": false,
         "defipunkd": false,
         "defiscan": false,
         "defiscoring": false,
+        "ethbeat": false,
         "philidor": true,
         "pigi": true
       },
@@ -1993,6 +2081,7 @@
         "defipunkd": false,
         "defiscan": false,
         "defiscoring": false,
+        "ethbeat": false,
         "philidor": false,
         "pigi": false
       },

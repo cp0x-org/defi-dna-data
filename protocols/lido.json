@@ -904,8 +904,8 @@
         },
         {
           "name": "Liveness",
-          "value": "65",
-          "description": "tvl_change_7d_pct: -14.14"
+          "value": "67",
+          "description": "tvl_change_7d_pct: -13.11"
         },
         {
           "name": "Security",
@@ -935,8 +935,8 @@
             },
             {
               "label": "Liveness",
-              "value": 65,
-              "display": "65"
+              "value": 67,
+              "display": "67"
             },
             {
               "label": "Security",
@@ -954,7 +954,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-06T14:29:55.054Z"
+      "since": "2026-12-06T23:26:05.998Z"
     },
     "philidor": {
       "status": "none",
@@ -1068,6 +1068,72 @@
       ],
       "status": "ok",
       "since": "2026-12-06T14:29:55.054Z"
+    },
+    "ethbeat": {
+      "value": "Minting: Permissionless · Node operators: Hybrid · Backing: Protocol vault · Oracle: 5 of 9 · Exit: Oracle-gated · Upgrades: Lido DAO",
+      "summary": "Lido is Ethereum’s largest liquid staking protocol. Users deposit ETH and receive stETH, a rebasing token whose supply tracks the protocol’s total pooled ETH staked across 5 node-operator modules. Because staked ETH lives on the beacon chain, the core trust surface is the execution-layer↔consensus-layer boundary, bridged by a 5-of-9 oracle committee (bounded by on-chain sanity checks) and by trustless EIP-4788 beacon-root proofs. Withdrawal credentials are set by the protocol, so node operators cannot take user principal. Every protocol-critical change is controlled by the Lido DAO through Dual Governance, which gives stETH holders a veto and a rage-quit exit against DAO proposals over a 3-…",
+      "details": [
+        {
+          "name": "Minting",
+          "value": "Permissionless · gated by DSM 4/6 · good",
+          "description": "Anyone can stake ETH for stETH, up to 150,000 ETH; deposits use up that limit and it refills over 21 hours 20 minutes. Sending deposited ETH to new validators needs 4 of 6 guardian signatures, and any one guardian can pause that."
+        },
+        {
+          "name": "Node operators",
+          "value": "Hybrid · no bond; CSM bonded · neutral",
+          "description": "Most stake is run by curated operators who post no bond, so their slashing losses are shared by all holders. 646 permissionless operators in the Community Staking Module, capped at 9% of stake, post a bond that covers their penalties."
+        },
+        {
+          "name": "Backing",
+          "value": "Protocol vault · creds: protocol · good",
+          "description": "Validators withdraw to a Lido contract set by the protocol, not by operators. Vaults can also mint stETH against their own collateral, capped at 30% of supply (0.05% today)."
+        },
+        {
+          "name": "Oracle",
+          "value": "5 of 9 · daily · ≤0.075% · warning",
+          "description": "A 5-of-9 oracle committee reports balances daily, and each report can raise the rate by at most 0.075%. If the committee stops, the rate and withdrawals freeze."
+        },
+        {
+          "name": "Exit",
+          "value": "Oracle-gated · daily batches · pausable · warning",
+          "description": "Each oracle report finalizes a batch of eligible withdrawal requests, at the lower of the request and report rate. When the buffer cannot cover the queue, requests wait for validators to exit, which can take days, and during mass slashing the oracle's bunker mode holds finalization until losses are known. A 3/6 committee can pause the queue for 21 days, and another can extend that indefinitely."
+        },
+        {
+          "name": "Upgrades",
+          "value": "Lido DAO · 4d min · stETH veto · neutral",
+          "description": "Code changes go through Dual Governance and take at least 4 days. Holders locking 1% of stETH delay a change; at 10% they can exit before it applies. Until 2027-06-20, emergency committees can freeze execution."
+        }
+      ],
+      "url": "https://ethbeat.org/defi/projects/lido",
+      "note": "ETHBEAT files Lido as Lido (\"lido\") on its liquid staking risk comparison. The six cells are its readings of the Ethereum mainnet protocol, each with ETHBEAT’s own sentiment; it publishes no review date with them.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "TVL",
+              "value": "$13.97B",
+              "description": "As ETHBEAT reads it."
+            },
+            {
+              "name": "Share of staked ETH",
+              "value": "21.74%",
+              "description": "As of 2026-12-05."
+            },
+            {
+              "name": "Rate-implied yield",
+              "value": "2.54%",
+              "description": "As of 2026-12-06."
+            },
+            {
+              "name": "Tokens",
+              "value": "stETH, wstETH"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-06T23:26:05.998Z"
     }
   }
 }

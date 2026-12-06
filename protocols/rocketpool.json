@@ -108,6 +108,72 @@
       "status": "none",
       "note": "pigi.finance has no data for Rocket Pool.",
       "since": "2026-10-11T16:59:48.502Z"
+    },
+    "ethbeat": {
+      "value": "Minting: Permissionless · Node operators: Permissionless · Backing: Minipools · Oracle: 5 of 8 · Exit: Burn from buffer · Upgrades: Oracle DAO (5/8)",
+      "summary": "Rocket Pool is an Ethereum liquid staking protocol. Users deposit ETH and receive rETH, a token whose value tracks the protocol's pooled ETH and staking rewards. Validators are run by registered node operators who combine their own ETH bond with ETH supplied by the pool. Withdrawal credentials point to protocol contracts, so operators cannot take user principal. The core trust surface is a 5-of-8 oracle set that reports the balances used to price rETH, with each report limited to a 2% price move and one report every 1 day. The same oracle set can upgrade protocol contracts after a delay of 7 days, subject to a veto by a 2 of 3 (67%) security council Safe. On-chain redemptions cannot be paus…",
+      "details": [
+        {
+          "name": "Minting",
+          "value": "Permissionless · ungated FIFO queue · good",
+          "description": "Anyone can deposit ETH (minimum 0.01 ETH, 0.05% fee) for rETH. Deposits go to queued validators in order. The 2 of 3 (67%) security council or RPL governance can switch deposits off."
+        },
+        {
+          "name": "Node operators",
+          "value": "Permissionless · ETH bond · good",
+          "description": "Anyone can register as an operator (currently enabled). Operators bond part of each validator's ETH, which absorbs losses before holders. The protocol cannot force an operator to exit."
+        },
+        {
+          "name": "Backing",
+          "value": "Minipools · creds: minipool · good",
+          "description": "Each validator withdraws to its own Rocket Pool contract, fixed when it is funded. Returned ETH is split onchain between the operator and the pool, and the vault and token contracts cannot be upgraded."
+        },
+        {
+          "name": "Oracle",
+          "value": "5 of 8 · daily · ≤2% · warning",
+          "description": "5 of 8 oracle DAO members report the rate daily, moving it at most 2% per report. If they stop, the last rate stays in force. The security council can switch reporting off."
+        },
+        {
+          "name": "Exit",
+          "value": "Burn from buffer · instant · no pause · good",
+          "description": "Anyone can burn rETH for ETH instantly, with no queue or pause. ETH comes only from a liquid buffer (target 1% of backing); when it is empty, the burn fails. Caveat (warning): Pays only from the liquid buffer and reverts when it is empty; there is no forced validator exit."
+        },
+        {
+          "name": "Upgrades",
+          "value": "Oracle DAO (5/8) · 14d · council veto · warning",
+          "description": "Only the oracle DAO (5-of-8 majority) can change the code: 7 days before voting, then 7 days in which the 2 of 3 (67%) security council can veto. The vault and token contracts cannot be upgraded."
+        }
+      ],
+      "url": "https://ethbeat.org/defi/projects/rocketpool",
+      "note": "ETHBEAT files Rocket Pool as Rocket Pool (\"rocketpool\") on its liquid staking risk comparison. The six cells are its readings of the Ethereum mainnet protocol, each with ETHBEAT’s own sentiment; it publishes no review date with them.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "TVL",
+              "value": "$499.7M",
+              "description": "As ETHBEAT reads it."
+            },
+            {
+              "name": "Share of staked ETH",
+              "value": "0.80%",
+              "description": "As of 2026-12-05."
+            },
+            {
+              "name": "Rate-implied yield",
+              "value": "1.89%",
+              "description": "As of 2026-12-06."
+            },
+            {
+              "name": "Tokens",
+              "value": "rETH"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-06T23:26:05.998Z"
     }
   }
 }
