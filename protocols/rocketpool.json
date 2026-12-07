@@ -99,16 +99,6 @@
       "note": "DeFi Scoring has no data for Rocket Pool.",
       "since": "2026-10-11T16:59:48.502Z"
     },
-    "philidor": {
-      "status": "none",
-      "note": "Philidor Analytics has no data for Rocket Pool.",
-      "since": "2026-10-11T16:59:48.502Z"
-    },
-    "pigi": {
-      "status": "none",
-      "note": "pigi.finance has no data for Rocket Pool.",
-      "since": "2026-10-11T16:59:48.502Z"
-    },
     "ethbeat": {
       "value": "Minting: Permissionless · Node operators: Permissionless · Backing: Minipools · Oracle: 5 of 8 · Exit: Burn from buffer · Upgrades: Oracle DAO (5/8)",
       "summary": "Rocket Pool is an Ethereum liquid staking protocol. Users deposit ETH and receive rETH, a token whose value tracks the protocol's pooled ETH and staking rewards. Validators are run by registered node operators who combine their own ETH bond with ETH supplied by the pool. Withdrawal credentials point to protocol contracts, so operators cannot take user principal. The core trust surface is a 5-of-8 oracle set that reports the balances used to price rETH, with each report limited to a 2% price move and one report every 1 day. The same oracle set can upgrade protocol contracts after a delay of 7 days, subject to a veto by a 2 of 3 (67%) security council Safe. On-chain redemptions cannot be paus…",
@@ -152,18 +142,18 @@
           "items": [
             {
               "name": "TVL",
-              "value": "$499.7M",
+              "value": "$501.0M",
               "description": "As ETHBEAT reads it."
             },
             {
               "name": "Share of staked ETH",
               "value": "0.80%",
-              "description": "As of 2026-12-05."
+              "description": "As of 2026-12-06."
             },
             {
               "name": "Rate-implied yield",
-              "value": "1.89%",
-              "description": "As of 2026-12-06."
+              "value": "1.96%",
+              "description": "As of 2026-12-07."
             },
             {
               "name": "Tokens",
@@ -173,7 +163,17 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-06T23:26:05.998Z"
+      "since": "2026-12-07T17:10:25.734Z"
+    },
+    "philidor": {
+      "status": "none",
+      "note": "Philidor Analytics has no data for Rocket Pool.",
+      "since": "2026-10-11T16:59:48.502Z"
+    },
+    "pigi": {
+      "status": "none",
+      "note": "pigi.finance has no data for Rocket Pool.",
+      "since": "2026-10-11T16:59:48.502Z"
     }
   }
 }

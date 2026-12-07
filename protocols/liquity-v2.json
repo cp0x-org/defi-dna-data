@@ -436,7 +436,7 @@
         {
           "name": "Liveness",
           "value": "25",
-          "description": "tvl_change_7d_pct: -24"
+          "description": "tvl_change_7d_pct: -23.06"
         },
         {
           "name": "Security",
@@ -444,7 +444,7 @@
           "description": "Source code unavailable · real: false"
         }
       ],
-      "updatedAt": "2026-12-06",
+      "updatedAt": "2026-12-07",
       "url": "https://defiscoring.com/protocols/liquity-v2",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -485,6 +485,11 @@
         }
       ],
       "status": "ok",
+      "since": "2026-12-07T17:10:25.734Z"
+    },
+    "ethbeat": {
+      "status": "none",
+      "note": "ETHBEAT has no data for Liquity v2.",
       "since": "2026-12-06T23:26:05.998Z"
     },
     "philidor": {
@@ -493,7 +498,7 @@
       "since": "2026-10-11T16:59:48.502Z"
     },
     "pigi": {
-      "value": "B 76.68/100",
+      "value": "B 79.72/100",
       "summary": "Liquity V2 — immutable BOLD CDP system (Ethereum; current deployment 2025-05-19)",
       "details": [
         {
@@ -503,8 +508,8 @@
         },
         {
           "name": "Vault score, TVL-weighted",
-          "value": "67.2",
-          "description": "The mean of pigi’s latest scores of the 1 rated Ethereum vault(s) that deposit into liquity-v2-protocol, weighted by their 30-day average TVL ($7.4M in all). Weight in the score: 0.4. Vaults by band: A 0, B 1, C 0, D 0, F 0."
+          "value": "74.8",
+          "description": "The mean of pigi’s latest scores of the 1 rated Ethereum vault(s) that deposit into liquity-v2-protocol, weighted by their 30-day average TVL ($7.2M in all). Weight in the score: 0.4. Vaults by band: A 0, B 1, C 0, D 0, F 0."
         },
         {
           "name": "Weights",
@@ -512,7 +517,7 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2026-12-06",
+      "updatedAt": "2026-12-07",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: liquity-v2-protocol. Vault score counts Ethereum vaults only.",
       "blocks": [
@@ -556,9 +561,9 @@
               "url": "https://app.pigi.finance/vault/42",
               "protocol": "Liquity V2",
               "band": "B",
-              "score": 67.2,
-              "tvl": 7441076,
-              "scored": "2026-12-06"
+              "score": 74.8,
+              "tvl": 7179205,
+              "scored": "2026-12-07"
             }
           ]
         },
@@ -571,12 +576,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-06T14:29:55.054Z"
-    },
-    "ethbeat": {
-      "status": "none",
-      "note": "ETHBEAT has no data for Liquity v2.",
-      "since": "2026-12-06T23:26:05.998Z"
+      "since": "2026-12-07T17:10:25.734Z"
     }
   }
 }

@@ -894,7 +894,7 @@
       "since": "2026-12-01T20:51:22.509Z"
     },
     "defiscoring": {
-      "value": "20 · red",
+      "value": "22 · red",
       "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security",
       "details": [
         {
@@ -904,8 +904,8 @@
         },
         {
           "name": "Liveness",
-          "value": "67",
-          "description": "tvl_change_7d_pct: -13.11"
+          "value": "72",
+          "description": "tvl_change_7d_pct: -11.08"
         },
         {
           "name": "Security",
@@ -913,7 +913,7 @@
           "description": "Source code unavailable · real: false"
         }
       ],
-      "updatedAt": "2026-12-06",
+      "updatedAt": "2026-12-07",
       "url": "https://defiscoring.com/protocols/lido",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -925,8 +925,8 @@
           "items": [
             {
               "label": "Score",
-              "value": 20,
-              "display": "20 · red"
+              "value": 22,
+              "display": "22 · red"
             },
             {
               "label": "Trust",
@@ -935,8 +935,8 @@
             },
             {
               "label": "Liveness",
-              "value": 67,
-              "display": "67"
+              "value": 72,
+              "display": "72"
             },
             {
               "label": "Security",
@@ -954,120 +954,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-06T23:26:05.998Z"
-    },
-    "philidor": {
-      "status": "none",
-      "note": "Philidor Analytics has no data for Lido.",
-      "since": "2026-10-11T16:59:48.502Z"
-    },
-    "pigi": {
-      "value": "B 80.02/100",
-      "summary": "Lido",
-      "details": [
-        {
-          "name": "Node rating",
-          "value": "82/100",
-          "description": "pigi’s own rating of lido-protocol itself, 0–100, higher = safer. Its rubric covers audits and bounty, admin and pause authority, operational history and scale. Rated 2026-09-14, methodology 1.14.0. Weight in the score: 0.6."
-        },
-        {
-          "name": "Vault score, TVL-weighted",
-          "value": "77.04",
-          "description": "The mean of pigi’s latest scores of the 4 rated Ethereum vault(s) that deposit into lido-protocol, weighted by their 30-day average TVL ($17.69B in all). Weight in the score: 0.4. Vaults by band: A 0, B 1, C 0, D 1, F 2."
-        },
-        {
-          "name": "Weights",
-          "value": "node 0.6 · vaults 0.4",
-          "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
-        }
-      ],
-      "updatedAt": "2026-12-06",
-      "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
-      "note": "Headline: lido-protocol. Vault score counts Ethereum vaults only.",
-      "blocks": [
-        {
-          "type": "table",
-          "title": "Vaults (4)",
-          "note": "Score is out of 100, as pigi publishes it; the bar only shows its length.",
-          "columns": [
-            {
-              "key": "name",
-              "label": "Vault",
-              "href": "url"
-            },
-            {
-              "key": "protocol",
-              "label": "Protocol"
-            },
-            {
-              "key": "band",
-              "label": "Band"
-            },
-            {
-              "key": "score",
-              "label": "Score",
-              "format": "bar",
-              "max": 100
-            },
-            {
-              "key": "tvl",
-              "label": "TVL",
-              "format": "usd"
-            },
-            {
-              "key": "scored",
-              "label": "Scored"
-            }
-          ],
-          "rows": [
-            {
-              "name": "Lido - stETH",
-              "url": "https://app.pigi.finance/vault/13",
-              "protocol": "Lido",
-              "band": "B",
-              "score": 78.1,
-              "tvl": 17354560896,
-              "scored": "2026-12-06"
-            },
-            {
-              "name": "Mellow stRATEGY",
-              "url": "https://app.pigi.finance/vault/100010",
-              "protocol": "Mellow",
-              "band": "F",
-              "score": 22,
-              "tvl": 168590730,
-              "scored": "2026-12-06"
-            },
-            {
-              "name": "Lido Earn ETH",
-              "url": "https://app.pigi.finance/vault/100009",
-              "protocol": "Mellow",
-              "band": "F",
-              "score": 22,
-              "tvl": 166749505,
-              "scored": "2026-12-06"
-            },
-            {
-              "name": "Theoriq AlphaVault ETH",
-              "url": "https://app.pigi.finance/vault/100016",
-              "protocol": "Mellow",
-              "band": "D",
-              "score": 41.8,
-              "tvl": 142035,
-              "scored": "2026-12-06"
-            }
-          ]
-        },
-        {
-          "type": "text",
-          "title": "pigi’s formula",
-          "paragraphs": [
-            "score = 0.6 × the protocol node's own rating + 0.4 × the TVL-weighted mean (weight = tvl_30d_ma share) of the latest published score of every rated vault that deposits into it; with no rated vault the node rating stands alone (applied.k1 = 1). The band is read straight off the thresholds, without the dwell rule that smooths vault bands, so it can move on any day. A vault that deposits into more than one protocol node (every Morpho vault: the framework and the Blue instance) counts toward each. Vault scores are the published ones — their caps were computed against the node rating as of their own date, so after a node re-rate the two terms agree again at the next nightly. chain_id narrows the vault set only."
-          ]
-        }
-      ],
-      "status": "ok",
-      "since": "2026-12-06T14:29:55.054Z"
+      "since": "2026-12-07T17:10:25.734Z"
     },
     "ethbeat": {
       "value": "Minting: Permissionless · Node operators: Hybrid · Backing: Protocol vault · Oracle: 5 of 9 · Exit: Oracle-gated · Upgrades: Lido DAO",
@@ -1112,18 +999,18 @@
           "items": [
             {
               "name": "TVL",
-              "value": "$13.97B",
+              "value": "$13.98B",
               "description": "As ETHBEAT reads it."
             },
             {
               "name": "Share of staked ETH",
-              "value": "21.74%",
-              "description": "As of 2026-12-05."
+              "value": "21.69%",
+              "description": "As of 2026-12-06."
             },
             {
               "name": "Rate-implied yield",
-              "value": "2.54%",
-              "description": "As of 2026-12-06."
+              "value": "2.58%",
+              "description": "As of 2026-12-07."
             },
             {
               "name": "Tokens",
@@ -1133,7 +1020,120 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-06T23:26:05.998Z"
+      "since": "2026-12-07T17:10:25.734Z"
+    },
+    "philidor": {
+      "status": "none",
+      "note": "Philidor Analytics has no data for Lido.",
+      "since": "2026-10-11T16:59:48.502Z"
+    },
+    "pigi": {
+      "value": "B 81.11/100",
+      "summary": "Lido",
+      "details": [
+        {
+          "name": "Node rating",
+          "value": "82/100",
+          "description": "pigi’s own rating of lido-protocol itself, 0–100, higher = safer. Its rubric covers audits and bounty, admin and pause authority, operational history and scale. Rated 2026-09-14, methodology 1.14.0. Weight in the score: 0.6."
+        },
+        {
+          "name": "Vault score, TVL-weighted",
+          "value": "79.78",
+          "description": "The mean of pigi’s latest scores of the 4 rated Ethereum vault(s) that deposit into lido-protocol, weighted by their 30-day average TVL ($17.42B in all). Weight in the score: 0.4. Vaults by band: A 0, B 1, C 0, D 1, F 2."
+        },
+        {
+          "name": "Weights",
+          "value": "node 0.6 · vaults 0.4",
+          "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
+        }
+      ],
+      "updatedAt": "2026-12-07",
+      "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
+      "note": "Headline: lido-protocol. Vault score counts Ethereum vaults only.",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Vaults (4)",
+          "note": "Score is out of 100, as pigi publishes it; the bar only shows its length.",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Vault",
+              "href": "url"
+            },
+            {
+              "key": "protocol",
+              "label": "Protocol"
+            },
+            {
+              "key": "band",
+              "label": "Band"
+            },
+            {
+              "key": "score",
+              "label": "Score",
+              "format": "bar",
+              "max": 100
+            },
+            {
+              "key": "tvl",
+              "label": "TVL",
+              "format": "usd"
+            },
+            {
+              "key": "scored",
+              "label": "Scored"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Lido - stETH",
+              "url": "https://app.pigi.finance/vault/13",
+              "protocol": "Lido",
+              "band": "B",
+              "score": 80.9,
+              "tvl": 17091748086,
+              "scored": "2026-12-07"
+            },
+            {
+              "name": "Mellow stRATEGY",
+              "url": "https://app.pigi.finance/vault/100010",
+              "protocol": "Mellow",
+              "band": "F",
+              "score": 22,
+              "tvl": 166060332,
+              "scored": "2026-12-07"
+            },
+            {
+              "name": "Lido Earn ETH",
+              "url": "https://app.pigi.finance/vault/100009",
+              "protocol": "Mellow",
+              "band": "F",
+              "score": 22,
+              "tvl": 164070296,
+              "scored": "2026-12-07"
+            },
+            {
+              "name": "Theoriq AlphaVault ETH",
+              "url": "https://app.pigi.finance/vault/100016",
+              "protocol": "Mellow",
+              "band": "D",
+              "score": 41.8,
+              "tvl": 138693,
+              "scored": "2026-12-06"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "pigi’s formula",
+          "paragraphs": [
+            "score = 0.6 × the protocol node's own rating + 0.4 × the TVL-weighted mean (weight = tvl_30d_ma share) of the latest published score of every rated vault that deposits into it; with no rated vault the node rating stands alone (applied.k1 = 1). The band is read straight off the thresholds, without the dwell rule that smooths vault bands, so it can move on any day. A vault that deposits into more than one protocol node (every Morpho vault: the framework and the Blue instance) counts toward each. Vault scores are the published ones — their caps were computed against the node rating as of their own date, so after a node re-rate the two terms agree again at the next nightly. chain_id narrows the vault set only."
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-07T17:10:25.734Z"
     }
   }
 }
