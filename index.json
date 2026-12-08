@@ -1,73 +1,78 @@
 {
-  "generatedAt": "2026-12-07T17:10:25.734Z",
+  "generatedAt": "2026-12-08T05:43:15.466Z",
   "sources": {
     "credora": {
-      "lastRunAt": "2026-12-07T17:10:25.734Z",
-      "lastOkAt": "2026-12-07T17:10:25.734Z"
+      "lastRunAt": "2026-12-08T05:43:15.466Z",
+      "lastOkAt": "2026-12-08T05:43:15.466Z"
     },
     "defipunkd": {
-      "lastRunAt": "2026-12-07T17:10:25.734Z",
-      "lastOkAt": "2026-12-07T17:10:25.734Z"
+      "lastRunAt": "2026-12-08T05:43:15.466Z",
+      "lastOkAt": "2026-12-08T05:43:15.466Z"
     },
     "defiscan": {
-      "lastRunAt": "2026-12-07T17:10:25.734Z",
-      "lastOkAt": "2026-12-07T17:10:25.734Z"
+      "lastRunAt": "2026-12-08T05:43:15.466Z",
+      "lastOkAt": "2026-12-08T05:43:15.466Z"
     },
     "defiscoring": {
-      "lastRunAt": "2026-12-07T17:10:25.734Z",
-      "lastOkAt": "2026-12-07T17:10:25.734Z"
+      "lastRunAt": "2026-12-08T05:43:15.466Z",
+      "lastOkAt": "2026-12-08T05:43:15.466Z"
     },
     "ethbeat": {
-      "lastRunAt": "2026-12-07T17:10:25.734Z",
-      "lastOkAt": "2026-12-07T17:10:25.734Z"
+      "lastRunAt": "2026-12-08T05:43:15.466Z",
+      "lastOkAt": "2026-12-08T05:43:15.466Z"
+    },
+    "ethbeat-crops": {
+      "lastRunAt": "2026-12-08T05:43:15.466Z",
+      "lastOkAt": "2026-12-08T05:43:15.466Z"
     },
     "philidor": {
-      "lastRunAt": "2026-12-07T17:10:25.734Z",
-      "lastOkAt": "2026-12-07T17:10:25.734Z"
+      "lastRunAt": "2026-12-08T05:43:15.466Z",
+      "lastOkAt": "2026-12-08T05:43:15.466Z"
     },
     "pigi": {
-      "lastRunAt": "2026-12-07T17:10:25.734Z",
-      "lastOkAt": "2026-12-07T17:10:25.734Z"
+      "lastRunAt": "2026-12-08T05:43:15.466Z",
+      "lastOkAt": "2026-12-08T05:43:15.466Z"
     },
     "ack3": {
-      "lastRunAt": "2026-12-07T17:10:25.734Z",
-      "lastOkAt": "2026-12-07T17:10:25.734Z"
+      "lastRunAt": "2026-12-08T05:43:15.466Z",
+      "lastOkAt": "2026-12-08T05:43:15.466Z"
     },
     "defi-crime-landscape": {
-      "lastRunAt": "2026-12-07T17:10:25.734Z",
-      "lastOkAt": "2026-12-07T17:10:25.734Z"
+      "lastRunAt": "2026-12-08T05:43:15.466Z",
+      "lastOkAt": "2026-12-08T05:43:15.466Z"
     },
     "defihacklabs": {
-      "lastRunAt": "2026-12-07T17:10:25.734Z",
-      "lastOkAt": "2026-12-07T17:10:25.734Z"
+      "lastRunAt": "2026-12-08T05:43:15.466Z",
+      "lastOkAt": "2026-12-08T05:43:15.466Z"
     },
     "governance": {
-      "lastRunAt": "2026-12-07T17:10:25.734Z",
-      "lastOkAt": "2026-12-07T17:10:25.734Z"
+      "lastRunAt": "2026-12-08T05:43:15.466Z",
+      "lastOkAt": "2026-12-08T05:43:15.466Z"
     },
     "incidents": {
-      "lastRunAt": "2026-12-07T17:10:25.734Z",
-      "lastOkAt": "2026-12-07T17:10:25.734Z"
+      "lastRunAt": "2026-12-08T05:43:15.466Z",
+      "lastOkAt": "2026-12-08T05:43:15.466Z"
     },
     "tvl": {
-      "lastRunAt": "2026-12-07T17:10:25.734Z",
-      "lastOkAt": "2026-12-07T17:10:25.734Z"
+      "lastRunAt": "2026-12-08T05:43:15.466Z",
+      "lastOkAt": "2026-12-08T05:43:15.466Z"
     },
     "volume": {
-      "lastRunAt": "2026-12-07T17:10:25.734Z",
-      "lastOkAt": "2026-12-07T17:10:25.734Z"
+      "lastRunAt": "2026-12-08T05:43:15.466Z",
+      "lastOkAt": "2026-12-08T05:43:15.466Z"
     }
   },
   "rows": [
     {
       "id": "aave-v3",
-      "tvl": 10830574245,
+      "tvl": 10692525893,
       "feeds": {
         "credora": false,
         "defipunkd": true,
         "defiscan": true,
         "defiscoring": true,
         "ethbeat": false,
+        "ethbeat-crops": false,
         "philidor": true,
         "pigi": true
       },
@@ -134,7 +139,7 @@
           "summary": "Aave V3 is a multi-pool overcollateralised lending market on Ethereum with four parallel deployments — Main, Lido, Prime/EtherFi, and Horizon RWA — each with its own Pool/PoolConfigurator/ACLManager triplet and a shared…"
         },
         "defiscoring": {
-          "value": "30 · red",
+          "value": "32 · red",
           "details": [
             {
               "name": "Trust",
@@ -142,7 +147,7 @@
             },
             {
               "name": "Liveness",
-              "value": "32"
+              "value": "40"
             },
             {
               "name": "Security",
@@ -183,7 +188,7 @@
           "summary": "Philidor scores individual vaults rather than protocols. It rates 38 live Ethereum vault(s) of aave (version v3, v3-lido, v3-horizon)."
         },
         "pigi": {
-          "value": "C 67.26/100",
+          "value": "C 67.27/100",
           "details": [
             {
               "name": "Node rating",
@@ -191,7 +196,7 @@
             },
             {
               "name": "Vault score, TVL-weighted",
-              "value": "75.15"
+              "value": "75.18"
             },
             {
               "name": "Weights",
@@ -204,13 +209,14 @@
     },
     {
       "id": "aave-v4",
-      "tvl": 675222893,
+      "tvl": 673348692,
       "feeds": {
         "credora": false,
         "defipunkd": false,
         "defiscan": false,
         "defiscoring": true,
         "ethbeat": false,
+        "ethbeat-crops": false,
         "philidor": true,
         "pigi": true
       },
@@ -220,7 +226,7 @@
       },
       "briefs": {
         "defiscoring": {
-          "value": "39 · red",
+          "value": "38 · red",
           "details": [
             {
               "name": "Trust",
@@ -228,7 +234,7 @@
             },
             {
               "name": "Liveness",
-              "value": "62"
+              "value": "61"
             },
             {
               "name": "Security",
@@ -245,31 +251,31 @@
               "value": "Prime 8.27"
             },
             {
-              "name": "Aave V4 Main wstETH",
-              "value": "Prime 8.11"
-            },
-            {
               "name": "Aave V4 RLUSD Yield RLUSD",
               "value": "Core 7.90"
+            },
+            {
+              "name": "Aave V4 Main wstETH",
+              "value": "Prime 8.11"
             },
             {
               "name": "Aave V4 Main WETH",
               "value": "Prime 8.11"
             },
             {
-              "name": "Aave V4 Etherfi weETH",
-              "value": "Core 7.90"
-            },
-            {
               "name": "Aave V4 Main WBTC",
               "value": "Prime 8.09"
+            },
+            {
+              "name": "Aave V4 Etherfi weETH",
+              "value": "Core 7.90"
             }
           ],
           "more": 4,
           "summary": "Philidor scores individual vaults rather than protocols. It rates 43 live Ethereum vault(s) of aave (version v4)."
         },
         "pigi": {
-          "value": "C 57.63/100",
+          "value": "C 57.8/100",
           "details": [
             {
               "name": "Node rating",
@@ -277,7 +283,7 @@
             },
             {
               "name": "Vault score, TVL-weighted",
-              "value": "66.07"
+              "value": "66.49"
             },
             {
               "name": "Weights",
@@ -290,13 +296,14 @@
     },
     {
       "id": "balancer-v2",
-      "tvl": 9160184,
+      "tvl": 8928234,
       "feeds": {
         "credora": false,
         "defipunkd": false,
         "defiscan": false,
         "defiscoring": true,
         "ethbeat": false,
+        "ethbeat-crops": false,
         "philidor": false,
         "pigi": false
       },
@@ -305,7 +312,7 @@
       },
       "briefs": {
         "defiscoring": {
-          "value": "36 · red",
+          "value": "35 · red",
           "details": [
             {
               "name": "Trust",
@@ -313,7 +320,7 @@
             },
             {
               "name": "Liveness",
-              "value": "53"
+              "value": "51"
             },
             {
               "name": "Security",
@@ -326,13 +333,14 @@
     },
     {
       "id": "balancer-v3",
-      "tvl": 1758795,
+      "tvl": 1689680,
       "feeds": {
         "credora": false,
         "defipunkd": true,
         "defiscan": false,
         "defiscoring": true,
         "ethbeat": false,
+        "ethbeat-crops": false,
         "philidor": false,
         "pigi": false
       },
@@ -367,7 +375,7 @@
           "summary": "Balancer V3 is a programmable AMM protocol that allows users to swap tokens and provide liquidity across weighted, stable, and custom pool types on Ethereum and multiple EVM chains. Liquidity providers deposit assets…"
         },
         "defiscoring": {
-          "value": "8 · red",
+          "value": "11 · red",
           "details": [
             {
               "name": "Trust",
@@ -375,7 +383,7 @@
             },
             {
               "name": "Liveness",
-              "value": "25"
+              "value": "38"
             },
             {
               "name": "Security",
@@ -388,13 +396,14 @@
     },
     {
       "id": "compound-v3",
-      "tvl": 891643204,
+      "tvl": 881701124,
       "feeds": {
         "credora": false,
         "defipunkd": false,
         "defiscan": true,
         "defiscoring": false,
         "ethbeat": false,
+        "ethbeat-crops": false,
         "philidor": true,
         "pigi": false
       },
@@ -465,13 +474,14 @@
     },
     {
       "id": "compound-v2",
-      "tvl": 65671419,
+      "tvl": 64589646,
       "feeds": {
         "credora": false,
         "defipunkd": false,
         "defiscan": false,
         "defiscoring": true,
         "ethbeat": false,
+        "ethbeat-crops": false,
         "philidor": false,
         "pigi": false
       },
@@ -480,7 +490,7 @@
       },
       "briefs": {
         "defiscoring": {
-          "value": "34 · red",
+          "value": "33 · red",
           "details": [
             {
               "name": "Trust",
@@ -488,7 +498,7 @@
             },
             {
               "name": "Liveness",
-              "value": "45"
+              "value": "42"
             },
             {
               "name": "Security",
@@ -508,6 +518,7 @@
         "defiscan": false,
         "defiscoring": true,
         "ethbeat": false,
+        "ethbeat-crops": false,
         "philidor": false,
         "pigi": false
       },
@@ -537,13 +548,14 @@
     },
     {
       "id": "curve",
-      "tvl": 890973583,
+      "tvl": 880212078,
       "feeds": {
         "credora": false,
         "defipunkd": true,
         "defiscan": false,
         "defiscoring": false,
         "ethbeat": false,
+        "ethbeat-crops": false,
         "philidor": false,
         "pigi": true
       },
@@ -600,13 +612,14 @@
     },
     {
       "id": "euler",
-      "tvl": 29413736,
+      "tvl": 29368701,
       "feeds": {
         "credora": false,
         "defipunkd": false,
         "defiscan": false,
         "defiscoring": true,
         "ethbeat": false,
+        "ethbeat-crops": false,
         "philidor": false,
         "pigi": true
       },
@@ -634,7 +647,7 @@
           "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security"
         },
         "pigi": {
-          "value": "C 58.82/100",
+          "value": "C 58.78/100",
           "details": [
             {
               "name": "Node rating",
@@ -642,7 +655,7 @@
             },
             {
               "name": "Vault score, TVL-weighted",
-              "value": "37.56"
+              "value": "37.44"
             },
             {
               "name": "Weights",
@@ -655,13 +668,14 @@
     },
     {
       "id": "fluid",
-      "tvl": 461939664,
+      "tvl": 460134305,
       "feeds": {
         "credora": false,
         "defipunkd": true,
         "defiscan": false,
         "defiscoring": true,
         "ethbeat": false,
+        "ethbeat-crops": false,
         "philidor": false,
         "pigi": true
       },
@@ -715,7 +729,7 @@
           "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security"
         },
         "pigi": {
-          "value": "D 48.37/100",
+          "value": "D 49.03/100",
           "details": [
             {
               "name": "Node rating",
@@ -723,7 +737,7 @@
             },
             {
               "name": "Vault score, TVL-weighted",
-              "value": "45.93"
+              "value": "47.57"
             },
             {
               "name": "Weights",
@@ -736,13 +750,14 @@
     },
     {
       "id": "gearbox",
-      "tvl": 12700166,
+      "tvl": 12567798,
       "feeds": {
         "credora": false,
         "defipunkd": false,
         "defiscan": false,
         "defiscoring": true,
         "ethbeat": false,
+        "ethbeat-crops": false,
         "philidor": false,
         "pigi": true
       },
@@ -752,7 +767,7 @@
       },
       "briefs": {
         "defiscoring": {
-          "value": "44 · red",
+          "value": "43 · red",
           "details": [
             {
               "name": "Trust",
@@ -760,7 +775,7 @@
             },
             {
               "name": "Liveness",
-              "value": "79"
+              "value": "76"
             },
             {
               "name": "Security",
@@ -787,13 +802,14 @@
     },
     {
       "id": "lido",
-      "tvl": 14120719952,
+      "tvl": 13930072118,
       "feeds": {
         "credora": false,
         "defipunkd": true,
         "defiscan": true,
         "defiscoring": true,
         "ethbeat": true,
+        "ethbeat-crops": false,
         "philidor": false,
         "pigi": true
       },
@@ -860,7 +876,7 @@
           "summary": "Lido is a liquid staking protocol that allows users to stake ETH and receive stETH, a rebasing liquid staking token representing their staked position. Governance operates through an Aragon-based DAO (LDO token voting)…"
         },
         "defiscoring": {
-          "value": "22 · red",
+          "value": "20 · red",
           "details": [
             {
               "name": "Trust",
@@ -868,7 +884,7 @@
             },
             {
               "name": "Liveness",
-              "value": "72"
+              "value": "67"
             },
             {
               "name": "Security",
@@ -929,13 +945,14 @@
     },
     {
       "id": "liquity-v1",
-      "tvl": 100943735,
+      "tvl": 98602409,
       "feeds": {
         "credora": false,
         "defipunkd": true,
         "defiscan": true,
         "defiscoring": true,
         "ethbeat": false,
+        "ethbeat-crops": false,
         "philidor": false,
         "pigi": true
       },
@@ -1002,7 +1019,7 @@
           "summary": "Liquity V1 is an immutable, governance-free borrowing protocol on Ethereum that issues LUSD stablecoins against ETH collateral at a minimum 110% collateralization ratio. All smart contracts are non-upgradeable with…"
         },
         "defiscoring": {
-          "value": "33 · red",
+          "value": "32 · red",
           "details": [
             {
               "name": "Trust",
@@ -1010,7 +1027,7 @@
             },
             {
               "name": "Liveness",
-              "value": "44"
+              "value": "39"
             },
             {
               "name": "Security",
@@ -1041,13 +1058,14 @@
     },
     {
       "id": "liquity-v2",
-      "tvl": 45058554,
+      "tvl": 44535613,
       "feeds": {
         "credora": false,
         "defipunkd": false,
         "defiscan": true,
         "defiscoring": true,
         "ethbeat": false,
+        "ethbeat-crops": false,
         "philidor": false,
         "pigi": true
       },
@@ -1127,13 +1145,14 @@
     },
     {
       "id": "mellow",
-      "tvl": 167793819,
+      "tvl": 164819431,
       "feeds": {
         "credora": false,
         "defipunkd": false,
         "defiscan": false,
         "defiscoring": true,
         "ethbeat": false,
+        "ethbeat-crops": false,
         "philidor": false,
         "pigi": true
       },
@@ -1143,7 +1162,7 @@
       },
       "briefs": {
         "defiscoring": {
-          "value": "14 · red",
+          "value": "12 · red",
           "details": [
             {
               "name": "Trust",
@@ -1151,7 +1170,7 @@
             },
             {
               "name": "Liveness",
-              "value": "46"
+              "value": "40"
             },
             {
               "name": "Security",
@@ -1169,7 +1188,7 @@
             },
             {
               "name": "Vault score, TVL-weighted",
-              "value": "22.99"
+              "value": "23"
             },
             {
               "name": "Weights",
@@ -1182,13 +1201,14 @@
     },
     {
       "id": "morpho-blue",
-      "tvl": 3762096606,
+      "tvl": 3730799092,
       "feeds": {
         "credora": false,
         "defipunkd": true,
         "defiscan": false,
         "defiscoring": true,
         "ethbeat": false,
+        "ethbeat-crops": false,
         "philidor": false,
         "pigi": true
       },
@@ -1224,7 +1244,7 @@
           "summary": "Morpho Blue is an immutable, permissionless lending primitive that allows anyone to create isolated lending markets. Users supply or borrow assets in markets defined by a loan token, collateral token, oracle, interest…"
         },
         "defiscoring": {
-          "value": "33 · red",
+          "value": "31 · red",
           "details": [
             {
               "name": "Trust",
@@ -1232,7 +1252,7 @@
             },
             {
               "name": "Liveness",
-              "value": "43"
+              "value": "38"
             },
             {
               "name": "Security",
@@ -1242,7 +1262,7 @@
           "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security"
         },
         "pigi": {
-          "value": "B 70.85/100",
+          "value": "B 70.95/100",
           "details": [
             {
               "name": "Node rating",
@@ -1250,7 +1270,7 @@
             },
             {
               "name": "Vault score, TVL-weighted",
-              "value": "39.13"
+              "value": "39.38"
             },
             {
               "name": "Weights",
@@ -1270,6 +1290,7 @@
         "defiscan": false,
         "defiscoring": false,
         "ethbeat": false,
+        "ethbeat-crops": false,
         "philidor": true,
         "pigi": true
       },
@@ -1278,7 +1299,7 @@
       },
       "briefs": {
         "credora": {
-          "value": "130 vaults rated",
+          "value": "129 vaults rated",
           "details": [
             {
               "name": " Usual Boosted USDC",
@@ -1290,19 +1311,19 @@
             },
             {
               "name": "3Jane Ecosystem Vault",
-              "value": "B- · PSL 0.04048560455862594"
+              "value": "B- · PSL 0.03810995538497278"
             },
             {
               "name": "Api3 Core USDC",
-              "value": "A · PSL 0.0030974117956271735"
+              "value": "A · PSL 0.003028865846328999"
             },
             {
               "name": "Apyx apxUSD",
-              "value": "C- · PSL 0.6072760666181131"
+              "value": "C- · PSL 0.6062919364086912"
             },
             {
               "name": "Apyx USDC",
-              "value": "C- · PSL 0.6053486242942273"
+              "value": "C- · PSL 0.37736939231635414"
             }
           ],
           "more": 4
@@ -1339,7 +1360,7 @@
           "summary": "Philidor scores individual vaults rather than protocols. It rates 186 live Ethereum vault(s) of morpho (version v1, v2)."
         },
         "pigi": {
-          "value": "C 58.35/100",
+          "value": "C 58.47/100",
           "details": [
             {
               "name": "Node rating",
@@ -1347,7 +1368,7 @@
             },
             {
               "name": "Vault score, TVL-weighted",
-              "value": "39.38"
+              "value": "39.67"
             },
             {
               "name": "Weights",
@@ -1360,13 +1381,14 @@
     },
     {
       "id": "oneinch",
-      "tvl": 1755902,
+      "tvl": 1731394,
       "feeds": {
         "credora": false,
         "defipunkd": false,
         "defiscan": false,
         "defiscoring": false,
         "ethbeat": false,
+        "ethbeat-crops": false,
         "philidor": false,
         "pigi": false
       },
@@ -1375,13 +1397,14 @@
     },
     {
       "id": "pendle",
-      "tvl": 532916243,
+      "tvl": 517773511,
       "feeds": {
         "credora": false,
         "defipunkd": true,
         "defiscan": false,
         "defiscoring": true,
         "ethbeat": false,
+        "ethbeat-crops": false,
         "philidor": false,
         "pigi": false
       },
@@ -1416,7 +1439,7 @@
           "summary": "Pendle V2 splits yield-bearing assets into PT/YT via SY wrappers and trades them on a time-decay AMM. The Router V3 and PendleMarketV3 contracts are immutable; SY adapters and several factories are upgradable via a…"
         },
         "defiscoring": {
-          "value": "24 · red",
+          "value": "22 · red",
           "details": [
             {
               "name": "Trust",
@@ -1424,7 +1447,7 @@
             },
             {
               "name": "Liveness",
-              "value": "80"
+              "value": "74"
             },
             {
               "name": "Security",
@@ -1437,13 +1460,14 @@
     },
     {
       "id": "rocketpool",
-      "tvl": 703932509,
+      "tvl": 685476358,
       "feeds": {
         "credora": false,
         "defipunkd": true,
         "defiscan": false,
         "defiscoring": false,
         "ethbeat": true,
+        "ethbeat-crops": false,
         "philidor": false,
         "pigi": false
       },
@@ -1509,13 +1533,14 @@
     },
     {
       "id": "spark",
-      "tvl": 4755835673,
+      "tvl": 4788771835,
       "feeds": {
         "credora": true,
         "defipunkd": true,
         "defiscan": true,
         "defiscoring": true,
         "ethbeat": false,
+        "ethbeat-crops": false,
         "philidor": true,
         "pigi": true
       },
@@ -1611,7 +1636,7 @@
           "summary": "Spark is a lending protocol built on an Aave V3 fork (SparkLend) with an integrated savings layer that routes deposits through the Sky (formerly MakerDAO) DAI Savings Rate (DSR) via the Pot contract. Governance…"
         },
         "defiscoring": {
-          "value": "23 · red",
+          "value": "22 · red",
           "details": [
             {
               "name": "Trust",
@@ -1619,7 +1644,7 @@
             },
             {
               "name": "Liveness",
-              "value": "77"
+              "value": "74"
             },
             {
               "name": "Security",
@@ -1645,7 +1670,7 @@
             },
             {
               "name": "SparkLend USDS",
-              "value": "Prime 8.39"
+              "value": "Prime 8.57"
             },
             {
               "name": "Spark Savings USDT",
@@ -1660,7 +1685,7 @@
           "summary": "Philidor scores individual vaults rather than protocols. It rates 19 live Ethereum vault(s) of spark (every version it files)."
         },
         "pigi": {
-          "value": "B 78.02/100",
+          "value": "B 78.05/100",
           "details": [
             {
               "name": "Node rating",
@@ -1668,7 +1693,7 @@
             },
             {
               "name": "Vault score, TVL-weighted",
-              "value": "75.04"
+              "value": "75.13"
             },
             {
               "name": "Weights",
@@ -1681,13 +1706,14 @@
     },
     {
       "id": "uniswap-v2",
-      "tvl": 503527843,
+      "tvl": 490490829,
       "feeds": {
         "credora": false,
         "defipunkd": false,
         "defiscan": true,
         "defiscoring": true,
         "ethbeat": false,
+        "ethbeat-crops": true,
         "philidor": true,
         "pigi": false
       },
@@ -1727,7 +1753,7 @@
           "summary": "Uniswap V2 is an automated market maker (AMM) DEX that uses constant-product (x*y=k) liquidity pools for permissionless token swaps on Ethereum. All 9 protocol contracts are immutable with no upgradeability. Governance…"
         },
         "defiscoring": {
-          "value": "34 · red",
+          "value": "33 · red",
           "details": [
             {
               "name": "Trust",
@@ -1735,7 +1761,7 @@
             },
             {
               "name": "Liveness",
-              "value": "45"
+              "value": "44"
             },
             {
               "name": "Security",
@@ -1743,6 +1769,27 @@
             }
           ],
           "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security"
+        },
+        "ethbeat-crops": {
+          "value": "Censorship resistance: good · Open source: good · Privacy: neutral · fullyTransparent · Security: good",
+          "details": [
+            {
+              "name": "Censorship resistance",
+              "value": "good"
+            },
+            {
+              "name": "Open source",
+              "value": "good"
+            },
+            {
+              "name": "Privacy",
+              "value": "neutral · fullyTransparent"
+            },
+            {
+              "name": "Security",
+              "value": "good"
+            }
+          ]
         },
         "philidor": {
           "value": "8 vaults rated",
@@ -1779,13 +1826,14 @@
     },
     {
       "id": "uniswap-v3",
-      "tvl": 596372029,
+      "tvl": 590751929,
       "feeds": {
         "credora": false,
         "defipunkd": false,
         "defiscan": true,
         "defiscoring": true,
         "ethbeat": false,
+        "ethbeat-crops": true,
         "philidor": true,
         "pigi": true
       },
@@ -1843,6 +1891,27 @@
           ],
           "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security"
         },
+        "ethbeat-crops": {
+          "value": "Censorship resistance: good · Open source: good · Privacy: neutral · fullyTransparent · Security: good",
+          "details": [
+            {
+              "name": "Censorship resistance",
+              "value": "good"
+            },
+            {
+              "name": "Open source",
+              "value": "good"
+            },
+            {
+              "name": "Privacy",
+              "value": "neutral · fullyTransparent"
+            },
+            {
+              "name": "Security",
+              "value": "good"
+            }
+          ]
+        },
         "philidor": {
           "value": "66 vaults rated",
           "details": [
@@ -1875,7 +1944,7 @@
           "summary": "Philidor scores individual vaults rather than protocols. It rates 66 live Ethereum vault(s) of uniswap (version v3)."
         },
         "pigi": {
-          "value": "A 85.1/100",
+          "value": "A 85.04/100",
           "details": [
             {
               "name": "Node rating",
@@ -1883,7 +1952,7 @@
             },
             {
               "name": "Vault score, TVL-weighted",
-              "value": "74.74"
+              "value": "74.6"
             },
             {
               "name": "Weights",
@@ -1896,13 +1965,14 @@
     },
     {
       "id": "uniswap-v4",
-      "tvl": 615377619,
+      "tvl": 615634414,
       "feeds": {
         "credora": false,
         "defipunkd": true,
         "defiscan": false,
         "defiscoring": true,
         "ethbeat": false,
+        "ethbeat-crops": false,
         "philidor": true,
         "pigi": true
       },
@@ -1946,7 +2016,7 @@
             },
             {
               "name": "Liveness",
-              "value": "60"
+              "value": "59"
             },
             {
               "name": "Security",
@@ -1987,7 +2057,7 @@
           "summary": "Philidor scores individual vaults rather than protocols. It rates 39 live Ethereum vault(s) of uniswap (version v4)."
         },
         "pigi": {
-          "value": "B 79.76/100",
+          "value": "B 79.78/100",
           "details": [
             {
               "name": "Node rating",
@@ -1995,7 +2065,7 @@
             },
             {
               "name": "Vault score, TVL-weighted",
-              "value": "77.9"
+              "value": "77.94"
             },
             {
               "name": "Weights",
@@ -2008,13 +2078,14 @@
     },
     {
       "id": "yearn",
-      "tvl": 114755581,
+      "tvl": 114554362,
       "feeds": {
         "credora": false,
         "defipunkd": false,
         "defiscan": false,
         "defiscoring": false,
         "ethbeat": false,
+        "ethbeat-crops": false,
         "philidor": true,
         "pigi": true
       },
@@ -2054,7 +2125,7 @@
           "summary": "Philidor scores individual vaults rather than protocols. It rates 67 live Ethereum vault(s) of yearn (every version it files)."
         },
         "pigi": {
-          "value": "D 51.03/100",
+          "value": "D 51.08/100",
           "details": [
             {
               "name": "Node rating",
@@ -2062,7 +2133,7 @@
             },
             {
               "name": "Vault score, TVL-weighted",
-              "value": "57.07"
+              "value": "57.2"
             },
             {
               "name": "Weights",
@@ -2082,6 +2153,7 @@
         "defiscan": false,
         "defiscoring": false,
         "ethbeat": false,
+        "ethbeat-crops": false,
         "philidor": false,
         "pigi": false
       },
