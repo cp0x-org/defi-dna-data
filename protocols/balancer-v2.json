@@ -17,7 +17,7 @@
       "since": "2026-10-11T16:59:48.502Z"
     },
     "defiscoring": {
-      "value": "35 · red",
+      "value": "33 · red",
       "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security",
       "details": [
         {
@@ -27,8 +27,8 @@
         },
         {
           "name": "Liveness",
-          "value": "51",
-          "description": "tvl_change_7d_pct: -9.64"
+          "value": "43",
+          "description": "tvl_change_7d_pct: -12.96"
         },
         {
           "name": "Security",
@@ -36,7 +36,7 @@
           "description": "Source code unavailable · real: false"
         }
       ],
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "url": "https://defiscoring.com/protocols/balancer-v2",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -48,8 +48,8 @@
           "items": [
             {
               "label": "Score",
-              "value": 35,
-              "display": "35 · red"
+              "value": 33,
+              "display": "33 · red"
             },
             {
               "label": "Trust",
@@ -58,8 +58,8 @@
             },
             {
               "label": "Liveness",
-              "value": 51,
-              "display": "51"
+              "value": 43,
+              "display": "43"
             },
             {
               "label": "Security",
@@ -77,12 +77,17 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-08T05:43:15.466Z"
+      "since": "2026-12-09T02:42:35.189Z"
     },
     "ethbeat": {
       "status": "none",
       "note": "ETHBEAT has no data for Balancer v2.",
       "since": "2026-12-06T23:26:05.998Z"
+    },
+    "ethbeat-crops": {
+      "status": "none",
+      "note": "ETHBEAT CROPS has no data for Balancer v2.",
+      "since": "2026-12-08T05:43:15.466Z"
     },
     "philidor": {
       "status": "none",
@@ -93,11 +98,6 @@
       "status": "none",
       "note": "pigi.finance has no data for Balancer v2.",
       "since": "2026-10-11T16:59:48.502Z"
-    },
-    "ethbeat-crops": {
-      "status": "none",
-      "note": "ETHBEAT CROPS has no data for Balancer v2.",
-      "since": "2026-12-08T05:43:15.466Z"
     }
   }
 }

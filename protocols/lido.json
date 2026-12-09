@@ -904,8 +904,8 @@
         },
         {
           "name": "Liveness",
-          "value": "67",
-          "description": "tvl_change_7d_pct: -13.39"
+          "value": "65",
+          "description": "tvl_change_7d_pct: -13.92"
         },
         {
           "name": "Security",
@@ -913,7 +913,7 @@
           "description": "Source code unavailable · real: false"
         }
       ],
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "url": "https://defiscoring.com/protocols/lido",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -935,8 +935,8 @@
             },
             {
               "label": "Liveness",
-              "value": 67,
-              "display": "67"
+              "value": 65,
+              "display": "65"
             },
             {
               "label": "Security",
@@ -954,7 +954,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-08T05:43:15.466Z"
+      "since": "2026-12-09T02:42:35.189Z"
     },
     "ethbeat": {
       "value": "Minting: Permissionless · Node operators: Hybrid · Backing: Protocol vault · Oracle: 5 of 9 · Exit: Oracle-gated · Upgrades: Lido DAO",
@@ -999,18 +999,18 @@
           "items": [
             {
               "name": "TVL",
-              "value": "$13.86B",
+              "value": "$13.75B",
               "description": "As ETHBEAT reads it."
             },
             {
               "name": "Share of staked ETH",
-              "value": "21.70%",
-              "description": "As of 2026-12-07."
+              "value": "21.67%",
+              "description": "As of 2026-12-08."
             },
             {
               "name": "Rate-implied yield",
               "value": "2.59%",
-              "description": "As of 2026-12-08."
+              "description": "As of 2026-12-09."
             },
             {
               "name": "Tokens",
@@ -1020,6 +1020,11 @@
         }
       ],
       "status": "ok",
+      "since": "2026-12-09T02:42:35.189Z"
+    },
+    "ethbeat-crops": {
+      "status": "none",
+      "note": "ETHBEAT CROPS has no data for Lido.",
       "since": "2026-12-08T05:43:15.466Z"
     },
     "philidor": {
@@ -1028,7 +1033,7 @@
       "since": "2026-10-11T16:59:48.502Z"
     },
     "pigi": {
-      "value": "B 81.11/100",
+      "value": "B 81.12/100",
       "summary": "Lido",
       "details": [
         {
@@ -1038,8 +1043,8 @@
         },
         {
           "name": "Vault score, TVL-weighted",
-          "value": "79.78",
-          "description": "The mean of pigi’s latest scores of the 4 rated Ethereum vault(s) that deposit into lido-protocol, weighted by their 30-day average TVL ($17.16B in all). Weight in the score: 0.4. Vaults by band: A 0, B 1, C 0, D 1, F 2."
+          "value": "79.79",
+          "description": "The mean of pigi’s latest scores of the 4 rated Ethereum vault(s) that deposit into lido-protocol, weighted by their 30-day average TVL ($16.93B in all). Weight in the score: 0.4. Vaults by band: A 0, B 1, C 0, D 1, F 2."
         },
         {
           "name": "Weights",
@@ -1092,7 +1097,7 @@
               "protocol": "Lido",
               "band": "B",
               "score": 80.9,
-              "tvl": 16834725621,
+              "tvl": 16607067668,
               "scored": "2026-12-08"
             },
             {
@@ -1101,7 +1106,7 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 163513365,
+              "tvl": 160957760,
               "scored": "2026-12-08"
             },
             {
@@ -1110,7 +1115,7 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 161310739,
+              "tvl": 158731106,
               "scored": "2026-12-08"
             },
             {
@@ -1119,7 +1124,7 @@
               "protocol": "Mellow",
               "band": "D",
               "score": 41.8,
-              "tvl": 135660,
+              "tvl": 132630,
               "scored": "2026-12-06"
             }
           ]
@@ -1133,12 +1138,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-08T05:43:15.466Z"
-    },
-    "ethbeat-crops": {
-      "status": "none",
-      "note": "ETHBEAT CROPS has no data for Lido.",
-      "since": "2026-12-08T05:43:15.466Z"
+      "since": "2026-12-09T02:42:35.189Z"
     }
   }
 }

@@ -95,7 +95,7 @@
       "since": "2026-10-11T16:59:48.502Z"
     },
     "defiscoring": {
-      "value": "38 · red",
+      "value": "33 · red",
       "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security",
       "details": [
         {
@@ -105,8 +105,8 @@
         },
         {
           "name": "Liveness",
-          "value": "59",
-          "description": "tvl_change_7d_pct: -6.21"
+          "value": "43",
+          "description": "tvl_change_7d_pct: -12.93"
         },
         {
           "name": "Security",
@@ -114,7 +114,7 @@
           "description": "Source code unavailable · real: false"
         }
       ],
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "url": "https://defiscoring.com/protocols/uniswap-v4",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -126,8 +126,8 @@
           "items": [
             {
               "label": "Score",
-              "value": 38,
-              "display": "38 · red"
+              "value": 33,
+              "display": "33 · red"
             },
             {
               "label": "Trust",
@@ -136,8 +136,8 @@
             },
             {
               "label": "Liveness",
-              "value": 59,
-              "display": "59"
+              "value": 43,
+              "display": "43"
             },
             {
               "label": "Security",
@@ -155,12 +155,17 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-08T05:43:15.466Z"
+      "since": "2026-12-09T02:42:35.189Z"
     },
     "ethbeat": {
       "status": "none",
       "note": "ETHBEAT has no data for Uniswap v4.",
       "since": "2026-12-06T23:26:05.998Z"
+    },
+    "ethbeat-crops": {
+      "status": "none",
+      "note": "ETHBEAT CROPS has no data for Uniswap v4.",
+      "since": "2026-12-08T05:43:15.466Z"
     },
     "philidor": {
       "value": "39 vaults rated",
@@ -169,55 +174,55 @@
         {
           "name": "Uniswap V4 ETH/WBTC 0.05%",
           "value": "Core 7.90",
-          "description": "Version v4 · TVL $19.1M · Scored 2026-12-08"
+          "description": "Version v4 · TVL $19.1M · Scored 2026-12-09"
         },
         {
           "name": "Uniswap V4 ETH/USDC 0.05%",
           "value": "Core 7.90",
-          "description": "Version v4 · TVL $17.6M · Scored 2026-12-08"
+          "description": "Version v4 · TVL $17.6M · Scored 2026-12-09"
         },
         {
           "name": "Uniswap V4 ETH/USDC 0.3%",
           "value": "Core 7.90",
-          "description": "Version v4 · TVL $15.2M · Scored 2026-12-08"
+          "description": "Version v4 · TVL $15.2M · Scored 2026-12-09"
         },
         {
           "name": "Uniswap V4 ETH/LINK 0.3%",
           "value": "Core 7.68",
-          "description": "Version v4 · TVL $14.4M · Scored 2026-12-08"
+          "description": "Version v4 · TVL $14.4M · Scored 2026-12-09"
         },
         {
           "name": "Uniswap V4 ETH/USDT 0.3%",
           "value": "Core 7.89",
-          "description": "Version v4 · TVL $13.5M · Scored 2026-12-08"
+          "description": "Version v4 · TVL $13.5M · Scored 2026-12-09"
         },
         {
           "name": "Uniswap V4 WBTC/cbBTC 0.005%",
           "value": "Prime 8.60",
-          "description": "Version v4 · TVL $12.5M · Scored 2026-12-08"
+          "description": "Version v4 · TVL $12.5M · Scored 2026-12-09"
         },
         {
           "name": "Uniswap V4 ETH/USDT 0.05%",
           "value": "Core 7.89",
-          "description": "Version v4 · TVL $11.9M · Scored 2026-12-08"
+          "description": "Version v4 · TVL $11.9M · Scored 2026-12-09"
         },
         {
           "name": "Uniswap V4 ETH/WBTC 0.3%",
           "value": "Core 7.90",
-          "description": "Version v4 · TVL $9.9M · Scored 2026-12-08"
+          "description": "Version v4 · TVL $9.9M · Scored 2026-12-09"
         },
         {
           "name": "Uniswap V4 WBTC/USDC 0.3%",
           "value": "Prime 8.73",
-          "description": "Version v4 · TVL $8.4M · Scored 2026-12-08"
+          "description": "Version v4 · TVL $8.4M · Scored 2026-12-09"
         },
         {
           "name": "Uniswap V4 WBTC/USDT 0.3%",
           "value": "Prime 8.54",
-          "description": "Version v4 · TVL $6.4M · Scored 2026-12-08"
+          "description": "Version v4 · TVL $6.4M · Scored 2026-12-09"
         }
       ],
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "url": "https://analytics.philidor.io/protocols/uniswap",
       "note": "Counted: 39 of the 39 live vault(s) Philidor lists for uniswap under version v4. No vault stands in for the protocol and nothing is averaged — Philidor publishes no protocol-level score.",
       "blocks": [
@@ -297,7 +302,7 @@
               "tier": "Core",
               "score": 7.9,
               "tvl": 19095399,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 ETH/USDC 0.05%",
@@ -307,7 +312,7 @@
               "tier": "Core",
               "score": 7.9,
               "tvl": 17631764,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 ETH/USDC 0.3%",
@@ -317,7 +322,7 @@
               "tier": "Core",
               "score": 7.9,
               "tvl": 15222729,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 ETH/LINK 0.3%",
@@ -327,7 +332,7 @@
               "tier": "Core",
               "score": 7.68,
               "tvl": 14393097,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 ETH/USDT 0.3%",
@@ -337,7 +342,7 @@
               "tier": "Core",
               "score": 7.89,
               "tvl": 13490828,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 WBTC/cbBTC 0.005%",
@@ -347,7 +352,7 @@
               "tier": "Prime",
               "score": 8.6,
               "tvl": 12533638,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 ETH/USDT 0.05%",
@@ -357,7 +362,7 @@
               "tier": "Core",
               "score": 7.89,
               "tvl": 11923845,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 ETH/WBTC 0.3%",
@@ -367,7 +372,7 @@
               "tier": "Core",
               "score": 7.9,
               "tvl": 9901134,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 WBTC/USDC 0.3%",
@@ -377,7 +382,7 @@
               "tier": "Prime",
               "score": 8.73,
               "tvl": 8426233,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 WBTC/USDT 0.3%",
@@ -387,7 +392,7 @@
               "tier": "Prime",
               "score": 8.54,
               "tvl": 6436064,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 ETH/UNI 0.3%",
@@ -397,7 +402,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 6395397,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 USDC/cbBTC 0.3%",
@@ -407,7 +412,7 @@
               "tier": "Prime",
               "score": 8.79,
               "tvl": 3837554,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 WBTC/cbBTC 0.01%",
@@ -417,7 +422,7 @@
               "tier": "Prime",
               "score": 8.6,
               "tvl": 3178829,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 UNI/USDC 0.3%",
@@ -427,7 +432,7 @@
               "tier": "Core",
               "score": 7.9,
               "tvl": 3163567,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 GHO/USDC 0.05%",
@@ -437,7 +442,7 @@
               "tier": "Prime",
               "score": 8.74,
               "tvl": 3035656,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 sUSDe/USDT 0.008%",
@@ -447,7 +452,7 @@
               "tier": "Core",
               "score": 7.9,
               "tvl": 2814320,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 WBTC/USDC 0.05%",
@@ -457,7 +462,7 @@
               "tier": "Prime",
               "score": 8.73,
               "tvl": 2537622,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 EURC/USDC 0.03%",
@@ -467,7 +472,7 @@
               "tier": "Prime",
               "score": 8.79,
               "tvl": 1758087,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 USDe/USDT 0.0045%",
@@ -477,7 +482,7 @@
               "tier": "Core",
               "score": 7.9,
               "tvl": 1341416,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 WBTC/wstETH 0.25%",
@@ -487,7 +492,7 @@
               "tier": "Prime",
               "score": 8.58,
               "tvl": 1283739,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 WBTC/wstETH 0.23%",
@@ -497,7 +502,7 @@
               "tier": "Prime",
               "score": 8.58,
               "tvl": 1122807,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 ETH/USDT 2%",
@@ -507,7 +512,7 @@
               "tier": "Core",
               "score": 7.89,
               "tvl": 1061821,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 eUSD/USDC 0%",
@@ -517,7 +522,7 @@
               "tier": "Prime",
               "score": 8.43,
               "tvl": 1000055,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 LINK/USDC 0.3%",
@@ -527,7 +532,7 @@
               "tier": "Prime",
               "score": 8.52,
               "tvl": 797170,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 ETH/DAI 0.3%",
@@ -537,7 +542,7 @@
               "tier": "Core",
               "score": 7.9,
               "tvl": 579519,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 USDC/USDT 0.01%",
@@ -547,7 +552,7 @@
               "tier": "Prime",
               "score": 8.73,
               "tvl": 403179,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 EURC/USDC 0.025%",
@@ -557,7 +562,7 @@
               "tier": "Prime",
               "score": 8.79,
               "tvl": 240719,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 ETH/stETH 0.08%",
@@ -567,7 +572,7 @@
               "tier": "Core",
               "score": 7.9,
               "tvl": 233037,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 USDC/WETH 0.05%",
@@ -577,7 +582,7 @@
               "tier": "Prime",
               "score": 8.77,
               "tvl": 202963,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 EURC/USDC 0.05%",
@@ -587,7 +592,7 @@
               "tier": "Prime",
               "score": 8.79,
               "tvl": 187384,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 GHO/USDT 0.01%",
@@ -597,7 +602,7 @@
               "tier": "Prime",
               "score": 8.55,
               "tvl": 172256,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 USDe/USDT 0.0063%",
@@ -607,7 +612,7 @@
               "tier": "Core",
               "score": 7.9,
               "tvl": 163209,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 UNI/USDT 0.3%",
@@ -617,7 +622,7 @@
               "tier": "Core",
               "score": 7.9,
               "tvl": 159715,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 ETH/EURC 1%",
@@ -627,7 +632,7 @@
               "tier": "Core",
               "score": 7.9,
               "tvl": 151016,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 ETH/WBTC 0.01%",
@@ -637,7 +642,7 @@
               "tier": "Core",
               "score": 7.9,
               "tvl": 144238,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 ETH/stETH 0.1%",
@@ -647,7 +652,7 @@
               "tier": "Core",
               "score": 7.9,
               "tvl": 137645,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 WBTC/wstETH 0.3%",
@@ -657,7 +662,7 @@
               "tier": "Prime",
               "score": 8.58,
               "tvl": 116316,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 ETH/wstETH 0.01%",
@@ -667,7 +672,7 @@
               "tier": "Core",
               "score": 7.9,
               "tvl": 113038,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Uniswap V4 USDC/weETH 0.25%",
@@ -677,16 +682,16 @@
               "tier": "Prime",
               "score": 8.63,
               "tvl": 102816,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             }
           ]
         }
       ],
       "status": "ok",
-      "since": "2026-12-08T05:43:15.466Z"
+      "since": "2026-12-09T02:42:35.189Z"
     },
     "pigi": {
-      "value": "B 79.78/100",
+      "value": "B 79.79/100",
       "summary": "Uniswap v4 — the Ethereum PoolManager singleton; hookless pools only",
       "details": [
         {
@@ -696,8 +701,8 @@
         },
         {
           "name": "Vault score, TVL-weighted",
-          "value": "77.94",
-          "description": "The mean of pigi’s latest scores of the 5 rated Ethereum vault(s) that deposit into uniswap-v4, weighted by their 30-day average TVL ($222.9M in all). Weight in the score: 0.4. Vaults by band: A 0, B 3, C 2, D 0, F 0."
+          "value": "77.98",
+          "description": "The mean of pigi’s latest scores of the 5 rated Ethereum vault(s) that deposit into uniswap-v4, weighted by their 30-day average TVL ($222.3M in all). Weight in the score: 0.4. Vaults by band: A 0, B 3, C 2, D 0, F 0."
         },
         {
           "name": "Weights",
@@ -750,7 +755,7 @@
               "protocol": "Uniswap v4",
               "band": "B",
               "score": 80.9,
-              "tvl": 100119208,
+              "tvl": 100119228,
               "scored": "2026-12-08"
             },
             {
@@ -759,7 +764,7 @@
               "protocol": "Uniswap v4",
               "band": "B",
               "score": 76.5,
-              "tvl": 53167498,
+              "tvl": 53000978,
               "scored": "2026-12-08"
             },
             {
@@ -768,7 +773,7 @@
               "protocol": "Uniswap v4",
               "band": "B",
               "score": 80.2,
-              "tvl": 49994683,
+              "tvl": 49995130,
               "scored": "2026-12-08"
             },
             {
@@ -777,7 +782,7 @@
               "protocol": "Uniswap v4",
               "band": "C",
               "score": 60.13,
-              "tvl": 10487385,
+              "tvl": 10165736,
               "scored": "2026-12-08"
             },
             {
@@ -786,7 +791,7 @@
               "protocol": "Uniswap v4",
               "band": "C",
               "score": 62.13,
-              "tvl": 9176652,
+              "tvl": 9009697,
               "scored": "2026-12-08"
             }
           ]
@@ -800,12 +805,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-08T05:43:15.466Z"
-    },
-    "ethbeat-crops": {
-      "status": "none",
-      "note": "ETHBEAT CROPS has no data for Uniswap v4.",
-      "since": "2026-12-08T05:43:15.466Z"
+      "since": "2026-12-09T02:42:35.189Z"
     }
   }
 }

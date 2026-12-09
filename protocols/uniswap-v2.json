@@ -219,7 +219,7 @@
         {
           "name": "Liveness",
           "value": "44",
-          "description": "tvl_change_7d_pct: -12.56"
+          "description": "tvl_change_7d_pct: -12.58"
         },
         {
           "name": "Security",
@@ -227,7 +227,7 @@
           "description": "Source code unavailable · real: false"
         }
       ],
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "url": "https://defiscoring.com/protocols/uniswap-v2",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -268,220 +268,12 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-08T05:43:15.466Z"
+      "since": "2026-12-09T02:42:35.189Z"
     },
     "ethbeat": {
       "status": "none",
       "note": "ETHBEAT has no data for Uniswap v2.",
       "since": "2026-12-06T23:26:05.998Z"
-    },
-    "philidor": {
-      "value": "8 vaults rated",
-      "summary": "Philidor scores individual vaults rather than protocols. It rates 8 live Ethereum vault(s) of uniswap (version v2).",
-      "details": [
-        {
-          "name": "Uniswap V2 USDC/WETH",
-          "value": "Prime 8.57",
-          "description": "Version v2 · TVL $15.6M · Scored 2026-12-08"
-        },
-        {
-          "name": "Uniswap V2 WETH/USDT",
-          "value": "Prime 8.38",
-          "description": "Version v2 · TVL $11.3M · Scored 2026-12-08"
-        },
-        {
-          "name": "Uniswap V2 DAI/WETH",
-          "value": "Prime 8.52",
-          "description": "Version v2 · TVL $5.9M · Scored 2026-12-08"
-        },
-        {
-          "name": "Uniswap V2 WBTC/WETH",
-          "value": "Prime 8.39",
-          "description": "Version v2 · TVL $5.1M · Scored 2026-12-08"
-        },
-        {
-          "name": "Uniswap V2 USDC/USDT",
-          "value": "Prime 8.53",
-          "description": "Version v2 · TVL $2.4M · Scored 2026-12-08"
-        },
-        {
-          "name": "Uniswap V2 UNI/WETH",
-          "value": "Core 7.80",
-          "description": "Version v2 · TVL $2.1M · Scored 2026-12-08"
-        },
-        {
-          "name": "Uniswap V2 DAI/USDC",
-          "value": "Prime 8.67",
-          "description": "Version v2 · TVL $856K · Scored 2026-12-08"
-        },
-        {
-          "name": "Uniswap V2 LINK/WETH",
-          "value": "Core 7.90",
-          "description": "Version v2 · TVL $844K · Scored 2026-12-08"
-        }
-      ],
-      "updatedAt": "2026-12-08",
-      "url": "https://analytics.philidor.io/protocols/uniswap",
-      "note": "Counted: 8 of the 8 live vault(s) Philidor lists for uniswap under version v2. No vault stands in for the protocol and nothing is averaged — Philidor publishes no protocol-level score.",
-      "blocks": [
-        {
-          "type": "facts",
-          "items": [
-            {
-              "name": "Philidor protocol",
-              "value": "uniswap"
-            },
-            {
-              "name": "Versions",
-              "value": "v2"
-            },
-            {
-              "name": "Vaults listed",
-              "value": "8"
-            },
-            {
-              "name": "Vaults live",
-              "value": "8"
-            },
-            {
-              "name": "Vaults shut down",
-              "value": "0"
-            },
-            {
-              "name": "Vaults rated",
-              "value": "8"
-            }
-          ]
-        },
-        {
-          "type": "table",
-          "title": "Vaults (8)",
-          "note": "Score is out of 10, as Philidor publishes it; the bar only shows its length.",
-          "columns": [
-            {
-              "key": "name",
-              "label": "Vault",
-              "href": "url"
-            },
-            {
-              "key": "version",
-              "label": "Version"
-            },
-            {
-              "key": "curator",
-              "label": "Curator"
-            },
-            {
-              "key": "tier",
-              "label": "Tier"
-            },
-            {
-              "key": "score",
-              "label": "Score",
-              "format": "bar",
-              "max": 10
-            },
-            {
-              "key": "tvl",
-              "label": "TVL",
-              "format": "usd"
-            },
-            {
-              "key": "scored",
-              "label": "Scored"
-            }
-          ],
-          "rows": [
-            {
-              "name": "Uniswap V2 USDC/WETH",
-              "url": "https://analytics.philidor.io/vault/ethereum/0xb4e16d0168e52d35cacd2c6185b44281ec28c9dc",
-              "version": "v2",
-              "curator": null,
-              "tier": "Prime",
-              "score": 8.57,
-              "tvl": 15586014,
-              "scored": "2026-12-08"
-            },
-            {
-              "name": "Uniswap V2 WETH/USDT",
-              "url": "https://analytics.philidor.io/vault/ethereum/0x0d4a11d5eeaac28ec3f61d100daf4d40471f1852",
-              "version": "v2",
-              "curator": null,
-              "tier": "Prime",
-              "score": 8.38,
-              "tvl": 11296807,
-              "scored": "2026-12-08"
-            },
-            {
-              "name": "Uniswap V2 DAI/WETH",
-              "url": "https://analytics.philidor.io/vault/ethereum/0xa478c2975ab1ea89e8196811f51a7b7ade33eb11",
-              "version": "v2",
-              "curator": null,
-              "tier": "Prime",
-              "score": 8.52,
-              "tvl": 5899345,
-              "scored": "2026-12-08"
-            },
-            {
-              "name": "Uniswap V2 WBTC/WETH",
-              "url": "https://analytics.philidor.io/vault/ethereum/0xbb2b8038a1640196fbe3e38816f3e67cba72d940",
-              "version": "v2",
-              "curator": null,
-              "tier": "Prime",
-              "score": 8.39,
-              "tvl": 5104679,
-              "scored": "2026-12-08"
-            },
-            {
-              "name": "Uniswap V2 USDC/USDT",
-              "url": "https://analytics.philidor.io/vault/ethereum/0x3041cbd36888becc7bbcbc0045e3b1f144466f5f",
-              "version": "v2",
-              "curator": null,
-              "tier": "Prime",
-              "score": 8.53,
-              "tvl": 2423167,
-              "scored": "2026-12-08"
-            },
-            {
-              "name": "Uniswap V2 UNI/WETH",
-              "url": "https://analytics.philidor.io/vault/ethereum/0xd3d2e2692501a5c9ca623199d38826e513033a17",
-              "version": "v2",
-              "curator": null,
-              "tier": "Core",
-              "score": 7.8,
-              "tvl": 2064492,
-              "scored": "2026-12-08"
-            },
-            {
-              "name": "Uniswap V2 DAI/USDC",
-              "url": "https://analytics.philidor.io/vault/ethereum/0xae461ca67b15dc8dc81ce7615e0320da1a9ab8d5",
-              "version": "v2",
-              "curator": null,
-              "tier": "Prime",
-              "score": 8.67,
-              "tvl": 855541,
-              "scored": "2026-12-08"
-            },
-            {
-              "name": "Uniswap V2 LINK/WETH",
-              "url": "https://analytics.philidor.io/vault/ethereum/0xa2107fa5b38d9bbd2c461d6edf11b11a50f6b974",
-              "version": "v2",
-              "curator": null,
-              "tier": "Core",
-              "score": 7.9,
-              "tvl": 843735,
-              "scored": "2026-12-08"
-            }
-          ]
-        }
-      ],
-      "status": "ok",
-      "since": "2026-12-08T05:43:15.466Z"
-    },
-    "pigi": {
-      "status": "none",
-      "note": "pigi.finance has no data for Uniswap v2.",
-      "since": "2026-10-11T16:59:48.502Z"
     },
     "ethbeat-crops": {
       "value": "Censorship resistance: good · Open source: good · Privacy: neutral · fullyTransparent · Security: good",
@@ -642,6 +434,214 @@
       ],
       "status": "ok",
       "since": "2026-12-08T05:43:15.466Z"
+    },
+    "philidor": {
+      "value": "8 vaults rated",
+      "summary": "Philidor scores individual vaults rather than protocols. It rates 8 live Ethereum vault(s) of uniswap (version v2).",
+      "details": [
+        {
+          "name": "Uniswap V2 USDC/WETH",
+          "value": "Prime 8.57",
+          "description": "Version v2 · TVL $15.5M · Scored 2026-12-09"
+        },
+        {
+          "name": "Uniswap V2 WETH/USDT",
+          "value": "Prime 8.38",
+          "description": "Version v2 · TVL $11.2M · Scored 2026-12-09"
+        },
+        {
+          "name": "Uniswap V2 DAI/WETH",
+          "value": "Prime 8.52",
+          "description": "Version v2 · TVL $5.9M · Scored 2026-12-09"
+        },
+        {
+          "name": "Uniswap V2 WBTC/WETH",
+          "value": "Prime 8.39",
+          "description": "Version v2 · TVL $5.1M · Scored 2026-12-09"
+        },
+        {
+          "name": "Uniswap V2 USDC/USDT",
+          "value": "Prime 8.53",
+          "description": "Version v2 · TVL $2.4M · Scored 2026-12-09"
+        },
+        {
+          "name": "Uniswap V2 UNI/WETH",
+          "value": "Core 7.80",
+          "description": "Version v2 · TVL $2.0M · Scored 2026-12-09"
+        },
+        {
+          "name": "Uniswap V2 DAI/USDC",
+          "value": "Prime 8.67",
+          "description": "Version v2 · TVL $856K · Scored 2026-12-09"
+        },
+        {
+          "name": "Uniswap V2 LINK/WETH",
+          "value": "Core 7.90",
+          "description": "Version v2 · TVL $828K · Scored 2026-12-09"
+        }
+      ],
+      "updatedAt": "2026-12-09",
+      "url": "https://analytics.philidor.io/protocols/uniswap",
+      "note": "Counted: 8 of the 8 live vault(s) Philidor lists for uniswap under version v2. No vault stands in for the protocol and nothing is averaged — Philidor publishes no protocol-level score.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Philidor protocol",
+              "value": "uniswap"
+            },
+            {
+              "name": "Versions",
+              "value": "v2"
+            },
+            {
+              "name": "Vaults listed",
+              "value": "8"
+            },
+            {
+              "name": "Vaults live",
+              "value": "8"
+            },
+            {
+              "name": "Vaults shut down",
+              "value": "0"
+            },
+            {
+              "name": "Vaults rated",
+              "value": "8"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Vaults (8)",
+          "note": "Score is out of 10, as Philidor publishes it; the bar only shows its length.",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Vault",
+              "href": "url"
+            },
+            {
+              "key": "version",
+              "label": "Version"
+            },
+            {
+              "key": "curator",
+              "label": "Curator"
+            },
+            {
+              "key": "tier",
+              "label": "Tier"
+            },
+            {
+              "key": "score",
+              "label": "Score",
+              "format": "bar",
+              "max": 10
+            },
+            {
+              "key": "tvl",
+              "label": "TVL",
+              "format": "usd"
+            },
+            {
+              "key": "scored",
+              "label": "Scored"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Uniswap V2 USDC/WETH",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xb4e16d0168e52d35cacd2c6185b44281ec28c9dc",
+              "version": "v2",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.57,
+              "tvl": 15501316,
+              "scored": "2026-12-09"
+            },
+            {
+              "name": "Uniswap V2 WETH/USDT",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x0d4a11d5eeaac28ec3f61d100daf4d40471f1852",
+              "version": "v2",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.38,
+              "tvl": 11233676,
+              "scored": "2026-12-09"
+            },
+            {
+              "name": "Uniswap V2 DAI/WETH",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xa478c2975ab1ea89e8196811f51a7b7ade33eb11",
+              "version": "v2",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.52,
+              "tvl": 5866316,
+              "scored": "2026-12-09"
+            },
+            {
+              "name": "Uniswap V2 WBTC/WETH",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xbb2b8038a1640196fbe3e38816f3e67cba72d940",
+              "version": "v2",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.39,
+              "tvl": 5111373,
+              "scored": "2026-12-09"
+            },
+            {
+              "name": "Uniswap V2 USDC/USDT",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x3041cbd36888becc7bbcbc0045e3b1f144466f5f",
+              "version": "v2",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.53,
+              "tvl": 2423095,
+              "scored": "2026-12-09"
+            },
+            {
+              "name": "Uniswap V2 UNI/WETH",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xd3d2e2692501a5c9ca623199d38826e513033a17",
+              "version": "v2",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.8,
+              "tvl": 2028130,
+              "scored": "2026-12-09"
+            },
+            {
+              "name": "Uniswap V2 DAI/USDC",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xae461ca67b15dc8dc81ce7615e0320da1a9ab8d5",
+              "version": "v2",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.67,
+              "tvl": 855723,
+              "scored": "2026-12-09"
+            },
+            {
+              "name": "Uniswap V2 LINK/WETH",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xa2107fa5b38d9bbd2c461d6edf11b11a50f6b974",
+              "version": "v2",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.9,
+              "tvl": 828357,
+              "scored": "2026-12-09"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-09T02:42:35.189Z"
+    },
+    "pigi": {
+      "status": "none",
+      "note": "pigi.finance has no data for Uniswap v2.",
+      "since": "2026-10-11T16:59:48.502Z"
     }
   }
 }

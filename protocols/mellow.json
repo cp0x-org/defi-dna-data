@@ -27,8 +27,8 @@
         },
         {
           "name": "Liveness",
-          "value": "40",
-          "description": "tvl_change_7d_pct: -13.98"
+          "value": "41",
+          "description": "tvl_change_7d_pct: -13.79"
         },
         {
           "name": "Security",
@@ -36,7 +36,7 @@
           "description": "Source code unavailable · real: false"
         }
       ],
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "url": "https://defiscoring.com/protocols/mellow",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -58,8 +58,8 @@
             },
             {
               "label": "Liveness",
-              "value": 40,
-              "display": "40"
+              "value": 41,
+              "display": "41"
             },
             {
               "label": "Security",
@@ -77,12 +77,17 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-08T05:43:15.466Z"
+      "since": "2026-12-09T02:42:35.189Z"
     },
     "ethbeat": {
       "status": "none",
       "note": "ETHBEAT has no data for Mellow.",
       "since": "2026-12-06T23:26:05.998Z"
+    },
+    "ethbeat-crops": {
+      "status": "none",
+      "note": "ETHBEAT CROPS has no data for Mellow.",
+      "since": "2026-12-08T05:43:15.466Z"
     },
     "philidor": {
       "status": "none",
@@ -100,8 +105,8 @@
         },
         {
           "name": "Vault score, TVL-weighted",
-          "value": "23",
-          "description": "The mean of pigi’s latest scores of the 6 rated Ethereum vault(s) that deposit into mellow-core, weighted by their 30-day average TVL ($443.2M in all). Weight in the score: 0.4. Vaults by band: A 0, B 0, C 0, D 1, F 5."
+          "value": "23.01",
+          "description": "The mean of pigi’s latest scores of the 6 rated Ethereum vault(s) that deposit into mellow-core, weighted by their 30-day average TVL ($437.5M in all). Weight in the score: 0.4. Vaults by band: A 0, B 0, C 0, D 1, F 5."
         },
         {
           "name": "Weights",
@@ -154,7 +159,7 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 163513365,
+              "tvl": 160957760,
               "scored": "2026-12-08"
             },
             {
@@ -163,7 +168,7 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 161310739,
+              "tvl": 158731106,
               "scored": "2026-12-08"
             },
             {
@@ -172,7 +177,7 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 58903155,
+              "tvl": 58623188,
               "scored": "2026-12-08"
             },
             {
@@ -181,7 +186,7 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 30,
-              "tvl": 55151819,
+              "tvl": 54868371,
               "scored": "2026-12-08"
             },
             {
@@ -190,7 +195,7 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 4137166,
+              "tvl": 4137729,
               "scored": "2026-12-08"
             },
             {
@@ -199,7 +204,7 @@
               "protocol": "Mellow",
               "band": "D",
               "score": 41.8,
-              "tvl": 135660,
+              "tvl": 132630,
               "scored": "2026-12-06"
             }
           ]
@@ -213,12 +218,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-08T05:43:15.466Z"
-    },
-    "ethbeat-crops": {
-      "status": "none",
-      "note": "ETHBEAT CROPS has no data for Mellow.",
-      "since": "2026-12-08T05:43:15.466Z"
+      "since": "2026-12-09T02:42:35.189Z"
     }
   }
 }

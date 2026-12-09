@@ -87,7 +87,7 @@
       "since": "2026-10-11T16:59:48.502Z"
     },
     "defiscoring": {
-      "value": "22 · red",
+      "value": "24 · red",
       "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security",
       "details": [
         {
@@ -97,8 +97,8 @@
         },
         {
           "name": "Liveness",
-          "value": "74",
-          "description": "tvl_change_7d_pct: -10.34"
+          "value": "80",
+          "description": "tvl_change_7d_pct: -8.2"
         },
         {
           "name": "Security",
@@ -106,7 +106,7 @@
           "description": "Source code unavailable · real: false"
         }
       ],
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "url": "https://defiscoring.com/protocols/pendle",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -118,8 +118,8 @@
           "items": [
             {
               "label": "Score",
-              "value": 22,
-              "display": "22 · red"
+              "value": 24,
+              "display": "24 · red"
             },
             {
               "label": "Trust",
@@ -128,8 +128,8 @@
             },
             {
               "label": "Liveness",
-              "value": 74,
-              "display": "74"
+              "value": 80,
+              "display": "80"
             },
             {
               "label": "Security",
@@ -147,12 +147,17 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-08T05:43:15.466Z"
+      "since": "2026-12-09T02:42:35.189Z"
     },
     "ethbeat": {
       "status": "none",
       "note": "ETHBEAT has no data for Pendle.",
       "since": "2026-12-06T23:26:05.998Z"
+    },
+    "ethbeat-crops": {
+      "status": "none",
+      "note": "ETHBEAT CROPS has no data for Pendle.",
+      "since": "2026-12-08T05:43:15.466Z"
     },
     "philidor": {
       "status": "none",
@@ -163,11 +168,6 @@
       "status": "none",
       "note": "pigi.finance has no data for Pendle.",
       "since": "2026-10-11T16:59:48.502Z"
-    },
-    "ethbeat-crops": {
-      "status": "none",
-      "note": "ETHBEAT CROPS has no data for Pendle.",
-      "since": "2026-12-08T05:43:15.466Z"
     }
   }
 }
