@@ -17,7 +17,7 @@
       "since": "2026-10-11T16:59:48.502Z"
     },
     "defiscoring": {
-      "value": "12 · red",
+      "value": "16 · red",
       "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security",
       "details": [
         {
@@ -27,8 +27,8 @@
         },
         {
           "name": "Liveness",
-          "value": "41",
-          "description": "tvl_change_7d_pct: -13.79"
+          "value": "52",
+          "description": "tvl_change_7d_pct: -9.11"
         },
         {
           "name": "Security",
@@ -48,8 +48,8 @@
           "items": [
             {
               "label": "Score",
-              "value": 12,
-              "display": "12 · red"
+              "value": 16,
+              "display": "16 · red"
             },
             {
               "label": "Trust",
@@ -58,8 +58,8 @@
             },
             {
               "label": "Liveness",
-              "value": 41,
-              "display": "41"
+              "value": 52,
+              "display": "52"
             },
             {
               "label": "Security",
@@ -77,7 +77,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-09T02:42:35.189Z"
+      "since": "2026-12-09T19:04:02.472Z"
     },
     "ethbeat": {
       "status": "none",
@@ -114,7 +114,7 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-09",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: mellow-core. Vault score counts Ethereum vaults only.",
       "blocks": [
@@ -160,7 +160,7 @@
               "band": "F",
               "score": 22,
               "tvl": 160957760,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Lido Earn ETH",
@@ -169,7 +169,7 @@
               "band": "F",
               "score": 22,
               "tvl": 158731106,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Lido Earn USD",
@@ -178,7 +178,7 @@
               "band": "F",
               "score": 22,
               "tvl": 58623188,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Experimental earnUSD",
@@ -187,7 +187,7 @@
               "band": "F",
               "score": 30,
               "tvl": 54868371,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Conservative earnUSD",
@@ -196,7 +196,7 @@
               "band": "F",
               "score": 22,
               "tvl": 4137729,
-              "scored": "2026-12-08"
+              "scored": "2026-12-09"
             },
             {
               "name": "Theoriq AlphaVault ETH",
@@ -218,7 +218,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-09T02:42:35.189Z"
+      "since": "2026-12-09T19:04:02.472Z"
     }
   }
 }
