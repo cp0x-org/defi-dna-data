@@ -95,7 +95,7 @@
       "since": "2026-10-11T16:59:48.502Z"
     },
     "defiscoring": {
-      "value": "34 · red",
+      "value": "38 · red",
       "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security",
       "details": [
         {
@@ -105,8 +105,8 @@
         },
         {
           "name": "Liveness",
-          "value": "46",
-          "description": "tvl_change_7d_pct: -11.79"
+          "value": "59",
+          "description": "tvl_change_7d_pct: -6.46"
         },
         {
           "name": "Security",
@@ -114,7 +114,7 @@
           "description": "Source code unavailable · real: false"
         }
       ],
-      "updatedAt": "2026-12-09",
+      "updatedAt": "2026-12-10",
       "url": "https://defiscoring.com/protocols/morpho-blue",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -126,8 +126,8 @@
           "items": [
             {
               "label": "Score",
-              "value": 34,
-              "display": "34 · red"
+              "value": 38,
+              "display": "38 · red"
             },
             {
               "label": "Trust",
@@ -136,8 +136,8 @@
             },
             {
               "label": "Liveness",
-              "value": 46,
-              "display": "46"
+              "value": 59,
+              "display": "59"
             },
             {
               "label": "Security",
@@ -155,7 +155,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-09T19:04:02.472Z"
+      "since": "2026-12-10T20:58:31.504Z"
     },
     "ethbeat": {
       "status": "none",
@@ -173,7 +173,7 @@
       "since": "2026-10-11T16:59:48.502Z"
     },
     "pigi": {
-      "value": "B 71.01/100",
+      "value": "B 70.99/100",
       "summary": "Morpho Blue — Ethereum (primitive only)",
       "details": [
         {
@@ -183,8 +183,8 @@
         },
         {
           "name": "Vault score, TVL-weighted",
-          "value": "39.53",
-          "description": "The mean of pigi’s latest scores of the 111 rated Ethereum vault(s) that deposit into morpho-blue-ethereum, weighted by their 30-day average TVL ($2.58B in all). Weight in the score: 0.4. Vaults by band: A 0, B 17, C 44, D 7, F 43. 2 vault(s) left out as stale (no rating for over a week)."
+          "value": "39.48",
+          "description": "The mean of pigi’s latest scores of the 111 rated Ethereum vault(s) that deposit into morpho-blue-ethereum, weighted by their 30-day average TVL ($2.55B in all). Weight in the score: 0.4. Vaults by band: A 0, B 17, C 43, D 8, F 43. 2 vault(s) left out as stale (no rating for over a week)."
         },
         {
           "name": "Weights",
@@ -192,7 +192,7 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2026-12-09",
+      "updatedAt": "2026-12-10",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: morpho-blue-ethereum. Vault score counts Ethereum vaults only. Top 100 vaults by TVL shown, 11 more at pigi.",
       "blocks": [
@@ -237,8 +237,8 @@
               "protocol": "Morpho v2",
               "band": "F",
               "score": 22,
-              "tvl": 351241226,
-              "scored": "2026-12-09"
+              "tvl": 350230859,
+              "scored": "2026-12-10"
             },
             {
               "name": "Sentora RLUSD Main",
@@ -246,17 +246,8 @@
               "protocol": "Morpho v2",
               "band": "F",
               "score": 22,
-              "tvl": 332316106,
-              "scored": "2026-12-09"
-            },
-            {
-              "name": "Mellow stRATEGY",
-              "url": "https://app.pigi.finance/vault/100010",
-              "protocol": "Mellow",
-              "band": "F",
-              "score": 22,
-              "tvl": 160957760,
-              "scored": "2026-12-09"
+              "tvl": 326715728,
+              "scored": "2026-12-10"
             },
             {
               "name": "Steakhouse Prime EURCV",
@@ -264,8 +255,17 @@
               "protocol": "Morpho v2",
               "band": "B",
               "score": 78.5,
-              "tvl": 158828533,
-              "scored": "2026-12-09"
+              "tvl": 158918887,
+              "scored": "2026-12-10"
+            },
+            {
+              "name": "Mellow stRATEGY",
+              "url": "https://app.pigi.finance/vault/100010",
+              "protocol": "Mellow",
+              "band": "F",
+              "score": 22,
+              "tvl": 158573785,
+              "scored": "2026-12-10"
             },
             {
               "name": "Lido Earn ETH",
@@ -273,8 +273,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 158731106,
-              "scored": "2026-12-09"
+              "tvl": 156376866,
+              "scored": "2026-12-10"
             },
             {
               "name": "Sentora PRIME Main",
@@ -282,8 +282,8 @@
               "protocol": "Morpho v2",
               "band": "F",
               "score": 33,
-              "tvl": 148989495,
-              "scored": "2026-12-09"
+              "tvl": 145928389,
+              "scored": "2026-12-10"
             },
             {
               "name": "Steakhouse Prime USDC (Ethereum Mainnet)",
@@ -291,8 +291,8 @@
               "protocol": "Morpho v2",
               "band": "B",
               "score": 75.8,
-              "tvl": 119470801,
-              "scored": "2026-12-09"
+              "tvl": 118251975,
+              "scored": "2026-12-10"
             },
             {
               "name": "Gauntlet USDC Prime (Ethereum Mainnet · gtusdcp)",
@@ -300,8 +300,8 @@
               "protocol": "Morpho v2",
               "band": "C",
               "score": 68.8,
-              "tvl": 95192825,
-              "scored": "2026-12-09"
+              "tvl": 93915994,
+              "scored": "2026-12-10"
             },
             {
               "name": "Sentora Huma PST Main",
@@ -309,8 +309,8 @@
               "protocol": "Morpho v2",
               "band": "F",
               "score": 33,
-              "tvl": 87050771,
-              "scored": "2026-12-09"
+              "tvl": 86691172,
+              "scored": "2026-12-10"
             },
             {
               "name": "Steakhouse USDT",
@@ -318,8 +318,8 @@
               "protocol": "Morpho",
               "band": "F",
               "score": 17,
-              "tvl": 71611769,
-              "scored": "2026-12-09"
+              "tvl": 71384428,
+              "scored": "2026-12-10"
             },
             {
               "name": "Steakhouse Prime USDT",
@@ -327,8 +327,8 @@
               "protocol": "Morpho v2",
               "band": "B",
               "score": 78.2,
-              "tvl": 69917690,
-              "scored": "2026-12-09"
+              "tvl": 68898647,
+              "scored": "2026-12-10"
             },
             {
               "name": "Steakhouse USDC (Ethereum Mainnet)",
@@ -336,8 +336,8 @@
               "protocol": "Morpho",
               "band": "F",
               "score": 17,
-              "tvl": 65228530,
-              "scored": "2026-12-09"
+              "tvl": 64741202,
+              "scored": "2026-12-10"
             },
             {
               "name": "Lido Earn USD",
@@ -345,8 +345,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 58623188,
-              "scored": "2026-12-09"
+              "tvl": 58497334,
+              "scored": "2026-12-10"
             },
             {
               "name": "Spark Blue Chip USDT Vault",
@@ -354,8 +354,8 @@
               "protocol": "Morpho v2",
               "band": "C",
               "score": 65.8,
-              "tvl": 43230649,
-              "scored": "2026-12-09"
+              "tvl": 41930295,
+              "scored": "2026-12-10"
             },
             {
               "name": "Wintermute USDC Select",
@@ -363,8 +363,8 @@
               "protocol": "Morpho v2",
               "band": "D",
               "score": 41.25,
-              "tvl": 40133593,
-              "scored": "2026-12-09"
+              "tvl": 39822144,
+              "scored": "2026-12-10"
             },
             {
               "name": "Steakhouse High Yield USDC (Ethereum Mainnet)",
@@ -372,8 +372,8 @@
               "protocol": "Morpho v2",
               "band": "F",
               "score": 17,
-              "tvl": 38413613,
-              "scored": "2026-12-09"
+              "tvl": 38274834,
+              "scored": "2026-12-10"
             },
             {
               "name": "sky.money USDT Savings",
@@ -381,8 +381,8 @@
               "protocol": "Morpho v2",
               "band": "C",
               "score": 65,
-              "tvl": 36195644,
-              "scored": "2026-12-09"
+              "tvl": 35108241,
+              "scored": "2026-12-10"
             },
             {
               "name": "RockawayX USDC Yield",
@@ -390,8 +390,8 @@
               "protocol": "Morpho v2",
               "band": "D",
               "score": 41.25,
-              "tvl": 33067962,
-              "scored": "2026-12-09"
+              "tvl": 33048929,
+              "scored": "2026-12-10"
             },
             {
               "name": "KPK USDC Prime",
@@ -399,8 +399,8 @@
               "protocol": "Morpho v2",
               "band": "B",
               "score": 71.6,
-              "tvl": 25917646,
-              "scored": "2026-12-09"
+              "tvl": 25522348,
+              "scored": "2026-12-10"
             },
             {
               "name": "Gauntlet USDC Frontier (Ethereum Mainnet · Morpho V2)",
@@ -408,8 +408,8 @@
               "protocol": "Morpho v2",
               "band": "F",
               "score": 17,
-              "tvl": 22034706,
-              "scored": "2026-12-09"
+              "tvl": 21939363,
+              "scored": "2026-12-10"
             },
             {
               "name": "Steakhouse Prime ETH (Ethereum Mainnet)",
@@ -417,8 +417,8 @@
               "protocol": "Morpho v2",
               "band": "B",
               "score": 73,
-              "tvl": 21951120,
-              "scored": "2026-12-09"
+              "tvl": 21832444,
+              "scored": "2026-12-10"
             },
             {
               "name": "Smokehouse USDT",
@@ -426,17 +426,8 @@
               "protocol": "Morpho",
               "band": "F",
               "score": 17,
-              "tvl": 19981088,
-              "scored": "2026-12-09"
-            },
-            {
-              "name": "sky.money USDS Flagship",
-              "url": "https://app.pigi.finance/vault/50016",
-              "protocol": "Morpho v2",
-              "band": "C",
-              "score": 66.6,
-              "tvl": 19382221,
-              "scored": "2026-12-09"
+              "tvl": 19963547,
+              "scored": "2026-12-10"
             },
             {
               "name": "Pendle Ecosystem USDC",
@@ -444,8 +435,17 @@
               "protocol": "Morpho v2",
               "band": "D",
               "score": 41.25,
-              "tvl": 19180130,
-              "scored": "2026-12-09"
+              "tvl": 19057234,
+              "scored": "2026-12-10"
+            },
+            {
+              "name": "sky.money USDS Flagship",
+              "url": "https://app.pigi.finance/vault/50016",
+              "protocol": "Morpho v2",
+              "band": "C",
+              "score": 62.6,
+              "tvl": 18847713,
+              "scored": "2026-12-10"
             },
             {
               "name": "KPK USDC Yield (Ethereum Mainnet)",
@@ -453,8 +453,8 @@
               "protocol": "Morpho v2",
               "band": "B",
               "score": 76.8,
-              "tvl": 18233573,
-              "scored": "2026-12-09"
+              "tvl": 18338589,
+              "scored": "2026-12-10"
             },
             {
               "name": "Yearn v3 yvUSDC-1",
@@ -462,17 +462,8 @@
               "protocol": "Yearn v3",
               "band": "C",
               "score": 62,
-              "tvl": 18111038,
-              "scored": "2026-12-09"
-            },
-            {
-              "name": "Grove x Steakhouse USDC (Ethereum Mainnet)",
-              "url": "https://app.pigi.finance/vault/50052",
-              "protocol": "Morpho v2",
-              "band": "C",
-              "score": 64.6,
-              "tvl": 17653281,
-              "scored": "2026-12-09"
+              "tvl": 18078886,
+              "scored": "2026-12-10"
             },
             {
               "name": "Gauntlet WETH Prime (gtwethp)",
@@ -480,8 +471,8 @@
               "protocol": "Morpho v2",
               "band": "C",
               "score": 66.4,
-              "tvl": 17534167,
-              "scored": "2026-12-09"
+              "tvl": 17274536,
+              "scored": "2026-12-10"
             },
             {
               "name": "Gauntlet USDC Prime (Ethereum Mainnet · gtUSDC)",
@@ -489,8 +480,17 @@
               "protocol": "Morpho",
               "band": "C",
               "score": 68.6,
-              "tvl": 17332377,
-              "scored": "2026-12-09"
+              "tvl": 17111668,
+              "scored": "2026-12-10"
+            },
+            {
+              "name": "Grove x Steakhouse USDC (Ethereum Mainnet)",
+              "url": "https://app.pigi.finance/vault/50052",
+              "protocol": "Morpho v2",
+              "band": "C",
+              "score": 64.6,
+              "tvl": 15926968,
+              "scored": "2026-12-10"
             },
             {
               "name": "3F x Steakhouse USDC",
@@ -498,8 +498,8 @@
               "protocol": "Morpho v2",
               "band": "F",
               "score": 17,
-              "tvl": 15328407,
-              "scored": "2026-12-09"
+              "tvl": 15358356,
+              "scored": "2026-12-10"
             },
             {
               "name": "Huma USDC Main",
@@ -507,8 +507,8 @@
               "protocol": "Morpho v2",
               "band": "F",
               "score": 33,
-              "tvl": 13226071,
-              "scored": "2026-12-09"
+              "tvl": 13195955,
+              "scored": "2026-12-10"
             },
             {
               "name": "RockawayX Tori Ecosystem",
@@ -516,17 +516,8 @@
               "protocol": "Morpho v2",
               "band": "C",
               "score": 62,
-              "tvl": 13219648,
-              "scored": "2026-12-09"
-            },
-            {
-              "name": "Vault Bridge WETH",
-              "url": "https://app.pigi.finance/vault/20003",
-              "protocol": "Morpho",
-              "band": "C",
-              "score": 63.6,
-              "tvl": 10832386,
-              "scored": "2026-12-09"
+              "tvl": 12991003,
+              "scored": "2026-12-10"
             },
             {
               "name": "Wintermute USDT Select",
@@ -534,17 +525,26 @@
               "protocol": "Morpho v2",
               "band": "D",
               "score": 41.25,
-              "tvl": 10786141,
-              "scored": "2026-12-09"
+              "tvl": 10775977,
+              "scored": "2026-12-10"
             },
             {
               "name": "Hakutora USDC",
               "url": "https://app.pigi.finance/vault/1027",
               "protocol": "Morpho",
               "band": "B",
-              "score": 72.6,
-              "tvl": 10749745,
-              "scored": "2026-12-09"
+              "score": 70.6,
+              "tvl": 10744999,
+              "scored": "2026-12-10"
+            },
+            {
+              "name": "Vault Bridge WETH",
+              "url": "https://app.pigi.finance/vault/20003",
+              "protocol": "Morpho",
+              "band": "C",
+              "score": 63.6,
+              "tvl": 10684603,
+              "scored": "2026-12-10"
             },
             {
               "name": "3Jane Ecosystem Vault",
@@ -552,8 +552,8 @@
               "protocol": "Morpho v2",
               "band": "F",
               "score": 30,
-              "tvl": 10566960,
-              "scored": "2026-12-09"
+              "tvl": 10285379,
+              "scored": "2026-12-10"
             },
             {
               "name": "Smokehouse USDC (Ethereum Mainnet)",
@@ -561,8 +561,8 @@
               "protocol": "Morpho",
               "band": "F",
               "score": 17,
-              "tvl": 10323692,
-              "scored": "2026-12-09"
+              "tvl": 10281351,
+              "scored": "2026-12-10"
             },
             {
               "name": "Uniswap USDC",
@@ -570,8 +570,8 @@
               "protocol": "Morpho v2",
               "band": "C",
               "score": 62,
-              "tvl": 10062570,
-              "scored": "2026-12-09"
+              "tvl": 9958462,
+              "scored": "2026-12-10"
             },
             {
               "name": "Vault Bridge USDC",
@@ -579,8 +579,8 @@
               "protocol": "Morpho",
               "band": "B",
               "score": 77.8,
-              "tvl": 9743026,
-              "scored": "2026-12-09"
+              "tvl": 9817454,
+              "scored": "2026-12-10"
             },
             {
               "name": "RockawayX f(x) Protocol Ecosystem USDC",
@@ -588,8 +588,8 @@
               "protocol": "Morpho v2",
               "band": "F",
               "score": 22,
-              "tvl": 9071143,
-              "scored": "2026-12-09"
+              "tvl": 8923498,
+              "scored": "2026-12-10"
             },
             {
               "name": "Re Ecosystem Vault",
@@ -597,8 +597,8 @@
               "protocol": "Morpho v2",
               "band": "D",
               "score": 41.25,
-              "tvl": 7439203,
-              "scored": "2026-12-09"
+              "tvl": 7386369,
+              "scored": "2026-12-10"
             },
             {
               "name": "SwissBorg Morpho USDC",
@@ -606,8 +606,8 @@
               "protocol": "Morpho",
               "band": "C",
               "score": 65.8,
-              "tvl": 7233219,
-              "scored": "2026-12-09"
+              "tvl": 7164372,
+              "scored": "2026-12-10"
             },
             {
               "name": "Api3 dCOMP USDC",
@@ -615,8 +615,8 @@
               "protocol": "Morpho v2",
               "band": "C",
               "score": 57.4,
-              "tvl": 6961483,
-              "scored": "2026-12-09"
+              "tvl": 6771744,
+              "scored": "2026-12-10"
             },
             {
               "name": "Gauntlet USDT Core",
@@ -624,8 +624,8 @@
               "protocol": "Morpho",
               "band": "F",
               "score": 22,
-              "tvl": 6769019,
-              "scored": "2026-12-09"
+              "tvl": 6705992,
+              "scored": "2026-12-10"
             },
             {
               "name": "Gauntlet USDC RWA",
@@ -633,17 +633,8 @@
               "protocol": "Morpho",
               "band": "F",
               "score": 17,
-              "tvl": 6501727,
-              "scored": "2026-12-09"
-            },
-            {
-              "name": "Steakhouse ETH",
-              "url": "https://app.pigi.finance/vault/20000",
-              "protocol": "Morpho",
-              "band": "B",
-              "score": 70,
-              "tvl": 5951256,
-              "scored": "2026-12-09"
+              "tvl": 6484974,
+              "scored": "2026-12-10"
             },
             {
               "name": "KPK ETH Yield",
@@ -651,8 +642,17 @@
               "protocol": "Morpho v2",
               "band": "B",
               "score": 74,
-              "tvl": 5878185,
-              "scored": "2026-12-09"
+              "tvl": 6135345,
+              "scored": "2026-12-10"
+            },
+            {
+              "name": "Steakhouse ETH",
+              "url": "https://app.pigi.finance/vault/20000",
+              "protocol": "Morpho",
+              "band": "B",
+              "score": 70,
+              "tvl": 5873816,
+              "scored": "2026-12-10"
             },
             {
               "name": "Hyperithm USDC Apex",
@@ -660,8 +660,8 @@
               "protocol": "Morpho v2",
               "band": "F",
               "score": 17,
-              "tvl": 5753338,
-              "scored": "2026-12-09"
+              "tvl": 5470722,
+              "scored": "2026-12-10"
             },
             {
               "name": "Yearn OG USDC (Ethereum Mainnet · ymvOG-USDC)",
@@ -669,8 +669,8 @@
               "protocol": "Morpho",
               "band": "F",
               "score": 30,
-              "tvl": 5659773,
-              "scored": "2026-12-09"
+              "tvl": 5382449,
+              "scored": "2026-12-10"
             },
             {
               "name": "Yearn v3 yvUSDT-1",
@@ -678,8 +678,8 @@
               "protocol": "Yearn v3",
               "band": "C",
               "score": 62,
-              "tvl": 5353870,
-              "scored": "2026-12-09"
+              "tvl": 5342846,
+              "scored": "2026-12-10"
             },
             {
               "name": "Gauntlet WETH Prime (gtWETH)",
@@ -687,17 +687,8 @@
               "protocol": "Morpho",
               "band": "C",
               "score": 65.8,
-              "tvl": 5260492,
-              "scored": "2026-12-09"
-            },
-            {
-              "name": "sky.money USDC Risk Capital",
-              "url": "https://app.pigi.finance/vault/50101",
-              "protocol": "Morpho v2",
-              "band": "C",
-              "score": 62.6,
-              "tvl": 5079729,
-              "scored": "2026-12-09"
+              "tvl": 5191753,
+              "scored": "2026-12-10"
             },
             {
               "name": "Hakutora USDT",
@@ -705,8 +696,17 @@
               "protocol": "Morpho",
               "band": "B",
               "score": 73,
-              "tvl": 5077262,
-              "scored": "2026-12-09"
+              "tvl": 5066877,
+              "scored": "2026-12-10"
+            },
+            {
+              "name": "sky.money USDC Risk Capital",
+              "url": "https://app.pigi.finance/vault/50101",
+              "protocol": "Morpho v2",
+              "band": "C",
+              "score": 62.6,
+              "tvl": 5024993,
+              "scored": "2026-12-10"
             },
             {
               "name": "Apyx USDC",
@@ -714,8 +714,8 @@
               "protocol": "Morpho v2",
               "band": "F",
               "score": 37,
-              "tvl": 4415128,
-              "scored": "2026-12-09"
+              "tvl": 4298182,
+              "scored": "2026-12-10"
             },
             {
               "name": "Conservative earnUSD",
@@ -723,8 +723,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 4137729,
-              "scored": "2026-12-09"
+              "tvl": 4138293,
+              "scored": "2026-12-10"
             },
             {
               "name": "Yearn v3 ysUSDC (0x0e29)",
@@ -732,26 +732,8 @@
               "protocol": "Yearn v3",
               "band": "F",
               "score": 30,
-              "tvl": 3942042,
-              "scored": "2026-12-09"
-            },
-            {
-              "name": "OUSD Vault V1",
-              "url": "https://app.pigi.finance/vault/200076",
-              "protocol": "Morpho",
-              "band": "C",
-              "score": 61,
-              "tvl": 3582442,
-              "scored": "2026-12-09"
-            },
-            {
-              "name": "Clearstar USDC Core",
-              "url": "https://app.pigi.finance/vault/50082",
-              "protocol": "Morpho v2",
-              "band": "F",
-              "score": 17,
-              "tvl": 3555270,
-              "scored": "2026-12-09"
+              "tvl": 3747509,
+              "scored": "2026-12-10"
             },
             {
               "name": "Gauntlet USDC Core (Ethereum Mainnet)",
@@ -759,8 +741,26 @@
               "protocol": "Morpho",
               "band": "F",
               "score": 17,
-              "tvl": 3547109,
-              "scored": "2026-12-09"
+              "tvl": 3547848,
+              "scored": "2026-12-10"
+            },
+            {
+              "name": "Clearstar USDC Core",
+              "url": "https://app.pigi.finance/vault/50082",
+              "protocol": "Morpho v2",
+              "band": "F",
+              "score": 17,
+              "tvl": 3492858,
+              "scored": "2026-12-10"
+            },
+            {
+              "name": "OUSD Vault V1",
+              "url": "https://app.pigi.finance/vault/200076",
+              "protocol": "Morpho",
+              "band": "C",
+              "score": 61,
+              "tvl": 3479578,
+              "scored": "2026-12-10"
             },
             {
               "name": "Gauntlet USDT Prime (gtUSDT)",
@@ -768,8 +768,8 @@
               "protocol": "Morpho",
               "band": "B",
               "score": 73,
-              "tvl": 3324993,
-              "scored": "2026-12-09"
+              "tvl": 3338554,
+              "scored": "2026-12-10"
             },
             {
               "name": "Wintermute USDC Prime",
@@ -777,17 +777,17 @@
               "protocol": "Morpho v2",
               "band": "C",
               "score": 67.2,
-              "tvl": 3199098,
-              "scored": "2026-12-09"
+              "tvl": 3155850,
+              "scored": "2026-12-10"
             },
             {
               "name": "Yearn USDT",
               "url": "https://app.pigi.finance/vault/200065",
               "protocol": "Morpho",
               "band": "C",
-              "score": 70.8,
-              "tvl": 3167592,
-              "scored": "2026-12-09"
+              "score": 68.4,
+              "tvl": 3129215,
+              "scored": "2026-12-10"
             },
             {
               "name": "Safe x Steakhouse USDT",
@@ -795,8 +795,8 @@
               "protocol": "Morpho",
               "band": "B",
               "score": 75.4,
-              "tvl": 2961713,
-              "scored": "2026-12-09"
+              "tvl": 2961314,
+              "scored": "2026-12-10"
             },
             {
               "name": "Morpho - MEV Capital WETH Vault",
@@ -804,17 +804,8 @@
               "protocol": "Morpho",
               "band": "C",
               "score": 62,
-              "tvl": 2798648,
-              "scored": "2026-12-09"
-            },
-            {
-              "name": "Uniswap USDT",
-              "url": "https://app.pigi.finance/vault/50104",
-              "protocol": "Morpho v2",
-              "band": "C",
-              "score": 64.8,
-              "tvl": 2626554,
-              "scored": "2026-12-09"
+              "tvl": 2678330,
+              "scored": "2026-12-10"
             },
             {
               "name": "Yearn OG USDC (Ethereum Mainnet · yOG-USDC-V2)",
@@ -822,17 +813,17 @@
               "protocol": "Morpho v2",
               "band": "F",
               "score": 30,
-              "tvl": 2615668,
-              "scored": "2026-12-09"
+              "tvl": 2613736,
+              "scored": "2026-12-10"
             },
             {
-              "name": "Yearn USDC (Ethereum Mainnet)",
-              "url": "https://app.pigi.finance/vault/1037",
-              "protocol": "Morpho",
+              "name": "Uniswap USDT",
+              "url": "https://app.pigi.finance/vault/50104",
+              "protocol": "Morpho v2",
               "band": "C",
-              "score": 63.2,
-              "tvl": 2456448,
-              "scored": "2026-12-09"
+              "score": 67.2,
+              "tvl": 2609858,
+              "scored": "2026-12-10"
             },
             {
               "name": "Vault Bridge USDT",
@@ -840,8 +831,8 @@
               "protocol": "Morpho",
               "band": "C",
               "score": 68.8,
-              "tvl": 2450756,
-              "scored": "2026-12-09"
+              "tvl": 2449204,
+              "scored": "2026-12-10"
             },
             {
               "name": "Yearn v3 ysUSDC (0x0741)",
@@ -849,8 +840,8 @@
               "protocol": "Yearn v3",
               "band": "F",
               "score": 17,
-              "tvl": 2346468,
-              "scored": "2026-12-09"
+              "tvl": 2343344,
+              "scored": "2026-12-10"
             },
             {
               "name": "Safe x Smokehouse USDT",
@@ -858,17 +849,26 @@
               "protocol": "Morpho",
               "band": "F",
               "score": 22,
-              "tvl": 2306810,
-              "scored": "2026-12-09"
+              "tvl": 2307126,
+              "scored": "2026-12-10"
+            },
+            {
+              "name": "Yearn USDC (Ethereum Mainnet)",
+              "url": "https://app.pigi.finance/vault/1037",
+              "protocol": "Morpho",
+              "band": "C",
+              "score": 63.2,
+              "tvl": 2256886,
+              "scored": "2026-12-10"
             },
             {
               "name": "Gauntlet DAI Core",
               "url": "https://app.pigi.finance/vault/20010",
               "protocol": "Morpho",
               "band": "B",
-              "score": 70.2,
-              "tvl": 2246739,
-              "scored": "2026-12-09"
+              "score": 68.2,
+              "tvl": 2239575,
+              "scored": "2026-12-10"
             },
             {
               "name": "Steakhouse High Yield USDT",
@@ -876,8 +876,8 @@
               "protocol": "Morpho v2",
               "band": "F",
               "score": 22,
-              "tvl": 2012904,
-              "scored": "2026-12-09"
+              "tvl": 2012821,
+              "scored": "2026-12-10"
             },
             {
               "name": "Wintermute USDT Prime",
@@ -885,8 +885,8 @@
               "protocol": "Morpho v2",
               "band": "C",
               "score": 65.2,
-              "tvl": 1940087,
-              "scored": "2026-12-09"
+              "tvl": 1882818,
+              "scored": "2026-12-10"
             },
             {
               "name": "Safe x Steakhouse USDC (Ethereum Mainnet)",
@@ -894,8 +894,8 @@
               "protocol": "Morpho",
               "band": "B",
               "score": 73,
-              "tvl": 1825562,
-              "scored": "2026-12-09"
+              "tvl": 1822825,
+              "scored": "2026-12-10"
             },
             {
               "name": "Usual Boosted USDC",
@@ -903,17 +903,17 @@
               "protocol": "Morpho",
               "band": "B",
               "score": 71.6,
-              "tvl": 1786149,
-              "scored": "2026-12-09"
+              "tvl": 1784962,
+              "scored": "2026-12-10"
             },
             {
               "name": "Uniswap ETH",
               "url": "https://app.pigi.finance/vault/50112",
               "protocol": "Morpho v2",
               "band": "C",
-              "score": 60.4,
-              "tvl": 1786081,
-              "scored": "2026-12-09"
+              "score": 62,
+              "tvl": 1765976,
+              "scored": "2026-12-10"
             },
             {
               "name": "Yearn OG WETH",
@@ -921,8 +921,8 @@
               "protocol": "Morpho",
               "band": "C",
               "score": 69.2,
-              "tvl": 1641277,
-              "scored": "2026-12-09"
+              "tvl": 1653440,
+              "scored": "2026-12-10"
             },
             {
               "name": "Spark Blue Chip USDC Vault (0x56a76b…)",
@@ -931,7 +931,7 @@
               "band": "C",
               "score": 71,
               "tvl": 1498567,
-              "scored": "2026-12-09"
+              "scored": "2026-12-10"
             },
             {
               "name": "Gauntlet LRT Core",
@@ -939,8 +939,8 @@
               "protocol": "Morpho",
               "band": "C",
               "score": 65.8,
-              "tvl": 1483728,
-              "scored": "2026-12-09"
+              "tvl": 1465230,
+              "scored": "2026-12-10"
             },
             {
               "name": "KPK USDT Prime",
@@ -948,8 +948,8 @@
               "protocol": "Morpho v2",
               "band": "F",
               "score": 22,
-              "tvl": 1390882,
-              "scored": "2026-12-09"
+              "tvl": 1456399,
+              "scored": "2026-12-10"
             },
             {
               "name": "Safe x Smokehouse USDC",
@@ -957,8 +957,8 @@
               "protocol": "Morpho",
               "band": "D",
               "score": 41.25,
-              "tvl": 1380360,
-              "scored": "2026-12-09"
+              "tvl": 1378927,
+              "scored": "2026-12-10"
             },
             {
               "name": "KPK USDC Prime Core",
@@ -966,17 +966,8 @@
               "protocol": "Morpho v2",
               "band": "C",
               "score": 71.6,
-              "tvl": 1337491,
-              "scored": "2026-12-09"
-            },
-            {
-              "name": "Cronos USDC",
-              "url": "https://app.pigi.finance/vault/1008",
-              "protocol": "Morpho",
-              "band": "C",
-              "score": 69.6,
-              "tvl": 1185985,
-              "scored": "2026-12-09"
+              "tvl": 1366485,
+              "scored": "2026-12-10"
             },
             {
               "name": "KPK USDC Yield RWA",
@@ -984,26 +975,17 @@
               "protocol": "Morpho v2",
               "band": "F",
               "score": 17,
-              "tvl": 1185652,
-              "scored": "2026-12-09"
+              "tvl": 1219120,
+              "scored": "2026-12-10"
             },
             {
-              "name": "Kabu USDC",
-              "url": "https://app.pigi.finance/vault/50083",
-              "protocol": "Morpho v2",
+              "name": "Cronos USDC",
+              "url": "https://app.pigi.finance/vault/1008",
+              "protocol": "Morpho",
               "band": "C",
-              "score": 62.8,
-              "tvl": 1148298,
-              "scored": "2026-12-09"
-            },
-            {
-              "name": "Steakhouse Prime EURC (Ethereum Mainnet)",
-              "url": "https://app.pigi.finance/vault/50081",
-              "protocol": "Morpho v2",
-              "band": "C",
-              "score": 57.7,
-              "tvl": 1105443,
-              "scored": "2026-12-09"
+              "score": 72.4,
+              "tvl": 1180023,
+              "scored": "2026-12-10"
             },
             {
               "name": "sky.money USDS Risk Capital",
@@ -1011,8 +993,26 @@
               "protocol": "Morpho v2",
               "band": "C",
               "score": 67,
-              "tvl": 1094856,
-              "scored": "2026-12-09"
+              "tvl": 1100299,
+              "scored": "2026-12-10"
+            },
+            {
+              "name": "Kabu USDC",
+              "url": "https://app.pigi.finance/vault/50083",
+              "protocol": "Morpho v2",
+              "band": "C",
+              "score": 60,
+              "tvl": 1093436,
+              "scored": "2026-12-10"
+            },
+            {
+              "name": "Steakhouse Prime EURC (Ethereum Mainnet)",
+              "url": "https://app.pigi.finance/vault/50081",
+              "protocol": "Morpho v2",
+              "band": "C",
+              "score": 57.7,
+              "tvl": 1092677,
+              "scored": "2026-12-10"
             },
             {
               "name": "Gauntlet USDT Frontier",
@@ -1020,26 +1020,8 @@
               "protocol": "Morpho v2",
               "band": "F",
               "score": 17,
-              "tvl": 1086491,
-              "scored": "2026-12-09"
-            },
-            {
-              "name": "Index Coop hyETH",
-              "url": "https://app.pigi.finance/vault/20006",
-              "protocol": "Morpho",
-              "band": "C",
-              "score": 62,
-              "tvl": 1058873,
-              "scored": "2026-12-09"
-            },
-            {
-              "name": "Gauntlet EURC Core",
-              "url": "https://app.pigi.finance/vault/20012",
-              "protocol": "Morpho",
-              "band": "C",
-              "score": 53.5,
-              "tvl": 1057540,
-              "scored": "2026-12-09"
+              "tvl": 1084990,
+              "scored": "2026-12-10"
             },
             {
               "name": "Clearstar USDC Reactor (Ethereum Mainnet)",
@@ -1047,8 +1029,26 @@
               "protocol": "Morpho",
               "band": "F",
               "score": 17,
-              "tvl": 1039137,
-              "scored": "2026-12-09"
+              "tvl": 1042250,
+              "scored": "2026-12-10"
+            },
+            {
+              "name": "Gauntlet EURC Core",
+              "url": "https://app.pigi.finance/vault/20012",
+              "protocol": "Morpho",
+              "band": "D",
+              "score": 53.5,
+              "tvl": 1038192,
+              "scored": "2026-12-10"
+            },
+            {
+              "name": "Index Coop hyETH",
+              "url": "https://app.pigi.finance/vault/20006",
+              "protocol": "Morpho",
+              "band": "C",
+              "score": 62,
+              "tvl": 1034870,
+              "scored": "2026-12-10"
             },
             {
               "name": "Hyperithm USDC (Ethereum Mainnet)",
@@ -1056,8 +1056,8 @@
               "protocol": "Morpho",
               "band": "F",
               "score": 17,
-              "tvl": 876313,
-              "scored": "2026-12-09"
+              "tvl": 851080,
+              "scored": "2026-12-10"
             },
             {
               "name": "Gauntlet WETH Balanced (Ethereum Mainnet)",
@@ -1065,8 +1065,8 @@
               "protocol": "Morpho v2",
               "band": "C",
               "score": 59.2,
-              "tvl": 725745,
-              "scored": "2026-12-09"
+              "tvl": 700426,
+              "scored": "2026-12-10"
             },
             {
               "name": "Steakhouse High Yield Instant",
@@ -1074,17 +1074,8 @@
               "protocol": "Morpho v2",
               "band": "F",
               "score": 17,
-              "tvl": 594658,
-              "scored": "2026-12-09"
-            },
-            {
-              "name": "Sentora mWIN Main",
-              "url": "https://app.pigi.finance/vault/50022",
-              "protocol": "Morpho v2",
-              "band": "F",
-              "score": 17,
-              "tvl": 544121,
-              "scored": "2026-12-09"
+              "tvl": 583424,
+              "scored": "2026-12-10"
             },
             {
               "name": "KPK ETH Prime",
@@ -1092,8 +1083,17 @@
               "protocol": "Morpho v2",
               "band": "C",
               "score": 59.2,
-              "tvl": 533013,
-              "scored": "2026-12-09"
+              "tvl": 511404,
+              "scored": "2026-12-10"
+            },
+            {
+              "name": "Sentora mWIN Main",
+              "url": "https://app.pigi.finance/vault/50022",
+              "protocol": "Morpho v2",
+              "band": "F",
+              "score": 17,
+              "tvl": 503651,
+              "scored": "2026-12-10"
             },
             {
               "name": "Steakhouse Reservoir USDC",
@@ -1101,8 +1101,8 @@
               "protocol": "Morpho",
               "band": "F",
               "score": 17,
-              "tvl": 461952,
-              "scored": "2026-12-09"
+              "tvl": 458788,
+              "scored": "2026-12-10"
             },
             {
               "name": "sky.money USDT Risk Capital",
@@ -1110,8 +1110,8 @@
               "protocol": "Morpho v2",
               "band": "C",
               "score": 64.2,
-              "tvl": 389691,
-              "scored": "2026-12-09"
+              "tvl": 396919,
+              "scored": "2026-12-10"
             },
             {
               "name": "Steakhouse Prime Instant (beef00)",
@@ -1119,8 +1119,8 @@
               "protocol": "Morpho v2",
               "band": "B",
               "score": 70.2,
-              "tvl": 324421,
-              "scored": "2026-12-09"
+              "tvl": 323227,
+              "scored": "2026-12-10"
             },
             {
               "name": "Gauntlet USDT Prime (gtusdtp)",
@@ -1128,8 +1128,8 @@
               "protocol": "Morpho v2",
               "band": "C",
               "score": 63.6,
-              "tvl": 299678,
-              "scored": "2026-12-09"
+              "tvl": 294449,
+              "scored": "2026-12-10"
             }
           ]
         },
@@ -1142,7 +1142,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-09T19:04:02.472Z"
+      "since": "2026-12-10T20:58:31.504Z"
     }
   }
 }

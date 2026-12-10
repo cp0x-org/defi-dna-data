@@ -17,7 +17,7 @@
       "since": "2026-10-11T16:59:48.502Z"
     },
     "defiscoring": {
-      "value": "15 · red",
+      "value": "19 · red",
       "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security",
       "details": [
         {
@@ -27,8 +27,8 @@
         },
         {
           "name": "Liveness",
-          "value": "50",
-          "description": "tvl_change_7d_pct: -22.2"
+          "value": "63",
+          "description": "tvl_change_7d_pct: -14.85"
         },
         {
           "name": "Security",
@@ -36,7 +36,7 @@
           "description": "Source code unavailable · real: false"
         }
       ],
-      "updatedAt": "2026-12-09",
+      "updatedAt": "2026-12-10",
       "url": "https://defiscoring.com/protocols/euler",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -48,8 +48,8 @@
           "items": [
             {
               "label": "Score",
-              "value": 15,
-              "display": "15 · red"
+              "value": 19,
+              "display": "19 · red"
             },
             {
               "label": "Trust",
@@ -58,8 +58,8 @@
             },
             {
               "label": "Liveness",
-              "value": 50,
-              "display": "50"
+              "value": 63,
+              "display": "63"
             },
             {
               "label": "Security",
@@ -77,7 +77,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-09T19:04:02.472Z"
+      "since": "2026-12-10T20:58:31.504Z"
     },
     "ethbeat": {
       "status": "none",
@@ -95,7 +95,7 @@
       "since": "2026-10-11T16:59:48.502Z"
     },
     "pigi": {
-      "value": "C 58.73/100",
+      "value": "C 58.68/100",
       "summary": "Euler v2 — EVK framework, GenericFactory & EVC (all chains)",
       "details": [
         {
@@ -105,8 +105,8 @@
         },
         {
           "name": "Vault score, TVL-weighted",
-          "value": "37.32",
-          "description": "The mean of pigi’s latest scores of the 17 rated Ethereum vault(s) that deposit into euler-v2, weighted by their 30-day average TVL ($15.9M in all). Weight in the score: 0.4. Vaults by band: A 0, B 0, C 2, D 9, F 6. 3 vault(s) left out as stale (no rating for over a week)."
+          "value": "37.2",
+          "description": "The mean of pigi’s latest scores of the 17 rated Ethereum vault(s) that deposit into euler-v2, weighted by their 30-day average TVL ($15.8M in all). Weight in the score: 0.4. Vaults by band: A 0, B 0, C 2, D 9, F 6. 3 vault(s) left out as stale (no rating for over a week)."
         },
         {
           "name": "Weights",
@@ -114,7 +114,7 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2026-12-09",
+      "updatedAt": "2026-12-10",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: euler-v2. Vault score counts Ethereum vaults only.",
       "blocks": [
@@ -159,8 +159,8 @@
               "protocol": "Euler",
               "band": "F",
               "score": 17,
-              "tvl": 3803566,
-              "scored": "2026-12-09"
+              "tvl": 3809819,
+              "scored": "2026-12-10"
             },
             {
               "name": "EVK Vault eUSDC-132",
@@ -168,8 +168,8 @@
               "protocol": "Euler",
               "band": "D",
               "score": 47,
-              "tvl": 2630989,
-              "scored": "2026-12-09"
+              "tvl": 2631415,
+              "scored": "2026-12-10"
             },
             {
               "name": "EVK Vault ewstETH-2",
@@ -177,8 +177,8 @@
               "protocol": "Euler",
               "band": "D",
               "score": 51,
-              "tvl": 2091873,
-              "scored": "2026-12-09"
+              "tvl": 2030467,
+              "scored": "2026-12-10"
             },
             {
               "name": "EVK Vault eUSDC-2 (Ethereum Mainnet)",
@@ -186,8 +186,8 @@
               "protocol": "Euler",
               "band": "D",
               "score": 51,
-              "tvl": 1668346,
-              "scored": "2026-12-09"
+              "tvl": 1643338,
+              "scored": "2026-12-10"
             },
             {
               "name": "EVK Vault eUSDC-58 (Ethereum Mainnet)",
@@ -195,8 +195,8 @@
               "protocol": "Euler",
               "band": "F",
               "score": 17,
-              "tvl": 1496212,
-              "scored": "2026-12-09"
+              "tvl": 1497126,
+              "scored": "2026-12-10"
             },
             {
               "name": "EVK Vault eWETH-2",
@@ -204,8 +204,8 @@
               "protocol": "Euler",
               "band": "D",
               "score": 51,
-              "tvl": 1075559,
-              "scored": "2026-12-09"
+              "tvl": 1044084,
+              "scored": "2026-12-10"
             },
             {
               "name": "EVK Vault eUSDC-69",
@@ -213,8 +213,8 @@
               "protocol": "Euler",
               "band": "C",
               "score": 58,
-              "tvl": 727198,
-              "scored": "2026-12-09"
+              "tvl": 712945,
+              "scored": "2026-12-10"
             },
             {
               "name": "EVK Vault eUSDC-70",
@@ -222,8 +222,8 @@
               "protocol": "Euler",
               "band": "F",
               "score": 22,
-              "tvl": 534281,
-              "scored": "2026-12-09"
+              "tvl": 519099,
+              "scored": "2026-12-10"
             },
             {
               "name": "EVK Vault eUSDC-22 (Ethereum Mainnet)",
@@ -231,8 +231,8 @@
               "protocol": "Euler",
               "band": "D",
               "score": 51,
-              "tvl": 421701,
-              "scored": "2026-12-09"
+              "tvl": 421289,
+              "scored": "2026-12-10"
             },
             {
               "name": "EVK Vault eWBTC-3",
@@ -240,8 +240,8 @@
               "protocol": "Euler",
               "band": "D",
               "score": 49.1,
-              "tvl": 403385,
-              "scored": "2026-12-09"
+              "tvl": 399465,
+              "scored": "2026-12-10"
             },
             {
               "name": "EVK Vault eUSDT-2 (Ethereum Mainnet)",
@@ -249,8 +249,8 @@
               "protocol": "Euler",
               "band": "D",
               "score": 51,
-              "tvl": 306540,
-              "scored": "2026-12-09"
+              "tvl": 302070,
+              "scored": "2026-12-10"
             },
             {
               "name": "EVK Vault ePYUSD-6",
@@ -258,8 +258,8 @@
               "protocol": "Euler",
               "band": "F",
               "score": 22,
-              "tvl": 215345,
-              "scored": "2026-12-09"
+              "tvl": 214589,
+              "scored": "2026-12-10"
             },
             {
               "name": "EVK Vault eRLUSD-7",
@@ -267,8 +267,8 @@
               "protocol": "Euler",
               "band": "F",
               "score": 22,
-              "tvl": 175653,
-              "scored": "2026-12-09"
+              "tvl": 176196,
+              "scored": "2026-12-10"
             },
             {
               "name": "EVK Vault eUSDC-80",
@@ -276,8 +276,8 @@
               "protocol": "Euler",
               "band": "F",
               "score": 22,
-              "tvl": 166126,
-              "scored": "2026-12-09"
+              "tvl": 164412,
+              "scored": "2026-12-10"
             },
             {
               "name": "K3 Capital Yield Market (e1ce9a)",
@@ -285,8 +285,8 @@
               "protocol": "Euler",
               "band": "D",
               "score": 51,
-              "tvl": 151266,
-              "scored": "2026-12-09"
+              "tvl": 151311,
+              "scored": "2026-12-10"
             },
             {
               "name": "EVK Vault eUSDT-9",
@@ -294,8 +294,8 @@
               "protocol": "Euler",
               "band": "D",
               "score": 51,
-              "tvl": 36392,
-              "scored": "2026-12-09"
+              "tvl": 36391,
+              "scored": "2026-12-10"
             },
             {
               "name": "EVK Vault eUSDC-42 (Ethereum Mainnet)",
@@ -303,8 +303,8 @@
               "protocol": "Euler",
               "band": "C",
               "score": 58,
-              "tvl": 21116,
-              "scored": "2026-12-09"
+              "tvl": 21118,
+              "scored": "2026-12-10"
             }
           ]
         },
@@ -317,7 +317,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-09T19:04:02.472Z"
+      "since": "2026-12-10T20:58:31.504Z"
     }
   }
 }
