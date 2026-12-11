@@ -87,7 +87,7 @@
       "since": "2026-10-11T16:59:48.502Z"
     },
     "defiscoring": {
-      "value": "19 · red",
+      "value": "27 · red",
       "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security",
       "details": [
         {
@@ -97,8 +97,8 @@
         },
         {
           "name": "Liveness",
-          "value": "64",
-          "description": "tvl_change_7d_pct: -14.53"
+          "value": "91",
+          "description": "tvl_change_7d_pct: -3.78"
         },
         {
           "name": "Security",
@@ -106,7 +106,7 @@
           "description": "Source code unavailable · real: false"
         }
       ],
-      "updatedAt": "2026-12-10",
+      "updatedAt": "2026-12-11",
       "url": "https://defiscoring.com/protocols/fluid",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -118,8 +118,8 @@
           "items": [
             {
               "label": "Score",
-              "value": 19,
-              "display": "19 · red"
+              "value": 27,
+              "display": "27 · red"
             },
             {
               "label": "Trust",
@@ -128,8 +128,8 @@
             },
             {
               "label": "Liveness",
-              "value": 64,
-              "display": "64"
+              "value": 91,
+              "display": "91"
             },
             {
               "label": "Security",
@@ -147,7 +147,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-10T20:58:31.504Z"
+      "since": "2026-12-11T22:04:17.149Z"
     },
     "ethbeat": {
       "status": "none",
@@ -165,7 +165,7 @@
       "since": "2026-10-11T16:59:48.502Z"
     },
     "pigi": {
-      "value": "D 48.37/100",
+      "value": "D 49.03/100",
       "summary": "Fluid (Instadapp) — unified liquidity layer / lending / DEX / vaults ($1.01B, Ethereum-led)",
       "details": [
         {
@@ -175,8 +175,8 @@
         },
         {
           "name": "Vault score, TVL-weighted",
-          "value": "45.93",
-          "description": "The mean of pigi’s latest scores of the 3 rated Ethereum vault(s) that deposit into fluid, weighted by their 30-day average TVL ($182.0M in all). Weight in the score: 0.4. Vaults by band: A 0, B 0, C 1, D 1, F 1."
+          "value": "47.57",
+          "description": "The mean of pigi’s latest scores of the 3 rated Ethereum vault(s) that deposit into fluid, weighted by their 30-day average TVL ($180.2M in all). Weight in the score: 0.4. Vaults by band: A 0, B 0, C 1, D 1, F 1."
         },
         {
           "name": "Weights",
@@ -184,7 +184,7 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2026-12-10",
+      "updatedAt": "2026-12-11",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: fluid. Vault score counts Ethereum vaults only.",
       "blocks": [
@@ -228,9 +228,9 @@
               "url": "https://app.pigi.finance/vault/9",
               "protocol": "Fluid (InstaDapp)",
               "band": "D",
-              "score": 49.15,
-              "tvl": 124076096,
-              "scored": "2026-12-10"
+              "score": 51.55,
+              "tvl": 122532768,
+              "scored": "2026-12-11"
             },
             {
               "name": "Fluid Lite - USD Vault",
@@ -238,8 +238,8 @@
               "protocol": "Fluid Lite",
               "band": "F",
               "score": 25,
-              "tvl": 37608306,
-              "scored": "2026-12-10"
+              "tvl": 37308021,
+              "scored": "2026-12-11"
             },
             {
               "name": "Fluid (InstaDapp) - GHO Lending",
@@ -247,8 +247,8 @@
               "protocol": "Fluid (InstaDapp)",
               "band": "C",
               "score": 65,
-              "tvl": 20353625,
-              "scored": "2026-12-10"
+              "tvl": 20337647,
+              "scored": "2026-12-11"
             }
           ]
         },
@@ -261,7 +261,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-10T20:58:31.504Z"
+      "since": "2026-12-11T22:04:17.149Z"
     }
   }
 }
