@@ -905,7 +905,7 @@
         {
           "name": "Liveness",
           "value": "100",
-          "description": "tvl_change_7d_pct: 9.67"
+          "description": "tvl_change_7d_pct: 2.92"
         },
         {
           "name": "Security",
@@ -913,7 +913,7 @@
           "description": "Source code unavailable · real: false"
         }
       ],
-      "updatedAt": "2026-12-12",
+      "updatedAt": "2026-12-13",
       "url": "https://defiscoring.com/protocols/lido",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -954,7 +954,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-12T20:50:34.557Z"
+      "since": "2026-12-13T20:00:40.055Z"
     },
     "ethbeat": {
       "value": "Minting: Permissionless · Node operators: Hybrid · Backing: Protocol vault · Oracle: 5 of 9 · Exit: Oracle-gated · Upgrades: Lido DAO",
@@ -999,18 +999,18 @@
           "items": [
             {
               "name": "TVL",
-              "value": "$14.06B",
+              "value": "$14.21B",
               "description": "As ETHBEAT reads it."
             },
             {
               "name": "Share of staked ETH",
               "value": "21.71%",
-              "description": "As of 2026-12-11."
+              "description": "As of 2026-12-12."
             },
             {
               "name": "Rate-implied yield",
-              "value": "2.58%",
-              "description": "As of 2026-12-12."
+              "value": "2.59%",
+              "description": "As of 2026-12-13."
             },
             {
               "name": "Tokens",
@@ -1020,7 +1020,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-12T20:50:34.557Z"
+      "since": "2026-12-13T20:00:40.055Z"
     },
     "ethbeat-crops": {
       "status": "none",
@@ -1044,7 +1044,7 @@
         {
           "name": "Vault score, TVL-weighted",
           "value": "79.8",
-          "description": "The mean of pigi’s latest scores of the 4 rated Ethereum vault(s) that deposit into lido-protocol, weighted by their 30-day average TVL ($16.31B in all). Weight in the score: 0.4. Vaults by band: A 0, B 1, C 0, D 1, F 2."
+          "description": "The mean of pigi’s latest scores of the 4 rated Ethereum vault(s) that deposit into lido-protocol, weighted by their 30-day average TVL ($16.12B in all). Weight in the score: 0.4. Vaults by band: A 0, B 1, C 0, D 1, F 2."
         },
         {
           "name": "Weights",
@@ -1052,7 +1052,7 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2026-12-12",
+      "updatedAt": "2026-12-13",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: lido-protocol. Vault score counts Ethereum vaults only.",
       "blocks": [
@@ -1097,8 +1097,8 @@
               "protocol": "Lido",
               "band": "B",
               "score": 80.9,
-              "tvl": 16002299343,
-              "scored": "2026-12-12"
+              "tvl": 15815507771,
+              "scored": "2026-12-13"
             },
             {
               "name": "Mellow stRATEGY",
@@ -1106,8 +1106,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 153796539,
-              "scored": "2026-12-12"
+              "tvl": 151508637,
+              "scored": "2026-12-13"
             },
             {
               "name": "Lido Earn ETH",
@@ -1115,8 +1115,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 151619016,
-              "scored": "2026-12-12"
+              "tvl": 149384350,
+              "scored": "2026-12-13"
             },
             {
               "name": "Theoriq AlphaVault ETH",
@@ -1124,7 +1124,7 @@
               "protocol": "Mellow",
               "band": "D",
               "score": 41.8,
-              "tvl": 123630,
+              "tvl": 120539,
               "scored": "2026-12-06"
             }
           ]
@@ -1138,7 +1138,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-12T20:50:34.557Z"
+      "since": "2026-12-13T20:00:40.055Z"
     }
   }
 }
