@@ -894,67 +894,10 @@
       "since": "2026-12-01T20:51:22.509Z"
     },
     "defiscoring": {
-      "value": "30 · red",
-      "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security",
-      "details": [
-        {
-          "name": "Trust",
-          "value": "0",
-          "description": "audit_count: 0"
-        },
-        {
-          "name": "Liveness",
-          "value": "100",
-          "description": "tvl_change_7d_pct: 2.92"
-        },
-        {
-          "name": "Security",
-          "value": "0",
-          "description": "Source code unavailable · real: false"
-        }
-      ],
-      "updatedAt": "2026-12-13",
       "url": "https://defiscoring.com/protocols/lido",
-      "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
-      "blocks": [
-        {
-          "type": "bars",
-          "title": "Score and pillars",
-          "scale": "Out of 100: the score and each pillar, as DeFi Scoring publishes them",
-          "max": 100,
-          "items": [
-            {
-              "label": "Score",
-              "value": 30,
-              "display": "30 · red"
-            },
-            {
-              "label": "Trust",
-              "value": 0,
-              "display": "0"
-            },
-            {
-              "label": "Liveness",
-              "value": 100,
-              "display": "100"
-            },
-            {
-              "label": "Security",
-              "value": 0,
-              "display": "0 · real: false"
-            }
-          ]
-        },
-        {
-          "type": "text",
-          "title": "Disclaimer",
-          "paragraphs": [
-            "Not financial advice. DeFi Scoring outputs are research opinions, not audits and not investment guidance. See https://defiscoring.com/disclaimer/."
-          ]
-        }
-      ],
-      "status": "ok",
-      "since": "2026-12-13T20:00:40.055Z"
+      "note": "DeFi Scoring publishes no score for Lido.",
+      "status": "none",
+      "since": "2026-12-14T22:51:12.614Z"
     },
     "ethbeat": {
       "value": "Minting: Permissionless · Node operators: Hybrid · Backing: Protocol vault · Oracle: 5 of 9 · Exit: Oracle-gated · Upgrades: Lido DAO",
@@ -999,18 +942,18 @@
           "items": [
             {
               "name": "TVL",
-              "value": "$14.21B",
+              "value": "$13.80B",
               "description": "As ETHBEAT reads it."
             },
             {
               "name": "Share of staked ETH",
               "value": "21.71%",
-              "description": "As of 2026-12-12."
+              "description": "As of 2026-12-13."
             },
             {
               "name": "Rate-implied yield",
-              "value": "2.59%",
-              "description": "As of 2026-12-13."
+              "value": "2.57%",
+              "description": "As of 2026-12-14."
             },
             {
               "name": "Tokens",
@@ -1020,7 +963,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-13T20:00:40.055Z"
+      "since": "2026-12-14T22:51:12.614Z"
     },
     "ethbeat-crops": {
       "status": "none",
@@ -1044,7 +987,7 @@
         {
           "name": "Vault score, TVL-weighted",
           "value": "79.8",
-          "description": "The mean of pigi’s latest scores of the 4 rated Ethereum vault(s) that deposit into lido-protocol, weighted by their 30-day average TVL ($16.12B in all). Weight in the score: 0.4. Vaults by band: A 0, B 1, C 0, D 1, F 2."
+          "description": "The mean of pigi’s latest scores of the 4 rated Ethereum vault(s) that deposit into lido-protocol, weighted by their 30-day average TVL ($15.96B in all). Weight in the score: 0.4. Vaults by band: A 0, B 1, C 0, D 1, F 2."
         },
         {
           "name": "Weights",
@@ -1052,7 +995,7 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2026-12-13",
+      "updatedAt": "2026-12-14",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: lido-protocol. Vault score counts Ethereum vaults only.",
       "blocks": [
@@ -1097,8 +1040,8 @@
               "protocol": "Lido",
               "band": "B",
               "score": 80.9,
-              "tvl": 15815507771,
-              "scored": "2026-12-13"
+              "tvl": 15662485663,
+              "scored": "2026-12-14"
             },
             {
               "name": "Mellow stRATEGY",
@@ -1106,8 +1049,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 151508637,
-              "scored": "2026-12-13"
+              "tvl": 149539646,
+              "scored": "2026-12-14"
             },
             {
               "name": "Lido Earn ETH",
@@ -1115,17 +1058,17 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 149384350,
-              "scored": "2026-12-13"
+              "tvl": 147323706,
+              "scored": "2026-12-14"
             },
             {
               "name": "Theoriq AlphaVault ETH",
               "url": "https://app.pigi.finance/vault/100016",
               "protocol": "Mellow",
               "band": "D",
-              "score": 41.8,
-              "tvl": 120539,
-              "scored": "2026-12-06"
+              "score": 43.4,
+              "tvl": 117095,
+              "scored": "2026-12-14"
             }
           ]
         },
@@ -1138,7 +1081,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-13T20:00:40.055Z"
+      "since": "2026-12-14T22:51:12.614Z"
     }
   }
 }

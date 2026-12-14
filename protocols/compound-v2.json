@@ -17,8 +17,8 @@
       "since": "2026-10-11T16:59:48.502Z"
     },
     "defiscoring": {
-      "value": "41 · red",
-      "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security",
+      "value": "38 · red",
+      "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security; unobserved components earn no points; score withheld below 50% coverage",
       "details": [
         {
           "name": "Trust",
@@ -27,16 +27,11 @@
         },
         {
           "name": "Liveness",
-          "value": "69",
-          "description": "tvl_change_7d_pct: -2.27"
-        },
-        {
-          "name": "Security",
-          "value": "0",
-          "description": "Source code unavailable · real: false"
+          "value": "59",
+          "description": "tvl_change_7d_pct: -6.25"
         }
       ],
-      "updatedAt": "2026-12-13",
+      "updatedAt": "2026-12-14",
       "url": "https://defiscoring.com/protocols/compound-v2",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -48,8 +43,8 @@
           "items": [
             {
               "label": "Score",
-              "value": 41,
-              "display": "41 · red"
+              "value": 38,
+              "display": "38 · red"
             },
             {
               "label": "Trust",
@@ -58,13 +53,8 @@
             },
             {
               "label": "Liveness",
-              "value": 69,
-              "display": "69"
-            },
-            {
-              "label": "Security",
-              "value": 0,
-              "display": "0 · real: false"
+              "value": 59,
+              "display": "59"
             }
           ]
         },
@@ -77,7 +67,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-13T20:00:40.055Z"
+      "since": "2026-12-14T22:51:12.614Z"
     },
     "ethbeat": {
       "status": "none",

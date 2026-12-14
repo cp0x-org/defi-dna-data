@@ -1,0 +1,171 @@
+{
+  "protocolId": "balancer-v3",
+  "feeds": {
+    "credora": {
+      "status": "none",
+      "note": "Credora has no data for Balancer v3.",
+      "since": "2026-10-15T20:22:38.297Z"
+    },
+    "defipunkd": {
+      "value": "Control: orange · Ability to exit: orange · Autonomy: red · Open Access: unknown · Verifiability: orange (all tentative)",
+      "summary": "Balancer V3 is a programmable AMM protocol that allows users to swap tokens and provide liquidity across weighted, stable, and custom pool types on Ethereum and multiple EVM chains. Liquidity providers deposit assets into pools governed by configurable invariants (e.g. constant-product weighted pools, StableSwap), receiving fungible BPT receipts in return. V3 introduces a unified Vault architecture with hooks for custom pool behavior, a Contract Registry for trusted router/factory enumeration, and yield-bearing liquidity support via ERC4626 wrappers. Governance is conducted through a Balancer DAO (6-of-11 multisig) acting through an Authorizer contract that controls all permissioned protoco…",
+      "details": [
+        {
+          "name": "Control",
+          "value": "tentative orange (2/3 models submitted)",
+          "description": "Control unresolved — Current V3 control authority could not be fully verified from allowed on-chain reads"
+        },
+        {
+          "name": "Ability to exit",
+          "value": "tentative orange",
+          "description": "Exits pausable; recovery mode admin-gated — Assessed by 3 models — Choosing orange because while the 4-year pause window is extraordinarily long and governance-controlled, the architectural guarantee that Recovery Mode becomes permissionless whenever paused fundamentally mitigates the custody risk. Users retain the ability to proportionally exit at any time during a pause (even if governance never enables Recovery Mode), and the protocol becomes permanently unpausable after ~4.5 years. This falls between green (which would require shorter or narrowly-scoped pause) and red (which would require admin signatures for exits or no guaranteed escape hatch)."
+        },
+        {
+          "name": "Autonomy",
+          "value": "tentative red (2/3 models submitted)",
+          "description": "Rate-provider principal risk — Per-pool rate providers, hooks, and ERC-4626 wrappers can affect opted-in pools; largest quantified dependency exposure is ~20% of V3 Vault TVS."
+        },
+        {
+          "name": "Open Access",
+          "value": "tentative unknown (2/3 models submitted)",
+          "description": "Frontend access unverified — Core contracts look open, but frontend/legal access checks could not be verified"
+        },
+        {
+          "name": "Verifiability",
+          "value": "tentative orange",
+          "description": "Audits exist but audit-to-deploy drift unresolved — Assessed by 3 models — Choosing orange because: recognized-firm audit coverage (Spearbit, Certora, Trail of Bits) and the Authorizer's verification are positive signals, but the audits README explicitly acknowledges post-audit contract modifications to the Vault (swap fee accounting in PR #1113), only 1 of 5 pinned addresses had on-chain verification confirmed in this run, no commit SHA was pinned, and the specific scope of the Nov 2024 follow-up review relative to fund-custody changes cannot be confirmed without fetching the audit PDFs — collectively these represent stale-relative-to-deployment audit scope uncertainty that holds the grade below green."
+        }
+      ],
+      "url": "https://defipunkd.com/protocol/balancer-v3",
+      "note": "DeFiPunk’d files Balancer v3 as Balancer V3 (\"balancer-v3\"). Grades cover the deployment on every chain it runs on, not Ethereum mainnet alone, and DeFiPunk’d publishes no date with them.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Tier",
+              "value": "bronze · AI consensus on at least one dimension"
+            },
+            {
+              "name": "Category",
+              "value": "Dexs"
+            },
+            {
+              "name": "Upgradeability",
+              "value": "unknown"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Links",
+          "columns": [
+            {
+              "key": "what",
+              "label": "Page",
+              "href": "url"
+            },
+            {
+              "key": "url",
+              "label": "Address"
+            }
+          ],
+          "rows": [
+            {
+              "what": "Bug bounty",
+              "url": "https://immunefi.com/bug-bounty/balancer/information/"
+            },
+            {
+              "what": "Governance forum",
+              "url": "https://forum.balancer.fi/"
+            },
+            {
+              "what": "Docs",
+              "url": "https://docs.balancer.fi/"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-01T20:51:22.509Z"
+    },
+    "defiscan": {
+      "status": "none",
+      "note": "DeFiScan has no data for Balancer v3.",
+      "since": "2026-10-11T16:59:48.502Z"
+    },
+    "defiscoring": {
+      "value": "18 · red",
+      "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security; unobserved components earn no points; score withheld below 50% coverage",
+      "details": [
+        {
+          "name": "Trust",
+          "value": "0",
+          "description": "audit_count: 0"
+        },
+        {
+          "name": "Liveness",
+          "value": "61",
+          "description": "tvl_change_7d_pct: -5.58"
+        }
+      ],
+      "updatedAt": "2026-12-14",
+      "url": "https://defiscoring.com/protocols/balancer-v3",
+      "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
+      "blocks": [
+        {
+          "type": "bars",
+          "title": "Score and pillars",
+          "scale": "Out of 100: the score and each pillar, as DeFi Scoring publishes them",
+          "max": 100,
+          "items": [
+            {
+              "label": "Score",
+              "value": 18,
+              "display": "18 · red"
+            },
+            {
+              "label": "Trust",
+              "value": 0,
+              "display": "0"
+            },
+            {
+              "label": "Liveness",
+              "value": 61,
+              "display": "61"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Disclaimer",
+          "paragraphs": [
+            "Not financial advice. DeFi Scoring outputs are research opinions, not audits and not investment guidance. See https://defiscoring.com/disclaimer/."
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-14T22:51:12.614Z"
+    },
+    "ethbeat": {
+      "status": "none",
+      "note": "ETHBEAT has no data for Balancer v3.",
+      "since": "2026-12-06T23:26:05.998Z"
+    },
+    "ethbeat-crops": {
+      "status": "none",
+      "note": "ETHBEAT CROPS has no data for Balancer v3.",
+      "since": "2026-12-08T05:43:15.466Z"
+    },
+    "philidor": {
+      "status": "none",
+      "note": "Philidor Analytics has no data for Balancer v3.",
+      "since": "2026-10-11T16:59:48.502Z"
+    },
+    "pigi": {
+      "status": "none",
+      "note": "pigi.finance has no data for Balancer v3.",
+      "since": "2026-10-11T16:59:48.502Z"
+    }
+  }
+}

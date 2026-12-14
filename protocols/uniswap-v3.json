@@ -244,8 +244,8 @@
       "since": "2026-12-01T20:51:22.509Z"
     },
     "defiscoring": {
-      "value": "43 · red",
-      "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security",
+      "value": "41 · red",
+      "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security; unobserved components earn no points; score withheld below 50% coverage",
       "details": [
         {
           "name": "Trust",
@@ -254,16 +254,11 @@
         },
         {
           "name": "Liveness",
-          "value": "75",
-          "description": "tvl_change_7d_pct: 0.76"
-        },
-        {
-          "name": "Security",
-          "value": "0",
-          "description": "Source code unavailable · real: false"
+          "value": "69",
+          "description": "tvl_change_7d_pct: -2.23"
         }
       ],
-      "updatedAt": "2026-12-13",
+      "updatedAt": "2026-12-14",
       "url": "https://defiscoring.com/protocols/uniswap-v3",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -275,8 +270,8 @@
           "items": [
             {
               "label": "Score",
-              "value": 43,
-              "display": "43 · red"
+              "value": 41,
+              "display": "41 · red"
             },
             {
               "label": "Trust",
@@ -285,13 +280,8 @@
             },
             {
               "label": "Liveness",
-              "value": 75,
-              "display": "75"
-            },
-            {
-              "label": "Security",
-              "value": 0,
-              "display": "0 · real: false"
+              "value": 69,
+              "display": "69"
             }
           ]
         },
@@ -304,7 +294,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-13T20:00:40.055Z"
+      "since": "2026-12-14T22:51:12.614Z"
     },
     "ethbeat": {
       "status": "none",
@@ -484,55 +474,55 @@
         {
           "name": "Uniswap V3 USDC/WETH 0.05%",
           "value": "Prime 8.72",
-          "description": "Version v3 · TVL $300.8M · Scored 2026-12-13"
+          "description": "Version v3 · TVL $297.8M · Scored 2026-12-14"
         },
         {
           "name": "Uniswap V3 USDC/WETH 0.3%",
           "value": "Prime 8.72",
-          "description": "Version v3 · TVL $288.3M · Scored 2026-12-13"
+          "description": "Version v3 · TVL $285.6M · Scored 2026-12-14"
         },
         {
           "name": "Uniswap V3 WETH/USDT 0.3%",
           "value": "Prime 8.53",
-          "description": "Version v3 · TVL $200.3M · Scored 2026-12-13"
+          "description": "Version v3 · TVL $198.6M · Scored 2026-12-14"
         },
         {
           "name": "Uniswap V3 WBTC/WETH 0.3%",
           "value": "Prime 8.54",
-          "description": "Version v3 · TVL $122.6M · Scored 2026-12-13"
+          "description": "Version v3 · TVL $119.8M · Scored 2026-12-14"
         },
         {
           "name": "Uniswap V3 WBTC/USDC 0.3%",
           "value": "Prime 8.69",
-          "description": "Version v3 · TVL $102.9M · Scored 2026-12-13"
+          "description": "Version v3 · TVL $101.7M · Scored 2026-12-14"
         },
         {
           "name": "Uniswap V3 WETH/USDT 0.05%",
           "value": "Prime 8.53",
-          "description": "Version v3 · TVL $67.1M · Scored 2026-12-13"
+          "description": "Version v3 · TVL $66.7M · Scored 2026-12-14"
         },
         {
           "name": "Uniswap V3 WBTC/WETH 0.05%",
           "value": "Prime 8.54",
-          "description": "Version v3 · TVL $64.8M · Scored 2026-12-13"
+          "description": "Version v3 · TVL $62.5M · Scored 2026-12-14"
         },
         {
           "name": "Uniswap V3 USDC/USDT 0.01%",
           "value": "Prime 8.68",
-          "description": "Version v3 · TVL $44.4M · Scored 2026-12-13"
+          "description": "Version v3 · TVL $44.4M · Scored 2026-12-14"
         },
         {
           "name": "Uniswap V3 LINK/WETH 0.3%",
           "value": "Core 7.90",
-          "description": "Version v3 · TVL $40.1M · Scored 2026-12-13"
+          "description": "Version v3 · TVL $39.4M · Scored 2026-12-14"
         },
         {
           "name": "Uniswap V3 DAI/WETH 0.3%",
           "value": "Prime 8.67",
-          "description": "Version v3 · TVL $39.7M · Scored 2026-12-13"
+          "description": "Version v3 · TVL $39.4M · Scored 2026-12-14"
         }
       ],
-      "updatedAt": "2026-12-13",
+      "updatedAt": "2026-12-14",
       "url": "https://analytics.philidor.io/protocols/uniswap",
       "note": "Counted: 67 of the 67 live vault(s) Philidor lists for uniswap under version v3. No vault stands in for the protocol and nothing is averaged — Philidor publishes no protocol-level score.",
       "blocks": [
@@ -611,8 +601,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.72,
-              "tvl": 300816613,
-              "scored": "2026-12-13"
+              "tvl": 297801969,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 USDC/WETH 0.3%",
@@ -621,8 +611,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.72,
-              "tvl": 288312433,
-              "scored": "2026-12-13"
+              "tvl": 285637252,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 WETH/USDT 0.3%",
@@ -631,8 +621,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.53,
-              "tvl": 200337713,
-              "scored": "2026-12-13"
+              "tvl": 198572365,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 WBTC/WETH 0.3%",
@@ -641,8 +631,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.54,
-              "tvl": 122578336,
-              "scored": "2026-12-13"
+              "tvl": 119787816,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 WBTC/USDC 0.3%",
@@ -651,8 +641,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.69,
-              "tvl": 102851195,
-              "scored": "2026-12-13"
+              "tvl": 101662522,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 WETH/USDT 0.05%",
@@ -661,8 +651,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.53,
-              "tvl": 67138188,
-              "scored": "2026-12-13"
+              "tvl": 66672660,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 WBTC/WETH 0.05%",
@@ -671,8 +661,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.54,
-              "tvl": 64823047,
-              "scored": "2026-12-13"
+              "tvl": 62547088,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 USDC/USDT 0.01%",
@@ -681,8 +671,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.68,
-              "tvl": 44375585,
-              "scored": "2026-12-13"
+              "tvl": 44378437,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 LINK/WETH 0.3%",
@@ -691,8 +681,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 40109007,
-              "scored": "2026-12-13"
+              "tvl": 39448262,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 DAI/WETH 0.3%",
@@ -701,8 +691,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.67,
-              "tvl": 39703439,
-              "scored": "2026-12-13"
+              "tvl": 39390405,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 WBTC/USDT 0.3%",
@@ -711,8 +701,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.5,
-              "tvl": 39213730,
-              "scored": "2026-12-13"
+              "tvl": 38824153,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 AUSD/USDC 0.01%",
@@ -721,8 +711,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.6,
-              "tvl": 30157936,
-              "scored": "2026-12-13"
+              "tvl": 30158500,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 WBTC/USDT 0.05%",
@@ -731,8 +721,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.5,
-              "tvl": 24794977,
-              "scored": "2026-12-13"
+              "tvl": 24328320,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 UNI/WETH 0.3%",
@@ -741,8 +731,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 24295584,
-              "scored": "2026-12-13"
+              "tvl": 23902795,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 USDM/USDT 0.05%",
@@ -751,8 +741,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 20121132,
-              "scored": "2026-12-13"
+              "tvl": 20121151,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 DAI/WETH 0.05%",
@@ -761,8 +751,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.67,
-              "tvl": 13316651,
-              "scored": "2026-12-13"
+              "tvl": 13215356,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 WBTC/cbBTC 0.01%",
@@ -771,8 +761,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.56,
-              "tvl": 11755386,
-              "scored": "2026-12-13"
+              "tvl": 11381817,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 USDC/USDT 0.05%",
@@ -781,8 +771,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.68,
-              "tvl": 8587576,
-              "scored": "2026-12-13"
+              "tvl": 8587703,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 USDC/WETH 1%",
@@ -791,8 +781,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.72,
-              "tvl": 8138156,
-              "scored": "2026-12-13"
+              "tvl": 8070150,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 WETH/weETH 0.05%",
@@ -801,8 +791,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 8074925,
-              "scored": "2026-12-13"
+              "tvl": 7962163,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 WETH/USDT 0.01%",
@@ -811,8 +801,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.53,
-              "tvl": 7745195,
-              "scored": "2026-12-13"
+              "tvl": 7674887,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 USDC/WETH 0.01%",
@@ -821,8 +811,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.72,
-              "tvl": 7680172,
-              "scored": "2026-12-13"
+              "tvl": 7597503,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 WBTC/USDC 0.05%",
@@ -831,8 +821,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.69,
-              "tvl": 5955039,
-              "scored": "2026-12-13"
+              "tvl": 5887040,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 wstETH/WETH 0.01%",
@@ -841,8 +831,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.57,
-              "tvl": 5143177,
-              "scored": "2026-12-13"
+              "tvl": 5043317,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 tBTC/WBTC 0.01%",
@@ -851,8 +841,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 4604969,
-              "scored": "2026-12-13"
+              "tvl": 4490819,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 DAI/USDC 0.05%",
@@ -862,7 +852,7 @@
               "tier": "Prime",
               "score": 8.82,
               "tvl": 4302281,
-              "scored": "2026-12-13"
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 FIDD/USDC 0.01%",
@@ -871,8 +861,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.55,
-              "tvl": 3698821,
-              "scored": "2026-12-13"
+              "tvl": 3698483,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 WETH/weETH 0.01%",
@@ -881,8 +871,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 3457356,
-              "scored": "2026-12-13"
+              "tvl": 3380160,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 DAI/USDC 0.01%",
@@ -891,8 +881,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.82,
-              "tvl": 3396783,
-              "scored": "2026-12-13"
+              "tvl": 3369527,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 FRAX/USDC 0.05%",
@@ -901,18 +891,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.56,
-              "tvl": 3151576,
-              "scored": "2026-12-13"
-            },
-            {
-              "name": "Uniswap V3 WETH/USDT 1%",
-              "url": "https://analytics.philidor.io/vault/ethereum/0xc5af84701f98fa483ece78af83f11b6c38aca71d",
-              "version": "v3",
-              "curator": null,
-              "tier": "Prime",
-              "score": 8.53,
-              "tvl": 2788333,
-              "scored": "2026-12-13"
+              "tvl": 3151065,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 WBTC/SolvBTC 0.05%",
@@ -921,8 +901,18 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 2774253,
-              "scored": "2026-12-13"
+              "tvl": 2782962,
+              "scored": "2026-12-14"
+            },
+            {
+              "name": "Uniswap V3 WETH/USDT 1%",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xc5af84701f98fa483ece78af83f11b6c38aca71d",
+              "version": "v3",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.53,
+              "tvl": 2744132,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 UNI/WETH 1%",
@@ -931,8 +921,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 2695490,
-              "scored": "2026-12-13"
+              "tvl": 2686666,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 RLUSD/USDC 0.01%",
@@ -941,8 +931,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.71,
-              "tvl": 2347823,
-              "scored": "2026-12-13"
+              "tvl": 2347966,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 FIDD/USDT 0.01%",
@@ -951,8 +941,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 2251783,
-              "scored": "2026-12-13"
+              "tvl": 2254284,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 LINK/USDC 0.3%",
@@ -961,8 +951,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.47,
-              "tvl": 1920645,
-              "scored": "2026-12-13"
+              "tvl": 1906157,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 USD0/USDC 0.01%",
@@ -971,18 +961,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.49,
-              "tvl": 1879646,
-              "scored": "2026-12-13"
-            },
-            {
-              "name": "Uniswap V3 frxETH/FRAX 1%",
-              "url": "https://analytics.philidor.io/vault/ethereum/0x36c060cc4b088c830a561e959a679a58205d3f56",
-              "version": "v3",
-              "curator": null,
-              "tier": "Core",
-              "score": 7.9,
-              "tvl": 1767233,
-              "scored": "2026-12-13"
+              "tvl": 1880006,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 DAI/USDT 0.01%",
@@ -991,8 +971,18 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.62,
-              "tvl": 1762189,
-              "scored": "2026-12-13"
+              "tvl": 1762236,
+              "scored": "2026-12-14"
+            },
+            {
+              "name": "Uniswap V3 frxETH/FRAX 1%",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x36c060cc4b088c830a561e959a679a58205d3f56",
+              "version": "v3",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.9,
+              "tvl": 1760711,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 USDe/USDT 0.01%",
@@ -1001,8 +991,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 1727384,
-              "scored": "2026-12-13"
+              "tvl": 1727442,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 UNI/USDT 0.3%",
@@ -1011,8 +1001,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 1606853,
-              "scored": "2026-12-13"
+              "tvl": 1599022,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 WBTC/FBTC 0.3%",
@@ -1021,8 +1011,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 1601264,
-              "scored": "2026-12-13"
+              "tvl": 1581199,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 DAI/USDT 0.05%",
@@ -1032,7 +1022,7 @@
               "tier": "Prime",
               "score": 8.62,
               "tvl": 1411842,
-              "scored": "2026-12-13"
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 UNI/USDC 0.3%",
@@ -1041,8 +1031,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 1359221,
-              "scored": "2026-12-13"
+              "tvl": 1352490,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 UNI/WETH 0.05%",
@@ -1051,8 +1041,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 1290367,
-              "scored": "2026-12-13"
+              "tvl": 1273219,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 tBTC/WBTC 0.05%",
@@ -1061,8 +1051,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 1263493,
-              "scored": "2026-12-13"
+              "tvl": 1232148,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 USDe/USDC 0.01%",
@@ -1070,9 +1060,9 @@
               "version": "v3",
               "curator": null,
               "tier": "Prime",
-              "score": 8.25,
-              "tvl": 1196517,
-              "scored": "2026-12-13"
+              "score": 8,
+              "tvl": 1196608,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 cbETH/WETH 0.05%",
@@ -1081,8 +1071,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.55,
-              "tvl": 1195116,
-              "scored": "2026-12-13"
+              "tvl": 1167432,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 WETH/mETH 0.05%",
@@ -1091,8 +1081,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 1119400,
-              "scored": "2026-12-13"
+              "tvl": 1095435,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 WBTC/WETH 1%",
@@ -1101,8 +1091,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.54,
-              "tvl": 992895,
-              "scored": "2026-12-13"
+              "tvl": 985549,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 LUSD/USDC 0.05%",
@@ -1110,9 +1100,9 @@
               "version": "v3",
               "curator": null,
               "tier": "Prime",
-              "score": 8.76,
-              "tvl": 929579,
-              "scored": "2026-12-13"
+              "score": 8.71,
+              "tvl": 928584,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 LBTC/cbBTC 0.01%",
@@ -1121,8 +1111,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.43,
-              "tvl": 876473,
-              "scored": "2026-12-13"
+              "tvl": 854984,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 rETH/WETH 0.01%",
@@ -1131,8 +1121,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.57,
-              "tvl": 816451,
-              "scored": "2026-12-13"
+              "tvl": 784789,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 USDC/cbBTC 0.3%",
@@ -1141,8 +1131,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.74,
-              "tvl": 676219,
-              "scored": "2026-12-13"
+              "tvl": 667909,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 WBTC/USDC 1%",
@@ -1151,8 +1141,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.69,
-              "tvl": 668403,
-              "scored": "2026-12-13"
+              "tvl": 662069,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 wstETH/WETH 0.05%",
@@ -1161,8 +1151,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.57,
-              "tvl": 630804,
-              "scored": "2026-12-13"
+              "tvl": 636527,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 WBTC/DAI 0.3%",
@@ -1171,8 +1161,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.63,
-              "tvl": 589412,
-              "scored": "2026-12-13"
+              "tvl": 579796,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 WETH/cbBTC 0.3%",
@@ -1181,18 +1171,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.59,
-              "tvl": 569237,
-              "scored": "2026-12-13"
-            },
-            {
-              "name": "Uniswap V3 rETH/WETH 0.05%",
-              "url": "https://analytics.philidor.io/vault/ethereum/0xa4e0faa58465a2d369aa21b3e42d43374c6f9613",
-              "version": "v3",
-              "curator": null,
-              "tier": "Prime",
-              "score": 8.57,
-              "tvl": 551110,
-              "scored": "2026-12-13"
+              "tvl": 556729,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 DAI/FRAX 0.05%",
@@ -1202,7 +1182,17 @@
               "tier": "Prime",
               "score": 8.51,
               "tvl": 540039,
-              "scored": "2026-12-13"
+              "scored": "2026-12-14"
+            },
+            {
+              "name": "Uniswap V3 rETH/WETH 0.05%",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xa4e0faa58465a2d369aa21b3e42d43374c6f9613",
+              "version": "v3",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.57,
+              "tvl": 537240,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 LINK/WETH 0.05%",
@@ -1211,8 +1201,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 522658,
-              "scored": "2026-12-13"
+              "tvl": 514154,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 FRAX/USDT 0.05%",
@@ -1222,7 +1212,7 @@
               "tier": "Core",
               "score": 7.9,
               "tvl": 512178,
-              "scored": "2026-12-13"
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 UNI/WBTC 0.3%",
@@ -1231,8 +1221,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 508626,
-              "scored": "2026-12-13"
+              "tvl": 498197,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 FRAX/USDC 0.3%",
@@ -1242,7 +1232,7 @@
               "tier": "Prime",
               "score": 8.56,
               "tvl": 447437,
-              "scored": "2026-12-13"
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 WBTC/WETH 0.01%",
@@ -1251,8 +1241,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.54,
-              "tvl": 382726,
-              "scored": "2026-12-13"
+              "tvl": 374197,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 stETH/WETH 1%",
@@ -1261,8 +1251,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.57,
-              "tvl": 379617,
-              "scored": "2026-12-13"
+              "tvl": 373904,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V3 tBTC/WETH 0.3%",
@@ -1271,17 +1261,17 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.47,
-              "tvl": 366716,
-              "scored": "2026-12-13"
+              "tvl": 357709,
+              "scored": "2026-12-14"
             }
           ]
         }
       ],
       "status": "ok",
-      "since": "2026-12-13T20:00:40.055Z"
+      "since": "2026-12-14T22:51:12.614Z"
     },
     "pigi": {
-      "value": "A 85.09/100",
+      "value": "A 85.14/100",
       "summary": "Uniswap v3 — immutable AMM core; same factory address on every chain",
       "details": [
         {
@@ -1291,8 +1281,8 @@
         },
         {
           "name": "Vault score, TVL-weighted",
-          "value": "74.72",
-          "description": "The mean of pigi’s latest scores of the 45 rated Ethereum vault(s) that deposit into uniswap-v3, weighted by their 30-day average TVL ($353.7M in all). Weight in the score: 0.4. Vaults by band: A 0, B 16, C 29, D 0, F 0. 2 vault(s) left out as stale (no rating for over a week)."
+          "value": "74.85",
+          "description": "The mean of pigi’s latest scores of the 45 rated Ethereum vault(s) that deposit into uniswap-v3, weighted by their 30-day average TVL ($351.4M in all). Weight in the score: 0.4. Vaults by band: A 0, B 16, C 29, D 0, F 0. 2 vault(s) left out as stale (no rating for over a week)."
         },
         {
           "name": "Weights",
@@ -1300,7 +1290,7 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2026-12-13",
+      "updatedAt": "2026-12-14",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: uniswap-v3. Vault score counts Ethereum vaults only.",
       "blocks": [
@@ -1345,8 +1335,8 @@
               "protocol": "Uniswap",
               "band": "B",
               "score": 75.94,
-              "tvl": 65842537,
-              "scored": "2026-12-13"
+              "tvl": 65068920,
+              "scored": "2026-12-14"
             },
             {
               "name": "WETH/USDT 0.3%",
@@ -1354,8 +1344,8 @@
               "protocol": "Uniswap",
               "band": "C",
               "score": 69.94,
-              "tvl": 56903063,
-              "scored": "2026-12-13"
+              "tvl": 55840461,
+              "scored": "2026-12-14"
             },
             {
               "name": "USDC/WETH 0.3%",
@@ -1363,8 +1353,8 @@
               "protocol": "Uniswap",
               "band": "B",
               "score": 76.73,
-              "tvl": 48108668,
-              "scored": "2026-12-13"
+              "tvl": 48845560,
+              "scored": "2026-12-14"
             },
             {
               "name": "USDC/USDT 0.01%",
@@ -1372,8 +1362,8 @@
               "protocol": "Uniswap",
               "band": "B",
               "score": 79.9,
-              "tvl": 33293873,
-              "scored": "2026-12-13"
+              "tvl": 33305765,
+              "scored": "2026-12-14"
             },
             {
               "name": "AUSD/USDC 0.01%",
@@ -1381,17 +1371,17 @@
               "protocol": "Uniswap",
               "band": "B",
               "score": 84.7,
-              "tvl": 30018905,
-              "scored": "2026-12-13"
+              "tvl": 30019221,
+              "scored": "2026-12-14"
             },
             {
               "name": "WBTC/USDT 0.05%",
               "url": "https://app.pigi.finance/vault/6304",
               "protocol": "Uniswap",
               "band": "B",
-              "score": 69.94,
-              "tvl": 22702207,
-              "scored": "2026-12-13"
+              "score": 72.94,
+              "tvl": 22503516,
+              "scored": "2026-12-14"
             },
             {
               "name": "USDM/USDT 0.05%",
@@ -1399,8 +1389,8 @@
               "protocol": "Uniswap",
               "band": "B",
               "score": 77.54,
-              "tvl": 20098805,
-              "scored": "2026-12-13"
+              "tvl": 20099091,
+              "scored": "2026-12-14"
             },
             {
               "name": "WBTC/USDT 0.3%",
@@ -1408,8 +1398,8 @@
               "protocol": "Uniswap",
               "band": "C",
               "score": 69.94,
-              "tvl": 18560153,
-              "scored": "2026-12-13"
+              "tvl": 18228486,
+              "scored": "2026-12-14"
             },
             {
               "name": "WBTC/USDC 0.3%",
@@ -1417,17 +1407,17 @@
               "protocol": "Uniswap",
               "band": "C",
               "score": 69.94,
-              "tvl": 17203538,
-              "scored": "2026-12-13"
+              "tvl": 17019219,
+              "scored": "2026-12-14"
             },
             {
               "name": "WETH/USDT 0.05%",
               "url": "https://app.pigi.finance/vault/6256",
               "protocol": "Uniswap",
               "band": "C",
-              "score": 78.44,
-              "tvl": 11387115,
-              "scored": "2026-12-13"
+              "score": 75.94,
+              "tvl": 11358619,
+              "scored": "2026-12-14"
             },
             {
               "name": "USDC/WETH 0.01%",
@@ -1435,8 +1425,8 @@
               "protocol": "Uniswap",
               "band": "C",
               "score": 67.44,
-              "tvl": 4480952,
-              "scored": "2026-12-13"
+              "tvl": 4324319,
+              "scored": "2026-12-14"
             },
             {
               "name": "DAI/WETH 0.3%",
@@ -1444,26 +1434,26 @@
               "protocol": "Uniswap",
               "band": "C",
               "score": 66.87,
-              "tvl": 2738915,
-              "scored": "2026-12-13"
+              "tvl": 2723336,
+              "scored": "2026-12-14"
             },
             {
               "name": "RLUSD/USDC 0.01%",
               "url": "https://app.pigi.finance/vault/6175",
               "protocol": "Uniswap",
               "band": "B",
-              "score": 74.4,
-              "tvl": 2325713,
-              "scored": "2026-12-13"
+              "score": 72,
+              "tvl": 2263336,
+              "scored": "2026-12-14"
             },
             {
               "name": "WETH/USDT 0.01%",
               "url": "https://app.pigi.finance/vault/6391",
               "protocol": "Uniswap",
               "band": "C",
-              "score": 67.87,
-              "tvl": 2008226,
-              "scored": "2026-12-13"
+              "score": 69.87,
+              "tvl": 1964433,
+              "scored": "2026-12-14"
             },
             {
               "name": "XAUt/USDT 0.05%",
@@ -1471,8 +1461,8 @@
               "protocol": "Uniswap",
               "band": "C",
               "score": 67.73,
-              "tvl": 1854397,
-              "scored": "2026-12-13"
+              "tvl": 1845599,
+              "scored": "2026-12-14"
             },
             {
               "name": "USD0/USDC 0.01%",
@@ -1480,8 +1470,8 @@
               "protocol": "Uniswap",
               "band": "C",
               "score": 66,
-              "tvl": 1769757,
-              "scored": "2026-12-13"
+              "tvl": 1769374,
+              "scored": "2026-12-14"
             },
             {
               "name": "EUROC/USDC 0.05%",
@@ -1489,8 +1479,8 @@
               "protocol": "Uniswap",
               "band": "C",
               "score": 67.3,
-              "tvl": 1747900,
-              "scored": "2026-12-13"
+              "tvl": 1728817,
+              "scored": "2026-12-14"
             },
             {
               "name": "BOLD/USDC 0.05%",
@@ -1498,8 +1488,8 @@
               "protocol": "Uniswap",
               "band": "B",
               "score": 76.4,
-              "tvl": 1418445,
-              "scored": "2026-12-13"
+              "tvl": 1418632,
+              "scored": "2026-12-14"
             },
             {
               "name": "XAUt/USDT 0.3%",
@@ -1507,8 +1497,8 @@
               "protocol": "Uniswap",
               "band": "C",
               "score": 66.87,
-              "tvl": 1212821,
-              "scored": "2026-12-13"
+              "tvl": 1206029,
+              "scored": "2026-12-14"
             },
             {
               "name": "UNI/USDT 0.3%",
@@ -1516,8 +1506,8 @@
               "protocol": "Uniswap",
               "band": "C",
               "score": 61.37,
-              "tvl": 1125022,
-              "scored": "2026-12-13"
+              "tvl": 1078487,
+              "scored": "2026-12-14"
             },
             {
               "name": "DAI/USDC 0.01%",
@@ -1525,8 +1515,8 @@
               "protocol": "Uniswap",
               "band": "B",
               "score": 72.3,
-              "tvl": 945043,
-              "scored": "2026-12-13"
+              "tvl": 941437,
+              "scored": "2026-12-14"
             },
             {
               "name": "DAI/USDT 0.01%",
@@ -1534,17 +1524,17 @@
               "protocol": "Uniswap",
               "band": "C",
               "score": 66.7,
-              "tvl": 886298,
-              "scored": "2026-12-13"
+              "tvl": 878808,
+              "scored": "2026-12-14"
             },
             {
               "name": "DAI/WETH 0.05%",
               "url": "https://app.pigi.finance/vault/6311",
               "protocol": "Uniswap",
               "band": "C",
-              "score": 69.37,
-              "tvl": 859867,
-              "scored": "2026-12-13"
+              "score": 63.37,
+              "tvl": 855680,
+              "scored": "2026-12-14"
             },
             {
               "name": "USDe/USDC 0.01%",
@@ -1552,8 +1542,8 @@
               "protocol": "Uniswap",
               "band": "C",
               "score": 71,
-              "tvl": 813778,
-              "scored": "2026-12-13"
+              "tvl": 812268,
+              "scored": "2026-12-14"
             },
             {
               "name": "LINK/USDC 0.3%",
@@ -1561,8 +1551,8 @@
               "protocol": "Uniswap",
               "band": "C",
               "score": 63.37,
-              "tvl": 780693,
-              "scored": "2026-12-13"
+              "tvl": 769967,
+              "scored": "2026-12-14"
             },
             {
               "name": "USDC/WETH 1%",
@@ -1570,8 +1560,8 @@
               "protocol": "Uniswap",
               "band": "C",
               "score": 63.37,
-              "tvl": 658852,
-              "scored": "2026-12-13"
+              "tvl": 655588,
+              "scored": "2026-12-14"
             },
             {
               "name": "CRV/USDT 0.3%",
@@ -1579,8 +1569,8 @@
               "protocol": "Uniswap",
               "band": "C",
               "score": 60.37,
-              "tvl": 549123,
-              "scored": "2026-12-13"
+              "tvl": 538727,
+              "scored": "2026-12-14"
             },
             {
               "name": "USDC/USDT 0.05%",
@@ -1588,8 +1578,8 @@
               "protocol": "Uniswap",
               "band": "B",
               "score": 72.3,
-              "tvl": 505411,
-              "scored": "2026-12-13"
+              "tvl": 505385,
+              "scored": "2026-12-14"
             },
             {
               "name": "DAI/USDC 0.05%",
@@ -1597,8 +1587,8 @@
               "protocol": "Uniswap",
               "band": "B",
               "score": 74.3,
-              "tvl": 499413,
-              "scored": "2026-12-13"
+              "tvl": 499434,
+              "scored": "2026-12-14"
             },
             {
               "name": "UNI/USDC 0.3%",
@@ -1606,17 +1596,17 @@
               "protocol": "Uniswap",
               "band": "C",
               "score": 61.37,
-              "tvl": 493313,
-              "scored": "2026-12-13"
+              "tvl": 465071,
+              "scored": "2026-12-14"
             },
             {
               "name": "WETH/USDT 1%",
               "url": "https://app.pigi.finance/vault/6390",
               "protocol": "Uniswap",
               "band": "C",
-              "score": 60.37,
-              "tvl": 272961,
-              "scored": "2026-12-13"
+              "score": 63.37,
+              "tvl": 271235,
+              "scored": "2026-12-14"
             },
             {
               "name": "XAUt/USDC 0.3%",
@@ -1624,8 +1614,8 @@
               "protocol": "Uniswap",
               "band": "C",
               "score": 63.37,
-              "tvl": 223554,
-              "scored": "2026-12-13"
+              "tvl": 221924,
+              "scored": "2026-12-14"
             },
             {
               "name": "WBTC/USDC 0.05%",
@@ -1633,17 +1623,8 @@
               "protocol": "Uniswap",
               "band": "C",
               "score": 63.37,
-              "tvl": 221551,
-              "scored": "2026-12-13"
-            },
-            {
-              "name": "USDC/cbBTC 0.3%",
-              "url": "https://app.pigi.finance/vault/6292",
-              "protocol": "Uniswap",
-              "band": "C",
-              "score": 60.37,
-              "tvl": 180758,
-              "scored": "2026-12-13"
+              "tvl": 218387,
+              "scored": "2026-12-14"
             },
             {
               "name": "PYUSD/USDC 0.01%",
@@ -1651,8 +1632,17 @@
               "protocol": "Uniswap",
               "band": "B",
               "score": 72.3,
-              "tvl": 178976,
-              "scored": "2026-12-13"
+              "tvl": 178736,
+              "scored": "2026-12-14"
+            },
+            {
+              "name": "USDC/cbBTC 0.3%",
+              "url": "https://app.pigi.finance/vault/6292",
+              "protocol": "Uniswap",
+              "band": "C",
+              "score": 60.37,
+              "tvl": 178116,
+              "scored": "2026-12-14"
             },
             {
               "name": "DAI/USDT 0.05%",
@@ -1660,8 +1650,8 @@
               "protocol": "Uniswap",
               "band": "B",
               "score": 74.3,
-              "tvl": 131363,
-              "scored": "2026-12-13"
+              "tvl": 131368,
+              "scored": "2026-12-14"
             },
             {
               "name": "AUSD/USDT 0.01%",
@@ -1669,8 +1659,8 @@
               "protocol": "Uniswap",
               "band": "B",
               "score": 76.7,
-              "tvl": 125404,
-              "scored": "2026-12-13"
+              "tvl": 125409,
+              "scored": "2026-12-14"
             },
             {
               "name": "AAVE/USDC 0.3%",
@@ -1678,8 +1668,8 @@
               "protocol": "Uniswap",
               "band": "C",
               "score": 69.37,
-              "tvl": 108382,
-              "scored": "2026-12-13"
+              "tvl": 107593,
+              "scored": "2026-12-14"
             },
             {
               "name": "LINK/USDT 0.3%",
@@ -1687,8 +1677,8 @@
               "protocol": "Uniswap",
               "band": "C",
               "score": 63.37,
-              "tvl": 100891,
-              "scored": "2026-12-13"
+              "tvl": 99447,
+              "scored": "2026-12-14"
             },
             {
               "name": "1INCH/USDC 1%",
@@ -1696,8 +1686,8 @@
               "protocol": "Uniswap",
               "band": "C",
               "score": 63.37,
-              "tvl": 67645,
-              "scored": "2026-12-13"
+              "tvl": 66835,
+              "scored": "2026-12-14"
             },
             {
               "name": "AAVE/USDT 0.3%",
@@ -1705,17 +1695,8 @@
               "protocol": "Uniswap",
               "band": "C",
               "score": 66.37,
-              "tvl": 67309,
-              "scored": "2026-12-13"
-            },
-            {
-              "name": "USDC/CRV 1%",
-              "url": "https://app.pigi.finance/vault/6348",
-              "protocol": "Uniswap",
-              "band": "C",
-              "score": 58.37,
-              "tvl": 57757,
-              "scored": "2026-12-13"
+              "tvl": 66639,
+              "scored": "2026-12-14"
             },
             {
               "name": "LDO/USDC 1%",
@@ -1723,8 +1704,17 @@
               "protocol": "Uniswap",
               "band": "C",
               "score": 60.37,
-              "tvl": 57660,
-              "scored": "2026-12-13"
+              "tvl": 56635,
+              "scored": "2026-12-14"
+            },
+            {
+              "name": "USDC/CRV 1%",
+              "url": "https://app.pigi.finance/vault/6348",
+              "protocol": "Uniswap",
+              "band": "C",
+              "score": 60.37,
+              "tvl": 56394,
+              "scored": "2026-12-14"
             },
             {
               "name": "PYUSD/USDT 0.01%",
@@ -1732,8 +1722,8 @@
               "protocol": "Uniswap",
               "band": "B",
               "score": 74.7,
-              "tvl": 45488,
-              "scored": "2026-12-13"
+              "tvl": 45470,
+              "scored": "2026-12-14"
             },
             {
               "name": "USD1/USDT 0.01%",
@@ -1741,8 +1731,8 @@
               "protocol": "Uniswap",
               "band": "B",
               "score": 70.7,
-              "tvl": 22544,
-              "scored": "2026-12-13"
+              "tvl": 22525,
+              "scored": "2026-12-14"
             }
           ]
         },
@@ -1755,7 +1745,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-13T20:00:40.055Z"
+      "since": "2026-12-14T22:51:12.614Z"
     }
   }
 }

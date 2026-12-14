@@ -18,7 +18,7 @@
     },
     "defiscoring": {
       "value": "40 · red",
-      "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security",
+      "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security; unobserved components earn no points; score withheld below 50% coverage",
       "details": [
         {
           "name": "Trust",
@@ -27,16 +27,11 @@
         },
         {
           "name": "Liveness",
-          "value": "67",
-          "description": "tvl_change_7d_pct: -3.2"
-        },
-        {
-          "name": "Security",
-          "value": "0",
-          "description": "Source code unavailable · real: false"
+          "value": "66",
+          "description": "tvl_change_7d_pct: -3.66"
         }
       ],
-      "updatedAt": "2026-12-13",
+      "updatedAt": "2026-12-14",
       "url": "https://defiscoring.com/protocols/balancer-v2",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -58,13 +53,8 @@
             },
             {
               "label": "Liveness",
-              "value": 67,
-              "display": "67"
-            },
-            {
-              "label": "Security",
-              "value": 0,
-              "display": "0 · real: false"
+              "value": 66,
+              "display": "66"
             }
           ]
         },
@@ -77,7 +67,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-13T20:00:40.055Z"
+      "since": "2026-12-14T22:51:12.614Z"
     },
     "ethbeat": {
       "status": "none",

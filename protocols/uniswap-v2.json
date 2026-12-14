@@ -209,7 +209,7 @@
     },
     "defiscoring": {
       "value": "43 · red",
-      "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security",
+      "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security; unobserved components earn no points; score withheld below 50% coverage",
       "details": [
         {
           "name": "Trust",
@@ -219,15 +219,10 @@
         {
           "name": "Liveness",
           "value": "75",
-          "description": "tvl_change_7d_pct: 0.72"
-        },
-        {
-          "name": "Security",
-          "value": "0",
-          "description": "Source code unavailable · real: false"
+          "description": "tvl_change_7d_pct: 0.37"
         }
       ],
-      "updatedAt": "2026-12-13",
+      "updatedAt": "2026-12-14",
       "url": "https://defiscoring.com/protocols/uniswap-v2",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -251,11 +246,6 @@
               "label": "Liveness",
               "value": 75,
               "display": "75"
-            },
-            {
-              "label": "Security",
-              "value": 0,
-              "display": "0 · real: false"
             }
           ]
         },
@@ -268,7 +258,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-13T20:00:40.055Z"
+      "since": "2026-12-14T22:51:12.614Z"
     },
     "ethbeat": {
       "status": "none",
@@ -442,45 +432,45 @@
         {
           "name": "Uniswap V2 USDC/WETH",
           "value": "Prime 8.57",
-          "description": "Version v2 · TVL $15.8M · Scored 2026-12-13"
+          "description": "Version v2 · TVL $15.6M · Scored 2026-12-14"
         },
         {
           "name": "Uniswap V2 WETH/USDT",
           "value": "Prime 8.38",
-          "description": "Version v2 · TVL $11.4M · Scored 2026-12-13"
+          "description": "Version v2 · TVL $11.3M · Scored 2026-12-14"
         },
         {
           "name": "Uniswap V2 DAI/WETH",
           "value": "Prime 8.52",
-          "description": "Version v2 · TVL $6.0M · Scored 2026-12-13"
+          "description": "Version v2 · TVL $5.9M · Scored 2026-12-14"
         },
         {
           "name": "Uniswap V2 WBTC/WETH",
           "value": "Prime 8.39",
-          "description": "Version v2 · TVL $5.2M · Scored 2026-12-13"
+          "description": "Version v2 · TVL $5.1M · Scored 2026-12-14"
         },
         {
           "name": "Uniswap V2 USDC/USDT",
           "value": "Prime 8.53",
-          "description": "Version v2 · TVL $2.4M · Scored 2026-12-13"
+          "description": "Version v2 · TVL $2.4M · Scored 2026-12-14"
         },
         {
           "name": "Uniswap V2 UNI/WETH",
           "value": "Core 7.80",
-          "description": "Version v2 · TVL $2.1M · Scored 2026-12-13"
+          "description": "Version v2 · TVL $2.1M · Scored 2026-12-14"
         },
         {
           "name": "Uniswap V2 DAI/USDC",
           "value": "Prime 8.67",
-          "description": "Version v2 · TVL $857K · Scored 2026-12-13"
+          "description": "Version v2 · TVL $856K · Scored 2026-12-14"
         },
         {
           "name": "Uniswap V2 LINK/WETH",
           "value": "Core 7.90",
-          "description": "Version v2 · TVL $770K · Scored 2026-12-13"
+          "description": "Version v2 · TVL $761K · Scored 2026-12-14"
         }
       ],
-      "updatedAt": "2026-12-13",
+      "updatedAt": "2026-12-14",
       "url": "https://analytics.philidor.io/protocols/uniswap",
       "note": "Counted: 8 of the 8 live vault(s) Philidor lists for uniswap under version v2. No vault stands in for the protocol and nothing is averaged — Philidor publishes no protocol-level score.",
       "blocks": [
@@ -559,8 +549,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.57,
-              "tvl": 15752930,
-              "scored": "2026-12-13"
+              "tvl": 15584749,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V2 WETH/USDT",
@@ -569,8 +559,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.38,
-              "tvl": 11436102,
-              "scored": "2026-12-13"
+              "tvl": 11318936,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V2 DAI/WETH",
@@ -579,8 +569,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.52,
-              "tvl": 5962878,
-              "scored": "2026-12-13"
+              "tvl": 5903625,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V2 WBTC/WETH",
@@ -589,8 +579,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.39,
-              "tvl": 5214476,
-              "scored": "2026-12-13"
+              "tvl": 5097202,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V2 USDC/USDT",
@@ -599,8 +589,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.53,
-              "tvl": 2423917,
-              "scored": "2026-12-13"
+              "tvl": 2423192,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V2 UNI/WETH",
@@ -609,8 +599,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.8,
-              "tvl": 2096673,
-              "scored": "2026-12-13"
+              "tvl": 2061297,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V2 DAI/USDC",
@@ -619,8 +609,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.67,
-              "tvl": 856606,
-              "scored": "2026-12-13"
+              "tvl": 855573,
+              "scored": "2026-12-14"
             },
             {
               "name": "Uniswap V2 LINK/WETH",
@@ -629,14 +619,14 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 769905,
-              "scored": "2026-12-13"
+              "tvl": 760700,
+              "scored": "2026-12-14"
             }
           ]
         }
       ],
       "status": "ok",
-      "since": "2026-12-13T20:00:40.055Z"
+      "since": "2026-12-14T22:51:12.614Z"
     },
     "pigi": {
       "status": "none",
