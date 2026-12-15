@@ -942,18 +942,18 @@
           "items": [
             {
               "name": "TVL",
-              "value": "$13.80B",
+              "value": "$13.48B",
               "description": "As ETHBEAT reads it."
             },
             {
               "name": "Share of staked ETH",
-              "value": "21.71%",
-              "description": "As of 2026-12-13."
+              "value": "21.74%",
+              "description": "As of 2026-12-14."
             },
             {
               "name": "Rate-implied yield",
               "value": "2.57%",
-              "description": "As of 2026-12-14."
+              "description": "As of 2026-12-15."
             },
             {
               "name": "Tokens",
@@ -963,7 +963,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-14T22:51:12.614Z"
+      "since": "2026-12-15T21:01:09.607Z"
     },
     "ethbeat-crops": {
       "status": "none",
@@ -986,8 +986,8 @@
         },
         {
           "name": "Vault score, TVL-weighted",
-          "value": "79.8",
-          "description": "The mean of pigi’s latest scores of the 4 rated Ethereum vault(s) that deposit into lido-protocol, weighted by their 30-day average TVL ($15.96B in all). Weight in the score: 0.4. Vaults by band: A 0, B 1, C 0, D 1, F 2."
+          "value": "79.81",
+          "description": "The mean of pigi’s latest scores of the 4 rated Ethereum vault(s) that deposit into lido-protocol, weighted by their 30-day average TVL ($15.82B in all). Weight in the score: 0.4. Vaults by band: A 0, B 1, C 0, D 1, F 2."
         },
         {
           "name": "Weights",
@@ -995,7 +995,7 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2026-12-14",
+      "updatedAt": "2026-12-15",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: lido-protocol. Vault score counts Ethereum vaults only.",
       "blocks": [
@@ -1040,8 +1040,8 @@
               "protocol": "Lido",
               "band": "B",
               "score": 80.9,
-              "tvl": 15662485663,
-              "scored": "2026-12-14"
+              "tvl": 15531616373,
+              "scored": "2026-12-15"
             },
             {
               "name": "Mellow stRATEGY",
@@ -1049,8 +1049,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 149539646,
-              "scored": "2026-12-14"
+              "tvl": 147691221,
+              "scored": "2026-12-15"
             },
             {
               "name": "Lido Earn ETH",
@@ -1058,8 +1058,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 147323706,
-              "scored": "2026-12-14"
+              "tvl": 145520465,
+              "scored": "2026-12-15"
             },
             {
               "name": "Theoriq AlphaVault ETH",
@@ -1067,7 +1067,7 @@
               "protocol": "Mellow",
               "band": "D",
               "score": 43.4,
-              "tvl": 117095,
+              "tvl": 113995,
               "scored": "2026-12-14"
             }
           ]
@@ -1081,7 +1081,124 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-14T22:51:12.614Z"
+      "since": "2026-12-15T21:01:09.607Z"
+    },
+    "defisentinel": {
+      "value": "AAA · 98/100",
+      "details": [
+        {
+          "name": "Active risk alerts",
+          "value": "1 · high 0 · medium 1 · low 0",
+          "description": "DeFi Sentinel’s own count of its active risk alerts for the protocol, by the severity it assigned. Its API publishes the counts only; the alert text is not public."
+        },
+        {
+          "name": "Audit status",
+          "value": "Audited"
+        },
+        {
+          "name": "Badges",
+          "value": "Audited · Verified · Bluechip"
+        },
+        {
+          "name": "Rated",
+          "value": "2026-05-02"
+        }
+      ],
+      "updatedAt": "2026-12-13",
+      "url": "https://defisentinel.org/protocols/lido",
+      "note": "DeFi Sentinel rates Lido as a whole, not Lido alone, across 7 chain(s), Ethereum among them. Its five field scores are on the protocol page; the API does not publish them.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Filed under",
+              "value": "Lido (lido)"
+            },
+            {
+              "name": "Covers (DefiLlama ids)",
+              "value": "lido"
+            },
+            {
+              "name": "Chains",
+              "value": "Ethereum, Arbitrum, Optimism, Base, zkSync, Linea, Scroll"
+            },
+            {
+              "name": "Last updated",
+              "value": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Products (3)",
+          "note": "Each product’s risk level as DeFi Sentinel publishes it.",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Product"
+            },
+            {
+              "key": "type",
+              "label": "Type"
+            },
+            {
+              "key": "risk",
+              "label": "Risk level"
+            }
+          ],
+          "rows": [
+            {
+              "name": "stETH (Liquid Staking)",
+              "type": "Staking",
+              "risk": "Low"
+            },
+            {
+              "name": "wstETH (Wrapped Staked ETH)",
+              "type": "Staking",
+              "risk": "Low"
+            },
+            {
+              "name": "Community Staking Module (CSM)",
+              "type": "Staking",
+              "risk": "Low"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-15T21:01:09.607Z"
+    },
+    "foreshock": {
+      "value": "35.3 · Moderate",
+      "updatedAt": "2026-09-06",
+      "url": "https://foreshock.tech/library/lido-liquid-staking",
+      "note": "Foreshock files Lido as “Lido Liquid Staking” and scores the protocol as a whole, not one deployment. In Foreshock’s words, each reading “is fixed at the date beside it”.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Band",
+              "value": "Moderate"
+            },
+            {
+              "name": "Scale",
+              "value": "0-100, higher is riskier"
+            },
+            {
+              "name": "Reading date",
+              "value": "2026-09-06"
+            },
+            {
+              "name": "Filed under",
+              "value": "Lido Liquid Staking (lido-liquid-staking)"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-15T21:01:09.607Z"
     }
   }
 }

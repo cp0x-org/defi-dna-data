@@ -286,35 +286,35 @@
         {
           "name": "Compound V3 USDC",
           "value": "Core 7.50",
-          "description": "Version v3 · TVL $319.5M · Scored 2026-12-14"
+          "description": "Version v3 · TVL $319.5M · Scored 2026-12-15"
         },
         {
           "name": "Compound V3 USDT",
           "value": "Core 7.50",
-          "description": "Version v3 · TVL $150.2M · Scored 2026-12-14"
+          "description": "Version v3 · TVL $150.2M · Scored 2026-12-15"
         },
         {
           "name": "Compound V3 WETH",
           "value": "Prime 8.25",
-          "description": "Version v3 · TVL $74.2M · Scored 2026-12-14"
+          "description": "Version v3 · TVL $74.2M · Scored 2026-12-15"
         },
         {
           "name": "Compound V3 USDS",
           "value": "Core 7.90",
-          "description": "Version v3 · TVL $1.4M · Scored 2026-12-14"
+          "description": "Version v3 · TVL $1.4M · Scored 2026-12-15"
         },
         {
           "name": "Compound V3 WBTC",
           "value": "Prime 8.71",
-          "description": "Version v3 · TVL $585K · Scored 2026-12-14"
+          "description": "Version v3 · TVL $585K · Scored 2026-12-15"
         },
         {
           "name": "Compound V3 wstETH",
           "value": "Prime 8.24",
-          "description": "Version v3 · TVL $293K · Scored 2026-12-14"
+          "description": "Version v3 · TVL $293K · Scored 2026-12-15"
         }
       ],
-      "updatedAt": "2026-12-14",
+      "updatedAt": "2026-12-15",
       "url": "https://analytics.philidor.io/protocols/compound",
       "note": "Counted: 6 of the 6 live vault(s) Philidor lists for compound under version v3. No vault stands in for the protocol and nothing is averaged — Philidor publishes no protocol-level score.",
       "blocks": [
@@ -394,7 +394,7 @@
               "tier": "Core",
               "score": 7.5,
               "tvl": 319470700,
-              "scored": "2026-12-14"
+              "scored": "2026-12-15"
             },
             {
               "name": "Compound V3 USDT",
@@ -404,7 +404,7 @@
               "tier": "Core",
               "score": 7.5,
               "tvl": 150151736,
-              "scored": "2026-12-14"
+              "scored": "2026-12-15"
             },
             {
               "name": "Compound V3 WETH",
@@ -414,7 +414,7 @@
               "tier": "Prime",
               "score": 8.25,
               "tvl": 74167172,
-              "scored": "2026-12-14"
+              "scored": "2026-12-15"
             },
             {
               "name": "Compound V3 USDS",
@@ -424,7 +424,7 @@
               "tier": "Core",
               "score": 7.9,
               "tvl": 1415509,
-              "scored": "2026-12-14"
+              "scored": "2026-12-15"
             },
             {
               "name": "Compound V3 WBTC",
@@ -434,7 +434,7 @@
               "tier": "Prime",
               "score": 8.71,
               "tvl": 585316,
-              "scored": "2026-12-14"
+              "scored": "2026-12-15"
             },
             {
               "name": "Compound V3 wstETH",
@@ -444,18 +444,130 @@
               "tier": "Prime",
               "score": 8.24,
               "tvl": 293297,
-              "scored": "2026-12-14"
+              "scored": "2026-12-15"
             }
           ]
         }
       ],
       "status": "ok",
-      "since": "2026-12-14T22:51:12.614Z"
+      "since": "2026-12-15T21:01:09.607Z"
     },
     "pigi": {
       "status": "none",
       "note": "pigi.finance has no data for Compound v3.",
       "since": "2026-10-11T16:59:48.502Z"
+    },
+    "defisentinel": {
+      "value": "AAA · 94/100",
+      "details": [
+        {
+          "name": "Active risk alerts",
+          "value": "4 · high 0 · medium 2 · low 2",
+          "description": "DeFi Sentinel’s own count of its active risk alerts for the protocol, by the severity it assigned. Its API publishes the counts only; the alert text is not public."
+        },
+        {
+          "name": "Audit status",
+          "value": "Audited"
+        },
+        {
+          "name": "Badges",
+          "value": "Audited · Verified"
+        },
+        {
+          "name": "Rated",
+          "value": "2026-05-15"
+        }
+      ],
+      "updatedAt": "2026-09-16",
+      "url": "https://defisentinel.org/protocols/compound",
+      "note": "DeFi Sentinel rates Compound Finance as a whole, not Compound v3 alone, across 7 chain(s), Ethereum among them. Its five field scores are on the protocol page; the API does not publish them.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Filed under",
+              "value": "Compound Finance (compound)"
+            },
+            {
+              "name": "Covers (DefiLlama ids)",
+              "value": "compound-v3, compound-v2, compound-v1"
+            },
+            {
+              "name": "Chains",
+              "value": "Ethereum, Arbitrum, Base, Optimism, Polygon, Scroll, Mantle"
+            },
+            {
+              "name": "Last updated",
+              "value": "2026-09-16"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Products (2)",
+          "note": "Each product’s risk level as DeFi Sentinel publishes it.",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Product"
+            },
+            {
+              "key": "type",
+              "label": "Type"
+            },
+            {
+              "key": "risk",
+              "label": "Risk level"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Compound III (Comet) Markets",
+              "type": "Single-Base-Asset Lending",
+              "risk": "Low"
+            },
+            {
+              "name": "Compound V2 Pools",
+              "type": "Pooled Lending",
+              "risk": "Low"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-15T21:01:09.607Z"
+    },
+    "foreshock": {
+      "value": "44 · Moderate",
+      "updatedAt": "2026-09-06",
+      "url": "https://foreshock.tech/library/compound-v3",
+      "note": "Foreshock files Compound v3 as “Compound V3” and scores the protocol as a whole, not one deployment. In Foreshock’s words, each reading “is fixed at the date beside it”.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Band",
+              "value": "Moderate"
+            },
+            {
+              "name": "Scale",
+              "value": "0-100, higher is riskier"
+            },
+            {
+              "name": "Reading date",
+              "value": "2026-09-06"
+            },
+            {
+              "name": "Filed under",
+              "value": "Compound V3 (compound-v3)"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-15T21:01:09.607Z"
     }
   }
 }

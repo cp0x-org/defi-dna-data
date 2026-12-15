@@ -224,6 +224,133 @@
       ],
       "status": "ok",
       "since": "2026-12-01T20:51:22.509Z"
+    },
+    "defisentinel": {
+      "value": "AA · 88/100",
+      "details": [
+        {
+          "name": "Active risk alerts",
+          "value": "6 · high 1 · medium 3 · low 2",
+          "description": "DeFi Sentinel’s own count of its active risk alerts for the protocol, by the severity it assigned. Its API publishes the counts only; the alert text is not public."
+        },
+        {
+          "name": "Audit status",
+          "value": "Audited"
+        },
+        {
+          "name": "Badges",
+          "value": "Audited · Verified"
+        },
+        {
+          "name": "Rated",
+          "value": "2026-05-14"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "url": "https://defisentinel.org/protocols/curve",
+      "note": "DeFi Sentinel rates Curve Finance as a whole, not Curve alone, across 15 chain(s), Ethereum among them. Its five field scores are on the protocol page; the API does not publish them.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Filed under",
+              "value": "Curve Finance (curve)"
+            },
+            {
+              "name": "Covers (DefiLlama ids)",
+              "value": "curve-dex, crvusd, curve-llamalend, curve-llamalend-v2"
+            },
+            {
+              "name": "Chains",
+              "value": "Ethereum, Arbitrum, Base, Optimism, Polygon, Avalanche, Fraxtal, BSC, Gnosis, Mantle, Fantom, Kava, Celo, Moonbeam, Sonic"
+            },
+            {
+              "name": "Last updated",
+              "value": "2026-12-11"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Products (5)",
+          "note": "Each product’s risk level as DeFi Sentinel publishes it.",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Product"
+            },
+            {
+              "key": "type",
+              "label": "Type"
+            },
+            {
+              "key": "risk",
+              "label": "Risk level"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Stableswap Liquidity Pools",
+              "type": "Liquidity Provision",
+              "risk": "Low"
+            },
+            {
+              "name": "Cryptoswap / Tricrypto Pools",
+              "type": "Liquidity Provision",
+              "risk": "Medium"
+            },
+            {
+              "name": "crvUSD Borrowing",
+              "type": "CDP Borrowing",
+              "risk": "Medium"
+            },
+            {
+              "name": "scrvUSD (Savings crvUSD)",
+              "type": "Yield",
+              "risk": "Low"
+            },
+            {
+              "name": "LlamaLend",
+              "type": "Lending",
+              "risk": "Medium"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-15T21:01:09.607Z"
+    },
+    "foreshock": {
+      "value": "51.8 · Elevated",
+      "updatedAt": "2026-09-06",
+      "url": "https://foreshock.tech/library/curve-dex",
+      "note": "Foreshock files Curve as “Curve DEX” and scores the protocol as a whole, not one deployment. In Foreshock’s words, each reading “is fixed at the date beside it”.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Band",
+              "value": "Elevated"
+            },
+            {
+              "name": "Scale",
+              "value": "0-100, higher is riskier"
+            },
+            {
+              "name": "Reading date",
+              "value": "2026-09-06"
+            },
+            {
+              "name": "Filed under",
+              "value": "Curve DEX (curve-dex)"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-15T21:01:09.607Z"
     }
   }
 }

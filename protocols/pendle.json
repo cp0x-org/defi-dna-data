@@ -111,6 +111,128 @@
       "status": "none",
       "note": "pigi.finance has no data for Pendle.",
       "since": "2026-10-11T16:59:48.502Z"
+    },
+    "defisentinel": {
+      "value": "AAA · 94/100",
+      "details": [
+        {
+          "name": "Active risk alerts",
+          "value": "2 · high 0 · medium 2 · low 0",
+          "description": "DeFi Sentinel’s own count of its active risk alerts for the protocol, by the severity it assigned. Its API publishes the counts only; the alert text is not public."
+        },
+        {
+          "name": "Audit status",
+          "value": "Audited"
+        },
+        {
+          "name": "Badges",
+          "value": "Audited · Blue Chip"
+        },
+        {
+          "name": "Rated",
+          "value": "2026-04-28"
+        }
+      ],
+      "updatedAt": "2026-12-13",
+      "url": "https://defisentinel.org/protocols/pendle",
+      "note": "DeFi Sentinel rates Pendle Finance as a whole, not Pendle alone, across 10 chain(s), Ethereum among them. Its five field scores are on the protocol page; the API does not publish them.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Filed under",
+              "value": "Pendle Finance (pendle)"
+            },
+            {
+              "name": "Covers (DefiLlama ids)",
+              "value": "pendle-v2"
+            },
+            {
+              "name": "Chains",
+              "value": "Ethereum, Arbitrum, BSC, Base, Optimism, Sonic, Mantle, Berachain, Avalanche, Hyperliquid"
+            },
+            {
+              "name": "Last updated",
+              "value": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Products (4)",
+          "note": "Each product’s risk level as DeFi Sentinel publishes it.",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Product"
+            },
+            {
+              "key": "type",
+              "label": "Type"
+            },
+            {
+              "key": "risk",
+              "label": "Risk level"
+            }
+          ],
+          "rows": [
+            {
+              "name": "PT (Principal Token)",
+              "type": "Fixed Yield",
+              "risk": "Low"
+            },
+            {
+              "name": "YT (Yield Token)",
+              "type": "Long Yield",
+              "risk": "High"
+            },
+            {
+              "name": "LP (Liquidity Provision)",
+              "type": "LP",
+              "risk": "Medium"
+            },
+            {
+              "name": "sPENDLE",
+              "type": "Staking",
+              "risk": "Medium"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-15T21:01:09.607Z"
+    },
+    "foreshock": {
+      "value": "37.8 · Moderate",
+      "updatedAt": "2026-09-24",
+      "url": "https://foreshock.tech/library/pendle-v2",
+      "note": "Foreshock files Pendle as “Pendle V2” and scores the protocol as a whole, not one deployment. In Foreshock’s words, each reading “is fixed at the date beside it”.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Band",
+              "value": "Moderate"
+            },
+            {
+              "name": "Scale",
+              "value": "0-100, higher is riskier"
+            },
+            {
+              "name": "Reading date",
+              "value": "2026-09-24"
+            },
+            {
+              "name": "Filed under",
+              "value": "Pendle V2 (pendle-v2)"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-15T21:01:09.607Z"
     }
   }
 }

@@ -208,7 +208,7 @@
       "since": "2026-12-01T20:51:22.509Z"
     },
     "defiscoring": {
-      "value": "43 · red",
+      "value": "40 · red",
       "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security; unobserved components earn no points; score withheld below 50% coverage",
       "details": [
         {
@@ -218,11 +218,11 @@
         },
         {
           "name": "Liveness",
-          "value": "75",
-          "description": "tvl_change_7d_pct: 0.37"
+          "value": "67",
+          "description": "tvl_change_7d_pct: -3.12"
         }
       ],
-      "updatedAt": "2026-12-14",
+      "updatedAt": "2026-12-15",
       "url": "https://defiscoring.com/protocols/uniswap-v2",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -234,8 +234,8 @@
           "items": [
             {
               "label": "Score",
-              "value": 43,
-              "display": "43 · red"
+              "value": 40,
+              "display": "40 · red"
             },
             {
               "label": "Trust",
@@ -244,8 +244,8 @@
             },
             {
               "label": "Liveness",
-              "value": 75,
-              "display": "75"
+              "value": 67,
+              "display": "67"
             }
           ]
         },
@@ -258,7 +258,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-14T22:51:12.614Z"
+      "since": "2026-12-15T21:01:09.607Z"
     },
     "ethbeat": {
       "status": "none",
@@ -432,45 +432,45 @@
         {
           "name": "Uniswap V2 USDC/WETH",
           "value": "Prime 8.57",
-          "description": "Version v2 · TVL $15.6M · Scored 2026-12-14"
+          "description": "Version v2 · TVL $15.6M · Scored 2026-12-15"
         },
         {
           "name": "Uniswap V2 WETH/USDT",
           "value": "Prime 8.38",
-          "description": "Version v2 · TVL $11.3M · Scored 2026-12-14"
+          "description": "Version v2 · TVL $11.3M · Scored 2026-12-15"
         },
         {
           "name": "Uniswap V2 DAI/WETH",
           "value": "Prime 8.52",
-          "description": "Version v2 · TVL $5.9M · Scored 2026-12-14"
+          "description": "Version v2 · TVL $5.9M · Scored 2026-12-15"
         },
         {
           "name": "Uniswap V2 WBTC/WETH",
           "value": "Prime 8.39",
-          "description": "Version v2 · TVL $5.1M · Scored 2026-12-14"
+          "description": "Version v2 · TVL $5.1M · Scored 2026-12-15"
         },
         {
           "name": "Uniswap V2 USDC/USDT",
           "value": "Prime 8.53",
-          "description": "Version v2 · TVL $2.4M · Scored 2026-12-14"
+          "description": "Version v2 · TVL $2.4M · Scored 2026-12-15"
         },
         {
           "name": "Uniswap V2 UNI/WETH",
           "value": "Core 7.80",
-          "description": "Version v2 · TVL $2.1M · Scored 2026-12-14"
+          "description": "Version v2 · TVL $2.1M · Scored 2026-12-15"
         },
         {
           "name": "Uniswap V2 DAI/USDC",
           "value": "Prime 8.67",
-          "description": "Version v2 · TVL $856K · Scored 2026-12-14"
+          "description": "Version v2 · TVL $856K · Scored 2026-12-15"
         },
         {
           "name": "Uniswap V2 LINK/WETH",
           "value": "Core 7.90",
-          "description": "Version v2 · TVL $761K · Scored 2026-12-14"
+          "description": "Version v2 · TVL $761K · Scored 2026-12-15"
         }
       ],
-      "updatedAt": "2026-12-14",
+      "updatedAt": "2026-12-15",
       "url": "https://analytics.philidor.io/protocols/uniswap",
       "note": "Counted: 8 of the 8 live vault(s) Philidor lists for uniswap under version v2. No vault stands in for the protocol and nothing is averaged — Philidor publishes no protocol-level score.",
       "blocks": [
@@ -550,7 +550,7 @@
               "tier": "Prime",
               "score": 8.57,
               "tvl": 15584749,
-              "scored": "2026-12-14"
+              "scored": "2026-12-15"
             },
             {
               "name": "Uniswap V2 WETH/USDT",
@@ -560,7 +560,7 @@
               "tier": "Prime",
               "score": 8.38,
               "tvl": 11318936,
-              "scored": "2026-12-14"
+              "scored": "2026-12-15"
             },
             {
               "name": "Uniswap V2 DAI/WETH",
@@ -570,7 +570,7 @@
               "tier": "Prime",
               "score": 8.52,
               "tvl": 5903625,
-              "scored": "2026-12-14"
+              "scored": "2026-12-15"
             },
             {
               "name": "Uniswap V2 WBTC/WETH",
@@ -580,7 +580,7 @@
               "tier": "Prime",
               "score": 8.39,
               "tvl": 5097202,
-              "scored": "2026-12-14"
+              "scored": "2026-12-15"
             },
             {
               "name": "Uniswap V2 USDC/USDT",
@@ -590,7 +590,7 @@
               "tier": "Prime",
               "score": 8.53,
               "tvl": 2423192,
-              "scored": "2026-12-14"
+              "scored": "2026-12-15"
             },
             {
               "name": "Uniswap V2 UNI/WETH",
@@ -600,7 +600,7 @@
               "tier": "Core",
               "score": 7.8,
               "tvl": 2061297,
-              "scored": "2026-12-14"
+              "scored": "2026-12-15"
             },
             {
               "name": "Uniswap V2 DAI/USDC",
@@ -610,7 +610,7 @@
               "tier": "Prime",
               "score": 8.67,
               "tvl": 855573,
-              "scored": "2026-12-14"
+              "scored": "2026-12-15"
             },
             {
               "name": "Uniswap V2 LINK/WETH",
@@ -620,18 +620,135 @@
               "tier": "Core",
               "score": 7.9,
               "tvl": 760700,
-              "scored": "2026-12-14"
+              "scored": "2026-12-15"
             }
           ]
         }
       ],
       "status": "ok",
-      "since": "2026-12-14T22:51:12.614Z"
+      "since": "2026-12-15T21:01:09.607Z"
     },
     "pigi": {
       "status": "none",
       "note": "pigi.finance has no data for Uniswap v2.",
       "since": "2026-10-11T16:59:48.502Z"
+    },
+    "defisentinel": {
+      "value": "AAA · 99/100",
+      "details": [
+        {
+          "name": "Active risk alerts",
+          "value": "1 · high 0 · medium 1 · low 0",
+          "description": "DeFi Sentinel’s own count of its active risk alerts for the protocol, by the severity it assigned. Its API publishes the counts only; the alert text is not public."
+        },
+        {
+          "name": "Audit status",
+          "value": "Audited"
+        },
+        {
+          "name": "Badges",
+          "value": "Audited · Verified · Blue Chip"
+        },
+        {
+          "name": "Rated",
+          "value": "2026-05-03"
+        }
+      ],
+      "updatedAt": "2026-10-31",
+      "url": "https://defisentinel.org/protocols/uniswap",
+      "note": "DeFi Sentinel rates Uniswap as a whole, not Uniswap v2 alone, across 10 chain(s), Ethereum among them. Its five field scores are on the protocol page; the API does not publish them.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Filed under",
+              "value": "Uniswap (uniswap)"
+            },
+            {
+              "name": "Covers (DefiLlama ids)",
+              "value": "uniswap-v2, uniswap-v3, uniswap-v4, uniswap-v1"
+            },
+            {
+              "name": "Chains",
+              "value": "Ethereum, Arbitrum, Base, BSC, Polygon, Optimism, Avalanche, Celo, Gnosis, Unichain"
+            },
+            {
+              "name": "Last updated",
+              "value": "2026-10-31"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Products (3)",
+          "note": "Each product’s risk level as DeFi Sentinel publishes it.",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Product"
+            },
+            {
+              "key": "type",
+              "label": "Type"
+            },
+            {
+              "key": "risk",
+              "label": "Risk level"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Swap",
+              "type": "Trading",
+              "risk": "Low"
+            },
+            {
+              "name": "Liquidity Provision V3",
+              "type": "Market Making",
+              "risk": "Medium"
+            },
+            {
+              "name": "Liquidity Provision V4",
+              "type": "Market Making",
+              "risk": "Medium"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-15T21:01:09.607Z"
+    },
+    "foreshock": {
+      "value": "38.5 · Moderate",
+      "updatedAt": "2026-09-06",
+      "url": "https://foreshock.tech/library/uniswap-v2",
+      "note": "Foreshock files Uniswap v2 as “Uniswap V2” and scores the protocol as a whole, not one deployment. In Foreshock’s words, each reading “is fixed at the date beside it”.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Band",
+              "value": "Moderate"
+            },
+            {
+              "name": "Scale",
+              "value": "0-100, higher is riskier"
+            },
+            {
+              "name": "Reading date",
+              "value": "2026-09-06"
+            },
+            {
+              "name": "Filed under",
+              "value": "Uniswap V2 (uniswap-v2)"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-15T21:01:09.607Z"
     }
   }
 }

@@ -118,8 +118,8 @@
         },
         {
           "name": "Vault score, TVL-weighted",
-          "value": "47.59",
-          "description": "The mean of pigi’s latest scores of the 3 rated Ethereum vault(s) that deposit into fluid, weighted by their 30-day average TVL ($175.3M in all). Weight in the score: 0.4. Vaults by band: A 0, B 0, C 1, D 1, F 1."
+          "value": "47.6",
+          "description": "The mean of pigi’s latest scores of the 3 rated Ethereum vault(s) that deposit into fluid, weighted by their 30-day average TVL ($174.1M in all). Weight in the score: 0.4. Vaults by band: A 0, B 0, C 1, D 1, F 1."
         },
         {
           "name": "Weights",
@@ -127,7 +127,7 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2026-12-14",
+      "updatedAt": "2026-12-15",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: fluid. Vault score counts Ethereum vaults only.",
       "blocks": [
@@ -172,8 +172,8 @@
               "protocol": "Fluid (InstaDapp)",
               "band": "D",
               "score": 51.55,
-              "tvl": 118359759,
-              "scored": "2026-12-14"
+              "tvl": 117415408,
+              "scored": "2026-12-15"
             },
             {
               "name": "Fluid Lite - USD Vault",
@@ -181,8 +181,8 @@
               "protocol": "Fluid Lite",
               "band": "F",
               "score": 25,
-              "tvl": 36498954,
-              "scored": "2026-12-14"
+              "tvl": 36280714,
+              "scored": "2026-12-15"
             },
             {
               "name": "Fluid (InstaDapp) - GHO Lending",
@@ -190,8 +190,8 @@
               "protocol": "Fluid (InstaDapp)",
               "band": "C",
               "score": 65,
-              "tvl": 20400919,
-              "scored": "2026-12-14"
+              "tvl": 20443646,
+              "scored": "2026-12-15"
             }
           ]
         },
@@ -204,7 +204,124 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-14T22:51:12.614Z"
+      "since": "2026-12-15T21:01:09.607Z"
+    },
+    "defisentinel": {
+      "value": "AAA · 92/100",
+      "details": [
+        {
+          "name": "Active risk alerts",
+          "value": "7 · high 0 · medium 3 · low 4",
+          "description": "DeFi Sentinel’s own count of its active risk alerts for the protocol, by the severity it assigned. Its API publishes the counts only; the alert text is not public."
+        },
+        {
+          "name": "Audit status",
+          "value": "Audited"
+        },
+        {
+          "name": "Badges",
+          "value": "Audited · Verified · Trending"
+        },
+        {
+          "name": "Rated",
+          "value": "2026-05-21"
+        }
+      ],
+      "updatedAt": "2026-10-31",
+      "url": "https://defisentinel.org/protocols/fluid",
+      "note": "DeFi Sentinel rates Fluid as a whole, not Fluid alone, across 6 chain(s), Ethereum among them. Its five field scores are on the protocol page; the API does not publish them.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Filed under",
+              "value": "Fluid (fluid)"
+            },
+            {
+              "name": "Covers (DefiLlama ids)",
+              "value": "fluid-lending, fluid-dex, fluid-lite"
+            },
+            {
+              "name": "Chains",
+              "value": "Ethereum, Arbitrum, Base, Polygon, Plasma, Solana"
+            },
+            {
+              "name": "Last updated",
+              "value": "2026-10-31"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Products (3)",
+          "note": "Each product’s risk level as DeFi Sentinel publishes it.",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Product"
+            },
+            {
+              "key": "type",
+              "label": "Type"
+            },
+            {
+              "key": "risk",
+              "label": "Risk level"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Fluid Lending (fTokens)",
+              "type": "Lending",
+              "risk": "Low"
+            },
+            {
+              "name": "Fluid Vault (Borrowing)",
+              "type": "CDP",
+              "risk": "Medium"
+            },
+            {
+              "name": "Fluid DEX (Smart Collateral / Smart Debt)",
+              "type": "DEX",
+              "risk": "Medium"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-15T21:01:09.607Z"
+    },
+    "foreshock": {
+      "value": "45.3 · Moderate",
+      "updatedAt": "2026-09-06",
+      "url": "https://foreshock.tech/library/fluid-lending",
+      "note": "Foreshock files Fluid as “Fluid Lending” and scores the protocol as a whole, not one deployment. In Foreshock’s words, each reading “is fixed at the date beside it”.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Band",
+              "value": "Moderate"
+            },
+            {
+              "name": "Scale",
+              "value": "0-100, higher is riskier"
+            },
+            {
+              "name": "Reading date",
+              "value": "2026-09-06"
+            },
+            {
+              "name": "Filed under",
+              "value": "Fluid Lending (fluid-lending)"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-15T21:01:09.607Z"
     }
   }
 }

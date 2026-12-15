@@ -142,18 +142,18 @@
           "items": [
             {
               "name": "TVL",
-              "value": "$491.3M",
+              "value": "$477.4M",
               "description": "As ETHBEAT reads it."
             },
             {
               "name": "Share of staked ETH",
               "value": "0.80%",
-              "description": "As of 2026-12-13."
+              "description": "As of 2026-12-14."
             },
             {
               "name": "Rate-implied yield",
-              "value": "2.08%",
-              "description": "As of 2026-12-14."
+              "value": "2.09%",
+              "description": "As of 2026-12-15."
             },
             {
               "name": "Tokens",
@@ -163,7 +163,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-14T22:51:12.614Z"
+      "since": "2026-12-15T21:01:09.607Z"
     },
     "ethbeat-crops": {
       "status": "none",
@@ -179,6 +179,123 @@
       "status": "none",
       "note": "pigi.finance has no data for Rocket Pool.",
       "since": "2026-10-11T16:59:48.502Z"
+    },
+    "defisentinel": {
+      "value": "AA · 88/100",
+      "details": [
+        {
+          "name": "Active risk alerts",
+          "value": "5 · high 0 · medium 2 · low 3",
+          "description": "DeFi Sentinel’s own count of its active risk alerts for the protocol, by the severity it assigned. Its API publishes the counts only; the alert text is not public."
+        },
+        {
+          "name": "Audit status",
+          "value": "Audited"
+        },
+        {
+          "name": "Badges",
+          "value": "Audited · Verified · Bluechip"
+        },
+        {
+          "name": "Rated",
+          "value": "2026-05-21"
+        }
+      ],
+      "updatedAt": "2026-10-31",
+      "url": "https://defisentinel.org/protocols/rocket-pool",
+      "note": "DeFi Sentinel rates Rocket Pool as a whole, not Rocket Pool alone, across 1 chain(s), Ethereum among them. Its five field scores are on the protocol page; the API does not publish them.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Filed under",
+              "value": "Rocket Pool (rocket-pool)"
+            },
+            {
+              "name": "Covers (DefiLlama ids)",
+              "value": "rocket-pool"
+            },
+            {
+              "name": "Chains",
+              "value": "Ethereum"
+            },
+            {
+              "name": "Last updated",
+              "value": "2026-10-31"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Products (3)",
+          "note": "Each product’s risk level as DeFi Sentinel publishes it.",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Product"
+            },
+            {
+              "key": "type",
+              "label": "Type"
+            },
+            {
+              "key": "risk",
+              "label": "Risk level"
+            }
+          ],
+          "rows": [
+            {
+              "name": "rETH (Liquid Staking)",
+              "type": "Staking",
+              "risk": "Low"
+            },
+            {
+              "name": "Node Operator (Megapool)",
+              "type": "Staking",
+              "risk": "Medium"
+            },
+            {
+              "name": "RPL Staking (Saturn UARS)",
+              "type": "Staking",
+              "risk": "Medium"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-15T21:01:09.607Z"
+    },
+    "foreshock": {
+      "value": "53.3 · Elevated",
+      "updatedAt": "2026-09-06",
+      "url": "https://foreshock.tech/library/rocket-pool",
+      "note": "Foreshock files Rocket Pool as “Rocket Pool” and scores the protocol as a whole, not one deployment. In Foreshock’s words, each reading “is fixed at the date beside it”.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Band",
+              "value": "Elevated"
+            },
+            {
+              "name": "Scale",
+              "value": "0-100, higher is riskier"
+            },
+            {
+              "name": "Reading date",
+              "value": "2026-09-06"
+            },
+            {
+              "name": "Filed under",
+              "value": "Rocket Pool (rocket-pool)"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-15T21:01:09.607Z"
     }
   }
 }

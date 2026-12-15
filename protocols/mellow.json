@@ -17,7 +17,7 @@
       "since": "2026-10-11T16:59:48.502Z"
     },
     "defiscoring": {
-      "value": "23 · red",
+      "value": "22 · red",
       "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security; unobserved components earn no points; score withheld below 50% coverage",
       "details": [
         {
@@ -27,11 +27,11 @@
         },
         {
           "name": "Liveness",
-          "value": "75",
-          "description": "tvl_change_7d_pct: 0.9"
+          "value": "73",
+          "description": "tvl_change_7d_pct: -0.9"
         }
       ],
-      "updatedAt": "2026-12-14",
+      "updatedAt": "2026-12-15",
       "url": "https://defiscoring.com/protocols/mellow",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -43,8 +43,8 @@
           "items": [
             {
               "label": "Score",
-              "value": 23,
-              "display": "23 · red"
+              "value": 22,
+              "display": "22 · red"
             },
             {
               "label": "Trust",
@@ -53,8 +53,8 @@
             },
             {
               "label": "Liveness",
-              "value": 75,
-              "display": "75"
+              "value": 73,
+              "display": "73"
             }
           ]
         },
@@ -67,7 +67,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-14T22:51:12.614Z"
+      "since": "2026-12-15T21:01:09.607Z"
     },
     "ethbeat": {
       "status": "none",
@@ -95,8 +95,8 @@
         },
         {
           "name": "Vault score, TVL-weighted",
-          "value": "23.05",
-          "description": "The mean of pigi’s latest scores of the 6 rated Ethereum vault(s) that deposit into mellow-core, weighted by their 30-day average TVL ($413.2M in all). Weight in the score: 0.4. Vaults by band: A 0, B 0, C 0, D 1, F 5."
+          "value": "23.06",
+          "description": "The mean of pigi’s latest scores of the 6 rated Ethereum vault(s) that deposit into mellow-core, weighted by their 30-day average TVL ($409.3M in all). Weight in the score: 0.4. Vaults by band: A 0, B 0, C 0, D 1, F 5."
         },
         {
           "name": "Weights",
@@ -104,7 +104,7 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2026-12-14",
+      "updatedAt": "2026-12-15",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: mellow-core. Vault score counts Ethereum vaults only.",
       "blocks": [
@@ -149,8 +149,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 149539646,
-              "scored": "2026-12-14"
+              "tvl": 147691221,
+              "scored": "2026-12-15"
             },
             {
               "name": "Lido Earn ETH",
@@ -158,8 +158,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 147323706,
-              "scored": "2026-12-14"
+              "tvl": 145520465,
+              "scored": "2026-12-15"
             },
             {
               "name": "Lido Earn USD",
@@ -167,8 +167,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 58034919,
-              "scored": "2026-12-14"
+              "tvl": 57914375,
+              "scored": "2026-12-15"
             },
             {
               "name": "Experimental earnUSD",
@@ -176,8 +176,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 30,
-              "tvl": 54069678,
-              "scored": "2026-12-14"
+              "tvl": 53944833,
+              "scored": "2026-12-15"
             },
             {
               "name": "Conservative earnUSD",
@@ -185,8 +185,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 4140558,
-              "scored": "2026-12-14"
+              "tvl": 4141126,
+              "scored": "2026-12-15"
             },
             {
               "name": "Theoriq AlphaVault ETH",
@@ -194,7 +194,7 @@
               "protocol": "Mellow",
               "band": "D",
               "score": 43.4,
-              "tvl": 117095,
+              "tvl": 113995,
               "scored": "2026-12-14"
             }
           ]
@@ -208,7 +208,134 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-14T22:51:12.614Z"
+      "since": "2026-12-15T21:01:09.607Z"
+    },
+    "defisentinel": {
+      "value": "A · 73/100",
+      "details": [
+        {
+          "name": "Active risk alerts",
+          "value": "11 · high 3 · medium 4 · low 4",
+          "description": "DeFi Sentinel’s own count of its active risk alerts for the protocol, by the severity it assigned. Its API publishes the counts only; the alert text is not public."
+        },
+        {
+          "name": "Audit status",
+          "value": "Audited"
+        },
+        {
+          "name": "Badges",
+          "value": "Audited · Verified · Restaking"
+        },
+        {
+          "name": "Rated",
+          "value": "2026-07-08"
+        }
+      ],
+      "updatedAt": "2026-12-13",
+      "url": "https://defisentinel.org/protocols/mellow-restaking",
+      "note": "DeFi Sentinel rates Mellow Restaking as a whole, not Mellow alone, across 7 chain(s), Ethereum among them. Its five field scores are on the protocol page; the API does not publish them.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Filed under",
+              "value": "Mellow Restaking (mellow-restaking)"
+            },
+            {
+              "name": "Covers (DefiLlama ids)",
+              "value": "mellow-restaking, mellow-core, mellow-yield"
+            },
+            {
+              "name": "Chains",
+              "value": "Ethereum, Base, Rootstock, Lisk, Mezo, Polygon, BSC"
+            },
+            {
+              "name": "Last updated",
+              "value": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Products (5)",
+          "note": "Each product’s risk level as DeFi Sentinel publishes it.",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Product"
+            },
+            {
+              "key": "type",
+              "label": "Type"
+            },
+            {
+              "key": "risk",
+              "label": "Risk level"
+            }
+          ],
+          "rows": [
+            {
+              "name": "rstETH (Restaking Vault ETH)",
+              "type": "Liquid Restaking",
+              "risk": "Medium"
+            },
+            {
+              "name": "strETH (Lido stRATEGY Vault)",
+              "type": "Yield Aggregator",
+              "risk": "Low"
+            },
+            {
+              "name": "earnETH / earnUSD / earnUSDc",
+              "type": "Yield Aggregator",
+              "risk": "Low"
+            },
+            {
+              "name": "amphrBTC / Re7rwBTC / mbhBTC / mbhcbBTC",
+              "type": "Liquid Restaking",
+              "risk": "Medium"
+            },
+            {
+              "name": "rsuniBTC / rsUSDe / rsENA",
+              "type": "Liquid Restaking",
+              "risk": "Medium"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-15T21:01:09.607Z"
+    },
+    "foreshock": {
+      "value": "42.5 · Moderate",
+      "updatedAt": "2026-12-10",
+      "url": "https://foreshock.tech/library/mellow-core",
+      "note": "Foreshock files Mellow as “Mellow Core” and scores the protocol as a whole, not one deployment. In Foreshock’s words, each reading “is fixed at the date beside it”.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Band",
+              "value": "Moderate"
+            },
+            {
+              "name": "Scale",
+              "value": "0-100, higher is riskier"
+            },
+            {
+              "name": "Reading date",
+              "value": "2026-12-10"
+            },
+            {
+              "name": "Filed under",
+              "value": "Mellow Core (mellow-core)"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-15T21:01:09.607Z"
     }
   }
 }

@@ -337,11 +337,11 @@
         },
         {
           "name": "Liveness",
-          "value": "71",
-          "description": "tvl_change_7d_pct: -1.55"
+          "value": "69",
+          "description": "tvl_change_7d_pct: -2.57"
         }
       ],
-      "updatedAt": "2026-12-14",
+      "updatedAt": "2026-12-15",
       "url": "https://defiscoring.com/protocols/liquity-v1",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -363,8 +363,8 @@
             },
             {
               "label": "Liveness",
-              "value": 71,
-              "display": "71"
+              "value": 69,
+              "display": "69"
             }
           ]
         },
@@ -377,7 +377,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-14T22:51:12.614Z"
+      "since": "2026-12-15T21:01:09.607Z"
     },
     "ethbeat": {
       "status": "none",
@@ -414,7 +414,7 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2026-12-14",
+      "updatedAt": "2026-12-15",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: liquity-v1-protocol. Vault score counts Ethereum vaults only.",
       "blocks": [
@@ -459,8 +459,8 @@
               "protocol": "Liquity v1",
               "band": "B",
               "score": 80.4,
-              "tvl": 5983917,
-              "scored": "2026-12-14"
+              "tvl": 5964333,
+              "scored": "2026-12-15"
             }
           ]
         },
@@ -473,7 +473,129 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-14T22:51:12.614Z"
+      "since": "2026-12-15T21:01:09.607Z"
+    },
+    "defisentinel": {
+      "value": "AAA · 95/100",
+      "details": [
+        {
+          "name": "Active risk alerts",
+          "value": "2 · high 0 · medium 2 · low 0",
+          "description": "DeFi Sentinel’s own count of its active risk alerts for the protocol, by the severity it assigned. Its API publishes the counts only; the alert text is not public."
+        },
+        {
+          "name": "Audit status",
+          "value": "Audited"
+        },
+        {
+          "name": "Badges",
+          "value": "Audited · Blue Chip · Immutable"
+        },
+        {
+          "name": "Rated",
+          "value": "2026-05-21"
+        }
+      ],
+      "updatedAt": "2026-10-20",
+      "url": "https://defisentinel.org/protocols/liquity",
+      "note": "DeFi Sentinel rates Liquity as a whole, not Liquity v1 alone, across 1 chain(s), Ethereum among them. Its five field scores are on the protocol page; the API does not publish them.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Filed under",
+              "value": "Liquity (liquity)"
+            },
+            {
+              "name": "Covers (DefiLlama ids)",
+              "value": "liquity-v1, liquity-v2"
+            },
+            {
+              "name": "Chains",
+              "value": "Ethereum"
+            },
+            {
+              "name": "Last updated",
+              "value": "2026-10-20"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Products (4)",
+          "note": "Each product’s risk level as DeFi Sentinel publishes it.",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Product"
+            },
+            {
+              "key": "type",
+              "label": "Type"
+            },
+            {
+              "key": "risk",
+              "label": "Risk level"
+            }
+          ],
+          "rows": [
+            {
+              "name": "LUSD Borrowing (V1)",
+              "type": "Lending",
+              "risk": "Medium"
+            },
+            {
+              "name": "BOLD Borrowing (V2)",
+              "type": "Lending",
+              "risk": "Medium"
+            },
+            {
+              "name": "Stability Pool (LUSD or BOLD)",
+              "type": "Savings",
+              "risk": "Medium"
+            },
+            {
+              "name": "LQTY Staking",
+              "type": "Staking",
+              "risk": "Medium"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-15T21:01:09.607Z"
+    },
+    "foreshock": {
+      "value": "43 · Moderate",
+      "updatedAt": "2026-09-07",
+      "url": "https://foreshock.tech/library/liquity-v1",
+      "note": "Foreshock files Liquity v1 as “Liquity V1” and scores the protocol as a whole, not one deployment. In Foreshock’s words, each reading “is fixed at the date beside it”.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Band",
+              "value": "Moderate"
+            },
+            {
+              "name": "Scale",
+              "value": "0-100, higher is riskier"
+            },
+            {
+              "name": "Reading date",
+              "value": "2026-09-07"
+            },
+            {
+              "name": "Filed under",
+              "value": "Liquity V1 (liquity-v1)"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-15T21:01:09.607Z"
     }
   }
 }
