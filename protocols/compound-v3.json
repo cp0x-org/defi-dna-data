@@ -269,194 +269,6 @@
       "note": "DeFi Scoring has no data for Compound v3.",
       "since": "2026-10-11T16:59:48.502Z"
     },
-    "ethbeat": {
-      "status": "none",
-      "note": "ETHBEAT has no data for Compound v3.",
-      "since": "2026-12-06T23:26:05.998Z"
-    },
-    "ethbeat-crops": {
-      "status": "none",
-      "note": "ETHBEAT CROPS has no data for Compound v3.",
-      "since": "2026-12-08T05:43:15.466Z"
-    },
-    "philidor": {
-      "value": "6 vaults rated",
-      "summary": "Philidor scores individual vaults rather than protocols. It rates 6 live Ethereum vault(s) of compound (version v3).",
-      "details": [
-        {
-          "name": "Compound V3 USDC",
-          "value": "Core 7.50",
-          "description": "Version v3 · TVL $319.5M · Scored 2026-12-15"
-        },
-        {
-          "name": "Compound V3 USDT",
-          "value": "Core 7.50",
-          "description": "Version v3 · TVL $150.2M · Scored 2026-12-15"
-        },
-        {
-          "name": "Compound V3 WETH",
-          "value": "Prime 8.25",
-          "description": "Version v3 · TVL $74.2M · Scored 2026-12-15"
-        },
-        {
-          "name": "Compound V3 USDS",
-          "value": "Core 7.90",
-          "description": "Version v3 · TVL $1.4M · Scored 2026-12-15"
-        },
-        {
-          "name": "Compound V3 WBTC",
-          "value": "Prime 8.71",
-          "description": "Version v3 · TVL $585K · Scored 2026-12-15"
-        },
-        {
-          "name": "Compound V3 wstETH",
-          "value": "Prime 8.24",
-          "description": "Version v3 · TVL $293K · Scored 2026-12-15"
-        }
-      ],
-      "updatedAt": "2026-12-15",
-      "url": "https://analytics.philidor.io/protocols/compound",
-      "note": "Counted: 6 of the 6 live vault(s) Philidor lists for compound under version v3. No vault stands in for the protocol and nothing is averaged — Philidor publishes no protocol-level score.",
-      "blocks": [
-        {
-          "type": "facts",
-          "items": [
-            {
-              "name": "Philidor protocol",
-              "value": "compound"
-            },
-            {
-              "name": "Versions",
-              "value": "v3"
-            },
-            {
-              "name": "Vaults listed",
-              "value": "6"
-            },
-            {
-              "name": "Vaults live",
-              "value": "6"
-            },
-            {
-              "name": "Vaults shut down",
-              "value": "0"
-            },
-            {
-              "name": "Vaults rated",
-              "value": "6"
-            }
-          ]
-        },
-        {
-          "type": "table",
-          "title": "Vaults (6)",
-          "note": "Score is out of 10, as Philidor publishes it; the bar only shows its length.",
-          "columns": [
-            {
-              "key": "name",
-              "label": "Vault",
-              "href": "url"
-            },
-            {
-              "key": "version",
-              "label": "Version"
-            },
-            {
-              "key": "curator",
-              "label": "Curator"
-            },
-            {
-              "key": "tier",
-              "label": "Tier"
-            },
-            {
-              "key": "score",
-              "label": "Score",
-              "format": "bar",
-              "max": 10
-            },
-            {
-              "key": "tvl",
-              "label": "TVL",
-              "format": "usd"
-            },
-            {
-              "key": "scored",
-              "label": "Scored"
-            }
-          ],
-          "rows": [
-            {
-              "name": "Compound V3 USDC",
-              "url": "https://analytics.philidor.io/vault/ethereum/0xc3d688b66703497daa19211eedff47f25384cdc3",
-              "version": "v3",
-              "curator": null,
-              "tier": "Core",
-              "score": 7.5,
-              "tvl": 319470700,
-              "scored": "2026-12-15"
-            },
-            {
-              "name": "Compound V3 USDT",
-              "url": "https://analytics.philidor.io/vault/ethereum/0x3afdc9bca9213a35503b077a6072f3d0d5ab0840",
-              "version": "v3",
-              "curator": null,
-              "tier": "Core",
-              "score": 7.5,
-              "tvl": 150151736,
-              "scored": "2026-12-15"
-            },
-            {
-              "name": "Compound V3 WETH",
-              "url": "https://analytics.philidor.io/vault/ethereum/0xa17581a9e3356d9a858b789d68b4d866e593ae94",
-              "version": "v3",
-              "curator": null,
-              "tier": "Prime",
-              "score": 8.25,
-              "tvl": 74167172,
-              "scored": "2026-12-15"
-            },
-            {
-              "name": "Compound V3 USDS",
-              "url": "https://analytics.philidor.io/vault/ethereum/0x5d409e56d886231adaf00c8775665ad0f9897b56",
-              "version": "v3",
-              "curator": null,
-              "tier": "Core",
-              "score": 7.9,
-              "tvl": 1415509,
-              "scored": "2026-12-15"
-            },
-            {
-              "name": "Compound V3 WBTC",
-              "url": "https://analytics.philidor.io/vault/ethereum/0xe85dc543813b8c2cfeaac371517b925a166a9293",
-              "version": "v3",
-              "curator": null,
-              "tier": "Prime",
-              "score": 8.71,
-              "tvl": 585316,
-              "scored": "2026-12-15"
-            },
-            {
-              "name": "Compound V3 wstETH",
-              "url": "https://analytics.philidor.io/vault/ethereum/0x3d0bb1ccab520a66e607822fc55bc921738fafe3",
-              "version": "v3",
-              "curator": null,
-              "tier": "Prime",
-              "score": 8.24,
-              "tvl": 293297,
-              "scored": "2026-12-15"
-            }
-          ]
-        }
-      ],
-      "status": "ok",
-      "since": "2026-12-15T21:01:09.607Z"
-    },
-    "pigi": {
-      "status": "none",
-      "note": "pigi.finance has no data for Compound v3.",
-      "since": "2026-10-11T16:59:48.502Z"
-    },
     "defisentinel": {
       "value": "AAA · 94/100",
       "details": [
@@ -538,6 +350,16 @@
       "status": "ok",
       "since": "2026-12-15T21:01:09.607Z"
     },
+    "ethbeat": {
+      "status": "none",
+      "note": "ETHBEAT has no data for Compound v3.",
+      "since": "2026-12-06T23:26:05.998Z"
+    },
+    "ethbeat-crops": {
+      "status": "none",
+      "note": "ETHBEAT CROPS has no data for Compound v3.",
+      "since": "2026-12-08T05:43:15.466Z"
+    },
     "foreshock": {
       "value": "44 · Moderate",
       "updatedAt": "2026-09-06",
@@ -568,6 +390,184 @@
       ],
       "status": "ok",
       "since": "2026-12-15T21:01:09.607Z"
+    },
+    "philidor": {
+      "value": "6 vaults rated",
+      "summary": "Philidor scores individual vaults rather than protocols. It rates 6 live Ethereum vault(s) of compound (version v3).",
+      "details": [
+        {
+          "name": "Compound V3 USDC",
+          "value": "Core 7.50",
+          "description": "Version v3 · TVL $319.5M · Scored 2026-12-16"
+        },
+        {
+          "name": "Compound V3 USDT",
+          "value": "Core 7.50",
+          "description": "Version v3 · TVL $150.2M · Scored 2026-12-16"
+        },
+        {
+          "name": "Compound V3 WETH",
+          "value": "Prime 8.25",
+          "description": "Version v3 · TVL $74.2M · Scored 2026-12-16"
+        },
+        {
+          "name": "Compound V3 USDS",
+          "value": "Prime 8.43",
+          "description": "Version v3 · TVL $1.4M · Scored 2026-12-16"
+        },
+        {
+          "name": "Compound V3 WBTC",
+          "value": "Prime 8.71",
+          "description": "Version v3 · TVL $585K · Scored 2026-12-16"
+        },
+        {
+          "name": "Compound V3 wstETH",
+          "value": "Prime 8.24",
+          "description": "Version v3 · TVL $293K · Scored 2026-12-16"
+        }
+      ],
+      "updatedAt": "2026-12-16",
+      "url": "https://analytics.philidor.io/protocols/compound",
+      "note": "Counted: 6 of the 6 live vault(s) Philidor lists for compound under version v3. No vault stands in for the protocol and nothing is averaged — Philidor publishes no protocol-level score.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Philidor protocol",
+              "value": "compound"
+            },
+            {
+              "name": "Versions",
+              "value": "v3"
+            },
+            {
+              "name": "Vaults listed",
+              "value": "6"
+            },
+            {
+              "name": "Vaults live",
+              "value": "6"
+            },
+            {
+              "name": "Vaults shut down",
+              "value": "0"
+            },
+            {
+              "name": "Vaults rated",
+              "value": "6"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Vaults (6)",
+          "note": "Score is out of 10, as Philidor publishes it; the bar only shows its length.",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Vault",
+              "href": "url"
+            },
+            {
+              "key": "version",
+              "label": "Version"
+            },
+            {
+              "key": "curator",
+              "label": "Curator"
+            },
+            {
+              "key": "tier",
+              "label": "Tier"
+            },
+            {
+              "key": "score",
+              "label": "Score",
+              "format": "bar",
+              "max": 10
+            },
+            {
+              "key": "tvl",
+              "label": "TVL",
+              "format": "usd"
+            },
+            {
+              "key": "scored",
+              "label": "Scored"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Compound V3 USDC",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xc3d688b66703497daa19211eedff47f25384cdc3",
+              "version": "v3",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.5,
+              "tvl": 319470700,
+              "scored": "2026-12-16"
+            },
+            {
+              "name": "Compound V3 USDT",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x3afdc9bca9213a35503b077a6072f3d0d5ab0840",
+              "version": "v3",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.5,
+              "tvl": 150151736,
+              "scored": "2026-12-16"
+            },
+            {
+              "name": "Compound V3 WETH",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xa17581a9e3356d9a858b789d68b4d866e593ae94",
+              "version": "v3",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.25,
+              "tvl": 74167172,
+              "scored": "2026-12-16"
+            },
+            {
+              "name": "Compound V3 USDS",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x5d409e56d886231adaf00c8775665ad0f9897b56",
+              "version": "v3",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.43,
+              "tvl": 1415509,
+              "scored": "2026-12-16"
+            },
+            {
+              "name": "Compound V3 WBTC",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xe85dc543813b8c2cfeaac371517b925a166a9293",
+              "version": "v3",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.71,
+              "tvl": 585316,
+              "scored": "2026-12-16"
+            },
+            {
+              "name": "Compound V3 wstETH",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x3d0bb1ccab520a66e607822fc55bc921738fafe3",
+              "version": "v3",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.24,
+              "tvl": 293297,
+              "scored": "2026-12-16"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-16T01:19:39.771Z"
+    },
+    "pigi": {
+      "status": "none",
+      "note": "pigi.finance has no data for Compound v3.",
+      "since": "2026-10-11T16:59:48.502Z"
     }
   }
 }

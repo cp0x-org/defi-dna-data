@@ -21,6 +21,97 @@
       "note": "DeFi Scoring has no data for Yearn.",
       "since": "2026-10-11T16:59:48.502Z"
     },
+    "defisentinel": {
+      "value": "AA · 86/100",
+      "details": [
+        {
+          "name": "Active risk alerts",
+          "value": "6 · high 1 · medium 3 · low 2",
+          "description": "DeFi Sentinel’s own count of its active risk alerts for the protocol, by the severity it assigned. Its API publishes the counts only; the alert text is not public."
+        },
+        {
+          "name": "Audit status",
+          "value": "Audited"
+        },
+        {
+          "name": "Badges",
+          "value": "Audited · Blue Chip"
+        },
+        {
+          "name": "Rated",
+          "value": "2026-05-21"
+        }
+      ],
+      "updatedAt": "2026-10-31",
+      "url": "https://defisentinel.org/protocols/yearn",
+      "note": "DeFi Sentinel rates Yearn Finance as a whole, not Yearn alone, across 7 chain(s), Ethereum among them. Its five field scores are on the protocol page; the API does not publish them.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Filed under",
+              "value": "Yearn Finance (yearn)"
+            },
+            {
+              "name": "Covers (DefiLlama ids)",
+              "value": "yearn-finance, yearn-curating"
+            },
+            {
+              "name": "Chains",
+              "value": "Ethereum, Arbitrum, Optimism, Base, Polygon, Fantom, Katana"
+            },
+            {
+              "name": "Last updated",
+              "value": "2026-10-31"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Products (4)",
+          "note": "Each product’s risk level as DeFi Sentinel publishes it.",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Product"
+            },
+            {
+              "key": "type",
+              "label": "Type"
+            },
+            {
+              "key": "risk",
+              "label": "Risk level"
+            }
+          ],
+          "rows": [
+            {
+              "name": "yVaults V3",
+              "type": "Yield Aggregator",
+              "risk": "Medium"
+            },
+            {
+              "name": "yVaults V2",
+              "type": "Yield Aggregator",
+              "risk": "Medium"
+            },
+            {
+              "name": "veYFI",
+              "type": "Staking",
+              "risk": "Medium"
+            },
+            {
+              "name": "yCRV",
+              "type": "LP",
+              "risk": "Medium"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-15T21:01:09.607Z"
+    },
     "ethbeat": {
       "status": "none",
       "note": "ETHBEAT has no data for Yearn.",
@@ -31,6 +122,37 @@
       "note": "ETHBEAT CROPS has no data for Yearn.",
       "since": "2026-12-08T05:43:15.466Z"
     },
+    "foreshock": {
+      "value": "55.3 · Elevated",
+      "updatedAt": "2026-09-06",
+      "url": "https://foreshock.tech/library/yearn-finance",
+      "note": "Foreshock files Yearn as “Yearn Finance” and scores the protocol as a whole, not one deployment. In Foreshock’s words, each reading “is fixed at the date beside it”.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Band",
+              "value": "Elevated"
+            },
+            {
+              "name": "Scale",
+              "value": "0-100, higher is riskier"
+            },
+            {
+              "name": "Reading date",
+              "value": "2026-09-06"
+            },
+            {
+              "name": "Filed under",
+              "value": "Yearn Finance (yearn-finance)"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-15T21:01:09.607Z"
+    },
     "philidor": {
       "value": "67 vaults rated",
       "summary": "Philidor scores individual vaults rather than protocols. It rates 67 live Ethereum vault(s) of yearn (every version it files).",
@@ -38,55 +160,55 @@
         {
           "name": "USDC-1 yVault",
           "value": "Edge 4.90",
-          "description": "Version v3 · TVL $18.3M · Scored 2026-12-15"
+          "description": "Version v3 · TVL $18.3M · Scored 2026-12-16"
         },
         {
           "name": "USD yVault",
           "value": "Edge 4.90",
-          "description": "Version v3 · TVL $14.1M · Scored 2026-12-15"
+          "description": "Version v3 · TVL $14.1M · Scored 2026-12-16"
         },
         {
           "name": "Curve DOLA-sUSDe Factory yVault",
           "value": "Edge 4.90",
-          "description": "Version v2 · TVL $11.5M · Scored 2026-12-15"
+          "description": "Version v2 · TVL $11.5M · Scored 2026-12-16"
         },
         {
           "name": "WETH-1 yVault",
           "value": "Edge 4.90",
-          "description": "Version v3 · TVL $10.3M · Scored 2026-12-15"
+          "description": "Version v3 · TVL $10.3M · Scored 2026-12-16"
         },
         {
           "name": "USDS-1 yVault",
           "value": "Edge 4.90",
-          "description": "Version v3 · TVL $8.8M · Scored 2026-12-15"
+          "description": "Version v3 · TVL $8.8M · Scored 2026-12-16"
         },
         {
           "name": "WETH-2 yVault",
           "value": "Edge 4.90",
-          "description": "Version v3 · TVL $8.3M · Scored 2026-12-15"
+          "description": "Version v3 · TVL $8.3M · Scored 2026-12-16"
         },
         {
           "name": "Yearn BOLD",
           "value": "Edge 4.90",
-          "description": "Version v3 · TVL $8.1M · Scored 2026-12-15"
+          "description": "Version v3 · TVL $8.1M · Scored 2026-12-16"
         },
         {
           "name": "Staked yBOLD",
           "value": "Edge 4.90",
-          "description": "Version v3 · TVL $8.0M · Scored 2026-12-15"
+          "description": "Version v3 · TVL $8.0M · Scored 2026-12-16"
         },
         {
           "name": "WETH yVault",
           "value": "Edge 4.90",
-          "description": "Version v2 · TVL $7.6M · Scored 2026-12-15"
+          "description": "Version v2 · TVL $7.6M · Scored 2026-12-16"
         },
         {
           "name": "USD Coin yVault",
           "value": "Edge 4.90",
-          "description": "Version v3 · TVL $7.5M · Scored 2026-12-15"
+          "description": "Version v3 · TVL $7.5M · Scored 2026-12-16"
         }
       ],
-      "updatedAt": "2026-12-15",
+      "updatedAt": "2026-12-16",
       "url": "https://analytics.philidor.io/protocols/yearn",
       "note": "Counted: 67 of the 67 live vault(s) Philidor lists for yearn under every version it files. No vault stands in for the protocol and nothing is averaged — Philidor publishes no protocol-level score.",
       "blocks": [
@@ -166,7 +288,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 18341226,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "USD yVault",
@@ -176,7 +298,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 14132112,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Curve DOLA-sUSDe Factory yVault",
@@ -186,7 +308,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 11518385,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "WETH-1 yVault",
@@ -196,7 +318,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 10320434,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "USDS-1 yVault",
@@ -206,7 +328,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 8761986,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "WETH-2 yVault",
@@ -216,7 +338,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 8270921,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Yearn BOLD",
@@ -226,7 +348,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 8074766,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Staked yBOLD",
@@ -236,7 +358,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 8003494,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "WETH yVault",
@@ -246,7 +368,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 7605824,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "USD Coin yVault",
@@ -256,7 +378,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 7459516,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "DAI-1 yVault",
@@ -266,7 +388,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 5561819,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "USDT-1 yVault",
@@ -276,7 +398,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 5359138,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Staked Yearn CRV Vault",
@@ -286,7 +408,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 5299347,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Wrapped Ether yVault",
@@ -296,7 +418,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 5010317,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "USDC yVault",
@@ -306,7 +428,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 4704861,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "yvUSD (Locked)",
@@ -316,7 +438,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 4519351,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "USDT yVault",
@@ -326,7 +448,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 4394534,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "USDT yVault",
@@ -336,7 +458,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 4321756,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Curve stETH Factory yVault",
@@ -346,7 +468,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 4173635,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "WBTC-1 yVault",
@@ -356,7 +478,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 3511582,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "WBTC yVault",
@@ -366,7 +488,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 3507500,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "DAI yVault",
@@ -376,7 +498,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 2719050,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Curve stETH Pool yVault",
@@ -386,7 +508,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 2561955,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Morpho Steakhouse USDC Compounder",
@@ -396,7 +518,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 2403226,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Curve reUSD-sDOLA Factory yVault",
@@ -406,7 +528,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 2018908,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Curve msETH Factory yVault",
@@ -416,7 +538,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 1872438,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Curve yETH Factory yVault",
@@ -426,7 +548,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 1869765,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "USDC yVault",
@@ -436,7 +558,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 1489647,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Curve reusdscrv Factory yVault",
@@ -446,7 +568,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 1450270,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "crvUSD-2 yVault",
@@ -456,7 +578,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 1341378,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Curve LUSD Pool yVault",
@@ -466,7 +588,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 1302321,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "USD Coin yVault",
@@ -476,7 +598,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 1119807,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "LP Yearn CRV Vault v2",
@@ -486,7 +608,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 906415,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "DAI yVault",
@@ -496,7 +618,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 900210,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Curve DOLA-sUSDS Factory yVault",
@@ -506,7 +628,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 867035,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Wrapped Ether yVault",
@@ -516,7 +638,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 639018,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Curve TriCryptoUSDC Factory yVault",
@@ -526,7 +648,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 522391,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Curve Iron Bank Pool yVault",
@@ -536,7 +658,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 502514,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Curve sUSD Factory yVault",
@@ -546,7 +668,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 481921,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "USDS Stablecoin yVault",
@@ -556,7 +678,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 454114,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "WETH yVault",
@@ -566,7 +688,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 445500,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "iREET/pmUSD yVault",
@@ -576,7 +698,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 426430,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Curve.Fi USD Stablecoin yVault",
@@ -586,7 +708,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 354763,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Curve LUSD Factory yVault",
@@ -596,7 +718,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 318015,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "DUSD-frxUSD LP",
@@ -606,7 +728,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 305381,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "YFI yVault",
@@ -616,7 +738,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 281680,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "USDC-2 yVault",
@@ -626,7 +748,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 267418,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Curve reusdsfrx Factory yVault",
@@ -636,7 +758,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 261952,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Curve 3Crypto Factory yVault",
@@ -646,7 +768,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 235035,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "DAI-2 yVault",
@@ -656,7 +778,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 214346,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Curve YFI-ETH Pool yVault",
@@ -666,7 +788,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 200847,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Curve CVX-ETH Factory yVault",
@@ -676,7 +798,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 168000,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Curve 3Crypto Pool yVault",
@@ -686,7 +808,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 166344,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Curve GEAR-ETH Factory yVault",
@@ -696,7 +818,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 162538,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Curve msUSD-frxUSD Factory",
@@ -706,7 +828,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 160017,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Lido stETH LP (25 DEC 2025)",
@@ -716,7 +838,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 143089,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Curve USDC-crvUSD Factory yVault",
@@ -726,7 +848,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 133131,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Morpho Gauntlet WETH Prime Compounder",
@@ -736,7 +858,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 129277,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Yearn YB Token yVault",
@@ -746,7 +868,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 123154,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "LINK yVault",
@@ -756,7 +878,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 116102,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "BOLD-USDC",
@@ -766,7 +888,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 114118,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "pmUSD/frxUSD yVault",
@@ -776,7 +898,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 111290,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Curve USDT-crvUSD Factory yVault",
@@ -786,7 +908,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 108424,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "CRV LlamaLend Recovery yVault",
@@ -796,7 +918,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 107962,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Curve msUSD-FRAXBP Factory yVault",
@@ -806,7 +928,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 105145,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Curve CVX-ETH Pool yVault",
@@ -816,7 +938,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 102625,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "UNI yVault",
@@ -826,13 +948,13 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 100397,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             }
           ]
         }
       ],
       "status": "ok",
-      "since": "2026-12-15T21:01:09.607Z"
+      "since": "2026-12-16T01:19:39.771Z"
     },
     "pigi": {
       "value": "D 51.39/100",
@@ -945,128 +1067,6 @@
           "title": "pigi’s formula",
           "paragraphs": [
             "score = 0.6 × the protocol node's own rating + 0.4 × the TVL-weighted mean (weight = tvl_30d_ma share) of the latest published score of every rated vault that deposits into it; with no rated vault the node rating stands alone (applied.k1 = 1). The band is read straight off the thresholds, without the dwell rule that smooths vault bands, so it can move on any day. A vault that deposits into more than one protocol node (every Morpho vault: the framework and the Blue instance) counts toward each. Vault scores are the published ones — their caps were computed against the node rating as of their own date, so after a node re-rate the two terms agree again at the next nightly. chain_id narrows the vault set only."
-          ]
-        }
-      ],
-      "status": "ok",
-      "since": "2026-12-15T21:01:09.607Z"
-    },
-    "defisentinel": {
-      "value": "AA · 86/100",
-      "details": [
-        {
-          "name": "Active risk alerts",
-          "value": "6 · high 1 · medium 3 · low 2",
-          "description": "DeFi Sentinel’s own count of its active risk alerts for the protocol, by the severity it assigned. Its API publishes the counts only; the alert text is not public."
-        },
-        {
-          "name": "Audit status",
-          "value": "Audited"
-        },
-        {
-          "name": "Badges",
-          "value": "Audited · Blue Chip"
-        },
-        {
-          "name": "Rated",
-          "value": "2026-05-21"
-        }
-      ],
-      "updatedAt": "2026-10-31",
-      "url": "https://defisentinel.org/protocols/yearn",
-      "note": "DeFi Sentinel rates Yearn Finance as a whole, not Yearn alone, across 7 chain(s), Ethereum among them. Its five field scores are on the protocol page; the API does not publish them.",
-      "blocks": [
-        {
-          "type": "facts",
-          "items": [
-            {
-              "name": "Filed under",
-              "value": "Yearn Finance (yearn)"
-            },
-            {
-              "name": "Covers (DefiLlama ids)",
-              "value": "yearn-finance, yearn-curating"
-            },
-            {
-              "name": "Chains",
-              "value": "Ethereum, Arbitrum, Optimism, Base, Polygon, Fantom, Katana"
-            },
-            {
-              "name": "Last updated",
-              "value": "2026-10-31"
-            }
-          ]
-        },
-        {
-          "type": "table",
-          "title": "Products (4)",
-          "note": "Each product’s risk level as DeFi Sentinel publishes it.",
-          "columns": [
-            {
-              "key": "name",
-              "label": "Product"
-            },
-            {
-              "key": "type",
-              "label": "Type"
-            },
-            {
-              "key": "risk",
-              "label": "Risk level"
-            }
-          ],
-          "rows": [
-            {
-              "name": "yVaults V3",
-              "type": "Yield Aggregator",
-              "risk": "Medium"
-            },
-            {
-              "name": "yVaults V2",
-              "type": "Yield Aggregator",
-              "risk": "Medium"
-            },
-            {
-              "name": "veYFI",
-              "type": "Staking",
-              "risk": "Medium"
-            },
-            {
-              "name": "yCRV",
-              "type": "LP",
-              "risk": "Medium"
-            }
-          ]
-        }
-      ],
-      "status": "ok",
-      "since": "2026-12-15T21:01:09.607Z"
-    },
-    "foreshock": {
-      "value": "55.3 · Elevated",
-      "updatedAt": "2026-09-06",
-      "url": "https://foreshock.tech/library/yearn-finance",
-      "note": "Foreshock files Yearn as “Yearn Finance” and scores the protocol as a whole, not one deployment. In Foreshock’s words, each reading “is fixed at the date beside it”.",
-      "blocks": [
-        {
-          "type": "facts",
-          "items": [
-            {
-              "name": "Band",
-              "value": "Elevated"
-            },
-            {
-              "name": "Scale",
-              "value": "0-100, higher is riskier"
-            },
-            {
-              "name": "Reading date",
-              "value": "2026-09-06"
-            },
-            {
-              "name": "Filed under",
-              "value": "Yearn Finance (yearn-finance)"
-            }
           ]
         }
       ],

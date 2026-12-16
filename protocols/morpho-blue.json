@@ -147,6 +147,87 @@
       "status": "ok",
       "since": "2026-12-15T21:01:09.607Z"
     },
+    "defisentinel": {
+      "value": "AAA · 93/100",
+      "details": [
+        {
+          "name": "Active risk alerts",
+          "value": "3 · high 0 · medium 3 · low 0",
+          "description": "DeFi Sentinel’s own count of its active risk alerts for the protocol, by the severity it assigned. Its API publishes the counts only; the alert text is not public."
+        },
+        {
+          "name": "Audit status",
+          "value": "Audited"
+        },
+        {
+          "name": "Badges",
+          "value": "Audited · Verified · Trending"
+        },
+        {
+          "name": "Rated",
+          "value": "2026-05-02"
+        }
+      ],
+      "updatedAt": "2026-10-31",
+      "url": "https://defisentinel.org/protocols/morpho",
+      "note": "DeFi Sentinel rates Morpho as a whole, not Morpho Blue alone, across 10 chain(s), Ethereum among them. Its five field scores are on the protocol page; the API does not publish them.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Filed under",
+              "value": "Morpho (morpho)"
+            },
+            {
+              "name": "Covers (DefiLlama ids)",
+              "value": "morpho-blue, morpho-midnight"
+            },
+            {
+              "name": "Chains",
+              "value": "Ethereum, Base, Arbitrum, Optimism, Polygon, Avalanche, Gnosis, Scroll, Unichain, World Chain"
+            },
+            {
+              "name": "Last updated",
+              "value": "2026-10-31"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Products (2)",
+          "note": "Each product’s risk level as DeFi Sentinel publishes it.",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Product"
+            },
+            {
+              "key": "type",
+              "label": "Type"
+            },
+            {
+              "key": "risk",
+              "label": "Risk level"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Morpho Markets",
+              "type": "Lending / Borrowing",
+              "risk": "Low to Medium"
+            },
+            {
+              "name": "Morpho Vaults",
+              "type": "Curated Yield",
+              "risk": "Low to Medium"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-15T21:01:09.607Z"
+    },
     "ethbeat": {
       "status": "none",
       "note": "ETHBEAT has no data for Morpho Blue.",
@@ -156,6 +237,37 @@
       "status": "none",
       "note": "ETHBEAT CROPS has no data for Morpho Blue.",
       "since": "2026-12-08T05:43:15.466Z"
+    },
+    "foreshock": {
+      "value": "29.5 · Moderate",
+      "updatedAt": "2026-09-23",
+      "url": "https://foreshock.tech/library/morpho-blue",
+      "note": "Foreshock files Morpho Blue as “Morpho Blue” and scores the protocol as a whole, not one deployment. In Foreshock’s words, each reading “is fixed at the date beside it”.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Band",
+              "value": "Moderate"
+            },
+            {
+              "name": "Scale",
+              "value": "0-100, higher is riskier"
+            },
+            {
+              "name": "Reading date",
+              "value": "2026-09-23"
+            },
+            {
+              "name": "Filed under",
+              "value": "Morpho Blue (morpho-blue)"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-15T21:01:09.607Z"
     },
     "philidor": {
       "status": "none",
@@ -1128,118 +1240,6 @@
           "title": "pigi’s formula",
           "paragraphs": [
             "score = 0.6 × the protocol node's own rating + 0.4 × the TVL-weighted mean (weight = tvl_30d_ma share) of the latest published score of every rated vault that deposits into it; with no rated vault the node rating stands alone (applied.k1 = 1). The band is read straight off the thresholds, without the dwell rule that smooths vault bands, so it can move on any day. A vault that deposits into more than one protocol node (every Morpho vault: the framework and the Blue instance) counts toward each. Vault scores are the published ones — their caps were computed against the node rating as of their own date, so after a node re-rate the two terms agree again at the next nightly. chain_id narrows the vault set only."
-          ]
-        }
-      ],
-      "status": "ok",
-      "since": "2026-12-15T21:01:09.607Z"
-    },
-    "defisentinel": {
-      "value": "AAA · 93/100",
-      "details": [
-        {
-          "name": "Active risk alerts",
-          "value": "3 · high 0 · medium 3 · low 0",
-          "description": "DeFi Sentinel’s own count of its active risk alerts for the protocol, by the severity it assigned. Its API publishes the counts only; the alert text is not public."
-        },
-        {
-          "name": "Audit status",
-          "value": "Audited"
-        },
-        {
-          "name": "Badges",
-          "value": "Audited · Verified · Trending"
-        },
-        {
-          "name": "Rated",
-          "value": "2026-05-02"
-        }
-      ],
-      "updatedAt": "2026-10-31",
-      "url": "https://defisentinel.org/protocols/morpho",
-      "note": "DeFi Sentinel rates Morpho as a whole, not Morpho Blue alone, across 10 chain(s), Ethereum among them. Its five field scores are on the protocol page; the API does not publish them.",
-      "blocks": [
-        {
-          "type": "facts",
-          "items": [
-            {
-              "name": "Filed under",
-              "value": "Morpho (morpho)"
-            },
-            {
-              "name": "Covers (DefiLlama ids)",
-              "value": "morpho-blue, morpho-midnight"
-            },
-            {
-              "name": "Chains",
-              "value": "Ethereum, Base, Arbitrum, Optimism, Polygon, Avalanche, Gnosis, Scroll, Unichain, World Chain"
-            },
-            {
-              "name": "Last updated",
-              "value": "2026-10-31"
-            }
-          ]
-        },
-        {
-          "type": "table",
-          "title": "Products (2)",
-          "note": "Each product’s risk level as DeFi Sentinel publishes it.",
-          "columns": [
-            {
-              "key": "name",
-              "label": "Product"
-            },
-            {
-              "key": "type",
-              "label": "Type"
-            },
-            {
-              "key": "risk",
-              "label": "Risk level"
-            }
-          ],
-          "rows": [
-            {
-              "name": "Morpho Markets",
-              "type": "Lending / Borrowing",
-              "risk": "Low to Medium"
-            },
-            {
-              "name": "Morpho Vaults",
-              "type": "Curated Yield",
-              "risk": "Low to Medium"
-            }
-          ]
-        }
-      ],
-      "status": "ok",
-      "since": "2026-12-15T21:01:09.607Z"
-    },
-    "foreshock": {
-      "value": "29.5 · Moderate",
-      "updatedAt": "2026-09-23",
-      "url": "https://foreshock.tech/library/morpho-blue",
-      "note": "Foreshock files Morpho Blue as “Morpho Blue” and scores the protocol as a whole, not one deployment. In Foreshock’s words, each reading “is fixed at the date beside it”.",
-      "blocks": [
-        {
-          "type": "facts",
-          "items": [
-            {
-              "name": "Band",
-              "value": "Moderate"
-            },
-            {
-              "name": "Scale",
-              "value": "0-100, higher is riskier"
-            },
-            {
-              "name": "Reading date",
-              "value": "2026-09-23"
-            },
-            {
-              "name": "Filed under",
-              "value": "Morpho Blue (morpho-blue)"
-            }
           ]
         }
       ],

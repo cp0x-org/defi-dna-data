@@ -1009,6 +1009,92 @@
       "status": "none",
       "since": "2026-12-14T22:51:12.614Z"
     },
+    "defisentinel": {
+      "value": "AAA · 94/100",
+      "details": [
+        {
+          "name": "Active risk alerts",
+          "value": "3 · high 0 · medium 2 · low 1",
+          "description": "DeFi Sentinel’s own count of its active risk alerts for the protocol, by the severity it assigned. Its API publishes the counts only; the alert text is not public."
+        },
+        {
+          "name": "Audit status",
+          "value": "Audited"
+        },
+        {
+          "name": "Badges",
+          "value": "Audited · Verified"
+        },
+        {
+          "name": "Rated",
+          "value": "2026-05-08"
+        }
+      ],
+      "updatedAt": "2026-09-16",
+      "url": "https://defisentinel.org/protocols/spark",
+      "note": "DeFi Sentinel rates Spark as a whole, not Spark alone, across 7 chain(s), Ethereum among them. Its five field scores are on the protocol page; the API does not publish them.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Filed under",
+              "value": "Spark (spark)"
+            },
+            {
+              "name": "Covers (DefiLlama ids)",
+              "value": "sparklend, spark-liquidity-layer, spark-savings"
+            },
+            {
+              "name": "Chains",
+              "value": "Ethereum, Gnosis, Arbitrum, Base, Optimism, Unichain, Avalanche"
+            },
+            {
+              "name": "Last updated",
+              "value": "2026-09-16"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Products (3)",
+          "note": "Each product’s risk level as DeFi Sentinel publishes it.",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Product"
+            },
+            {
+              "key": "type",
+              "label": "Type"
+            },
+            {
+              "key": "risk",
+              "label": "Risk level"
+            }
+          ],
+          "rows": [
+            {
+              "name": "SparkLend",
+              "type": "Lending",
+              "risk": "Low"
+            },
+            {
+              "name": "sUSDS / sDAI",
+              "type": "Savings",
+              "risk": "Low"
+            },
+            {
+              "name": "Spark Savings Vaults V2 (spUSDC / spUSDT / spETH)",
+              "type": "Yield",
+              "risk": "Low"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-15T21:01:09.607Z"
+    },
     "ethbeat": {
       "status": "none",
       "note": "ETHBEAT has no data for Spark.",
@@ -1019,6 +1105,37 @@
       "note": "ETHBEAT CROPS has no data for Spark.",
       "since": "2026-12-08T05:43:15.466Z"
     },
+    "foreshock": {
+      "value": "49.8 · Moderate",
+      "updatedAt": "2026-09-06",
+      "url": "https://foreshock.tech/library/sparklend",
+      "note": "Foreshock files Spark as “SparkLend” and scores the protocol as a whole, not one deployment. In Foreshock’s words, each reading “is fixed at the date beside it”.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Band",
+              "value": "Moderate"
+            },
+            {
+              "name": "Scale",
+              "value": "0-100, higher is riskier"
+            },
+            {
+              "name": "Reading date",
+              "value": "2026-09-06"
+            },
+            {
+              "name": "Filed under",
+              "value": "SparkLend (sparklend)"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-15T21:01:09.607Z"
+    },
     "philidor": {
       "value": "19 vaults rated",
       "summary": "Philidor scores individual vaults rather than protocols. It rates 19 live Ethereum vault(s) of spark (every version it files).",
@@ -1026,55 +1143,55 @@
         {
           "name": "USDS Savings Vault",
           "value": "Core 7.90",
-          "description": "Version v2 · TVL $2.81B · Scored 2026-12-15"
+          "description": "Version v2 · TVL $2.81B · Scored 2026-12-16"
         },
         {
           "name": "SparkLend wstETH",
           "value": "Prime 8.74",
-          "description": "Version v1 · TVL $1.95B · Scored 2026-12-15"
+          "description": "Version v1 · TVL $1.95B · Scored 2026-12-16"
         },
         {
           "name": "SparkLend WETH",
           "value": "Prime 8.89",
-          "description": "Version v1 · TVL $810.0M · Scored 2026-12-15"
+          "description": "Version v1 · TVL $810.0M · Scored 2026-12-16"
         },
         {
           "name": "SparkLend USDS",
           "value": "Prime 8.72",
-          "description": "Version v1 · TVL $559.5M · Scored 2026-12-15"
+          "description": "Version v1 · TVL $559.5M · Scored 2026-12-16"
         },
         {
           "name": "Spark Savings USDT",
           "value": "Prime 8.36",
-          "description": "Version v2 · TVL $520.6M · Scored 2026-12-15"
+          "description": "Version v2 · TVL $520.6M · Scored 2026-12-16"
         },
         {
           "name": "SparkLend USDT",
           "value": "Prime 8.13",
-          "description": "Version v1 · TVL $280.5M · Scored 2026-12-15"
+          "description": "Version v1 · TVL $280.5M · Scored 2026-12-16"
         },
         {
           "name": "SparkLend DAI",
           "value": "Prime 8.90",
-          "description": "Version v1 · TVL $250.8M · Scored 2026-12-15"
+          "description": "Version v1 · TVL $250.8M · Scored 2026-12-16"
         },
         {
           "name": "Spark Savings USDC",
           "value": "Prime 8.74",
-          "description": "Version v2 · TVL $208.3M · Scored 2026-12-15"
+          "description": "Version v2 · TVL $208.3M · Scored 2026-12-16"
         },
         {
           "name": "DAI Savings Vault",
           "value": "Prime 8.63",
-          "description": "Version v2 · TVL $146.6M · Scored 2026-12-15"
+          "description": "Version v2 · TVL $146.6M · Scored 2026-12-16"
         },
         {
           "name": "USDC Savings Vault",
           "value": "Prime 8.51",
-          "description": "Version v2 · TVL $106.1M · Scored 2026-12-15"
+          "description": "Version v2 · TVL $106.1M · Scored 2026-12-16"
         }
       ],
-      "updatedAt": "2026-12-15",
+      "updatedAt": "2026-12-16",
       "url": "https://analytics.philidor.io/protocols/spark",
       "note": "Counted: 19 of the 19 live vault(s) Philidor lists for spark under every version it files, with 2 shut-down vault(s) left out. No vault stands in for the protocol and nothing is averaged — Philidor publishes no protocol-level score.",
       "blocks": [
@@ -1154,7 +1271,7 @@
               "tier": "Core",
               "score": 7.9,
               "tvl": 2814472922,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "SparkLend wstETH",
@@ -1164,7 +1281,7 @@
               "tier": "Prime",
               "score": 8.74,
               "tvl": 1948722103,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "SparkLend WETH",
@@ -1174,7 +1291,7 @@
               "tier": "Prime",
               "score": 8.89,
               "tvl": 810010683,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "SparkLend USDS",
@@ -1184,7 +1301,7 @@
               "tier": "Prime",
               "score": 8.72,
               "tvl": 559452175,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Spark Savings USDT",
@@ -1194,7 +1311,7 @@
               "tier": "Prime",
               "score": 8.36,
               "tvl": 520627155,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "SparkLend USDT",
@@ -1204,7 +1321,7 @@
               "tier": "Prime",
               "score": 8.13,
               "tvl": 280496374,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "SparkLend DAI",
@@ -1214,7 +1331,7 @@
               "tier": "Prime",
               "score": 8.9,
               "tvl": 250765451,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Spark Savings USDC",
@@ -1224,7 +1341,7 @@
               "tier": "Prime",
               "score": 8.74,
               "tvl": 208344644,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "DAI Savings Vault",
@@ -1234,7 +1351,7 @@
               "tier": "Prime",
               "score": 8.63,
               "tvl": 146635496,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "USDC Savings Vault",
@@ -1244,7 +1361,7 @@
               "tier": "Prime",
               "score": 8.51,
               "tvl": 106077900,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "SparkLend PYUSD",
@@ -1254,7 +1371,7 @@
               "tier": "Prime",
               "score": 8.91,
               "tvl": 100001188,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "SparkLend cbBTC",
@@ -1264,7 +1381,7 @@
               "tier": "Prime",
               "score": 8.91,
               "tvl": 95711274,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "SparkLend WBTC",
@@ -1274,7 +1391,7 @@
               "tier": "Prime",
               "score": 8.86,
               "tvl": 77700565,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "SparkLend LBTC",
@@ -1284,7 +1401,7 @@
               "tier": "Core",
               "score": 7.9,
               "tvl": 37279314,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "Spark Savings ETH",
@@ -1294,7 +1411,7 @@
               "tier": "Prime",
               "score": 8.44,
               "tvl": 32625076,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "SparkLend USDC",
@@ -1304,7 +1421,7 @@
               "tier": "Prime",
               "score": 8.32,
               "tvl": 22988423,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "SparkLend weETH",
@@ -1314,7 +1431,7 @@
               "tier": "Core",
               "score": 7.9,
               "tvl": 22176442,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "SparkLend RLUSD",
@@ -1324,7 +1441,7 @@
               "tier": "Prime",
               "score": 8.88,
               "tvl": 15000201,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             },
             {
               "name": "SparkLend sUSDS",
@@ -1334,13 +1451,13 @@
               "tier": "Prime",
               "score": 8.81,
               "tvl": 3334943,
-              "scored": "2026-12-15"
+              "scored": "2026-12-16"
             }
           ]
         }
       ],
       "status": "ok",
-      "since": "2026-12-15T21:01:09.607Z"
+      "since": "2026-12-16T01:19:39.771Z"
     },
     "pigi": {
       "value": "B 78.05/100",
@@ -1507,123 +1624,6 @@
           "title": "pigi’s formula",
           "paragraphs": [
             "score = 0.6 × the protocol node's own rating + 0.4 × the TVL-weighted mean (weight = tvl_30d_ma share) of the latest published score of every rated vault that deposits into it; with no rated vault the node rating stands alone (applied.k1 = 1). The band is read straight off the thresholds, without the dwell rule that smooths vault bands, so it can move on any day. A vault that deposits into more than one protocol node (every Morpho vault: the framework and the Blue instance) counts toward each. Vault scores are the published ones — their caps were computed against the node rating as of their own date, so after a node re-rate the two terms agree again at the next nightly. chain_id narrows the vault set only."
-          ]
-        }
-      ],
-      "status": "ok",
-      "since": "2026-12-15T21:01:09.607Z"
-    },
-    "defisentinel": {
-      "value": "AAA · 94/100",
-      "details": [
-        {
-          "name": "Active risk alerts",
-          "value": "3 · high 0 · medium 2 · low 1",
-          "description": "DeFi Sentinel’s own count of its active risk alerts for the protocol, by the severity it assigned. Its API publishes the counts only; the alert text is not public."
-        },
-        {
-          "name": "Audit status",
-          "value": "Audited"
-        },
-        {
-          "name": "Badges",
-          "value": "Audited · Verified"
-        },
-        {
-          "name": "Rated",
-          "value": "2026-05-08"
-        }
-      ],
-      "updatedAt": "2026-09-16",
-      "url": "https://defisentinel.org/protocols/spark",
-      "note": "DeFi Sentinel rates Spark as a whole, not Spark alone, across 7 chain(s), Ethereum among them. Its five field scores are on the protocol page; the API does not publish them.",
-      "blocks": [
-        {
-          "type": "facts",
-          "items": [
-            {
-              "name": "Filed under",
-              "value": "Spark (spark)"
-            },
-            {
-              "name": "Covers (DefiLlama ids)",
-              "value": "sparklend, spark-liquidity-layer, spark-savings"
-            },
-            {
-              "name": "Chains",
-              "value": "Ethereum, Gnosis, Arbitrum, Base, Optimism, Unichain, Avalanche"
-            },
-            {
-              "name": "Last updated",
-              "value": "2026-09-16"
-            }
-          ]
-        },
-        {
-          "type": "table",
-          "title": "Products (3)",
-          "note": "Each product’s risk level as DeFi Sentinel publishes it.",
-          "columns": [
-            {
-              "key": "name",
-              "label": "Product"
-            },
-            {
-              "key": "type",
-              "label": "Type"
-            },
-            {
-              "key": "risk",
-              "label": "Risk level"
-            }
-          ],
-          "rows": [
-            {
-              "name": "SparkLend",
-              "type": "Lending",
-              "risk": "Low"
-            },
-            {
-              "name": "sUSDS / sDAI",
-              "type": "Savings",
-              "risk": "Low"
-            },
-            {
-              "name": "Spark Savings Vaults V2 (spUSDC / spUSDT / spETH)",
-              "type": "Yield",
-              "risk": "Low"
-            }
-          ]
-        }
-      ],
-      "status": "ok",
-      "since": "2026-12-15T21:01:09.607Z"
-    },
-    "foreshock": {
-      "value": "49.8 · Moderate",
-      "updatedAt": "2026-09-06",
-      "url": "https://foreshock.tech/library/sparklend",
-      "note": "Foreshock files Spark as “SparkLend” and scores the protocol as a whole, not one deployment. In Foreshock’s words, each reading “is fixed at the date beside it”.",
-      "blocks": [
-        {
-          "type": "facts",
-          "items": [
-            {
-              "name": "Band",
-              "value": "Moderate"
-            },
-            {
-              "name": "Scale",
-              "value": "0-100, higher is riskier"
-            },
-            {
-              "name": "Reading date",
-              "value": "2026-09-06"
-            },
-            {
-              "name": "Filed under",
-              "value": "SparkLend (sparklend)"
-            }
           ]
         }
       ],
