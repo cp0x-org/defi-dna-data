@@ -95,7 +95,7 @@
       "since": "2026-10-11T16:59:48.502Z"
     },
     "defiscoring": {
-      "value": "43 · red",
+      "value": "36 · red",
       "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security; unobserved components earn no points; score withheld below 50% coverage",
       "details": [
         {
@@ -105,11 +105,11 @@
         },
         {
           "name": "Liveness",
-          "value": "75",
-          "description": "tvl_change_7d_pct: 0.31"
+          "value": "54",
+          "description": "tvl_change_7d_pct: -8.59"
         }
       ],
-      "updatedAt": "2026-12-15",
+      "updatedAt": "2026-12-16",
       "url": "https://defiscoring.com/protocols/uniswap-v4",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -121,8 +121,8 @@
           "items": [
             {
               "label": "Score",
-              "value": 43,
-              "display": "43 · red"
+              "value": 36,
+              "display": "36 · red"
             },
             {
               "label": "Trust",
@@ -131,8 +131,8 @@
             },
             {
               "label": "Liveness",
-              "value": 75,
-              "display": "75"
+              "value": 54,
+              "display": "54"
             }
           ]
         },
@@ -145,7 +145,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-15T21:01:09.607Z"
+      "since": "2026-12-16T16:03:52.523Z"
     },
     "defisentinel": {
       "value": "AAA · 99/100",
@@ -295,7 +295,7 @@
         },
         {
           "name": "Uniswap V4 ETH/LINK 0.3%",
-          "value": "Core 7.68",
+          "value": "Core 7.69",
           "description": "Version v4 · TVL $14.4M · Scored 2026-12-16"
         },
         {
@@ -437,7 +437,7 @@
               "version": "v4",
               "curator": null,
               "tier": "Core",
-              "score": 7.68,
+              "score": 7.69,
               "tvl": 14393097,
               "scored": "2026-12-16"
             },
@@ -795,10 +795,10 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-16T01:19:39.771Z"
+      "since": "2026-12-16T16:03:52.523Z"
     },
     "pigi": {
-      "value": "B 79.66/100",
+      "value": "B 79.89/100",
       "summary": "Uniswap v4 — the Ethereum PoolManager singleton; hookless pools only",
       "details": [
         {
@@ -808,8 +808,8 @@
         },
         {
           "name": "Vault score, TVL-weighted",
-          "value": "77.64",
-          "description": "The mean of pigi’s latest scores of the 5 rated Ethereum vault(s) that deposit into uniswap-v4, weighted by their 30-day average TVL ($218.8M in all). Weight in the score: 0.4. Vaults by band: A 0, B 3, C 2, D 0, F 0."
+          "value": "78.22",
+          "description": "The mean of pigi’s latest scores of the 5 rated Ethereum vault(s) that deposit into uniswap-v4, weighted by their 30-day average TVL ($218.2M in all). Weight in the score: 0.4. Vaults by band: A 0, B 3, C 2, D 0, F 0."
         },
         {
           "name": "Weights",
@@ -817,7 +817,7 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2026-12-15",
+      "updatedAt": "2026-12-16",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: uniswap-v4. Vault score counts Ethereum vaults only.",
       "blocks": [
@@ -862,8 +862,8 @@
               "protocol": "Uniswap v4",
               "band": "B",
               "score": 80.9,
-              "tvl": 100119239,
-              "scored": "2026-12-15"
+              "tvl": 100119249,
+              "scored": "2026-12-16"
             },
             {
               "name": "USDT/USDS 0.0005% v4",
@@ -871,26 +871,17 @@
               "protocol": "Uniswap v4",
               "band": "B",
               "score": 76.5,
-              "tvl": 52001946,
-              "scored": "2026-12-15"
+              "tvl": 51835803,
+              "scored": "2026-12-16"
             },
             {
               "name": "RLUSD/USDS 0.0005% v4",
               "url": "https://app.pigi.finance/vault/120004",
               "protocol": "Uniswap v4",
               "band": "B",
-              "score": 77.8,
-              "tvl": 49997800,
-              "scored": "2026-12-15"
-            },
-            {
-              "name": "ETH/USDT 0.3% v4",
-              "url": "https://app.pigi.finance/vault/120003",
-              "protocol": "Uniswap v4",
-              "band": "C",
-              "score": 60.13,
-              "tvl": 8380680,
-              "scored": "2026-12-15"
+              "score": 80.2,
+              "tvl": 49998253,
+              "scored": "2026-12-16"
             },
             {
               "name": "ETH/USDC 0.3% v4",
@@ -898,8 +889,17 @@
               "protocol": "Uniswap v4",
               "band": "C",
               "score": 62.13,
-              "tvl": 8271700,
-              "scored": "2026-12-15"
+              "tvl": 8171675,
+              "scored": "2026-12-16"
+            },
+            {
+              "name": "ETH/USDT 0.3% v4",
+              "url": "https://app.pigi.finance/vault/120003",
+              "protocol": "Uniswap v4",
+              "band": "C",
+              "score": 60.13,
+              "tvl": 8110701,
+              "scored": "2026-12-16"
             }
           ]
         },
@@ -912,7 +912,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-15T21:01:09.607Z"
+      "since": "2026-12-16T16:03:52.523Z"
     }
   }
 }

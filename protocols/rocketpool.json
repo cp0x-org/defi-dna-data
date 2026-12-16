@@ -186,8 +186,8 @@
       "since": "2026-12-15T21:01:09.607Z"
     },
     "ethbeat": {
-      "value": "Minting: Permissionless · Node operators: Permissionless · Backing: Minipools · Oracle: 5 of 8 · Exit: Burn from buffer · Upgrades: Oracle DAO (5/8)",
-      "summary": "Rocket Pool is an Ethereum liquid staking protocol. Users deposit ETH and receive rETH, a token whose value tracks the protocol's pooled ETH and staking rewards. Validators are run by registered node operators who combine their own ETH bond with ETH supplied by the pool. Withdrawal credentials point to protocol contracts, so operators cannot take user principal. The core trust surface is a 5-of-8 oracle set that reports the balances used to price rETH, with each report limited to a 2% price move and one report every 1 day. The same oracle set can upgrade protocol contracts after a delay of 7 days, subject to a veto by a 2 of 3 (67%) security council Safe. On-chain redemptions cannot be paus…",
+      "value": "Minting: Permissionless · Node operators: Permissionless · Backing: Minipools · Oracle: 5 of 9 · Exit: Burn from buffer · Upgrades: Oracle DAO (5/9)",
+      "summary": "Rocket Pool is an Ethereum liquid staking protocol. Users deposit ETH and receive rETH, a token whose value tracks the protocol's pooled ETH and staking rewards. Validators are run by registered node operators who combine their own ETH bond with ETH supplied by the pool. Withdrawal credentials point to protocol contracts, so operators cannot take user principal. The core trust surface is a 5-of-9 oracle set that reports the balances used to price rETH, with each report limited to a 2% price move and one report every 1 day. The same oracle set can upgrade protocol contracts after a delay of 7 days, subject to a veto by a 2 of 3 (67%) security council Safe. On-chain redemptions cannot be paus…",
       "details": [
         {
           "name": "Minting",
@@ -206,8 +206,8 @@
         },
         {
           "name": "Oracle",
-          "value": "5 of 8 · daily · ≤2% · warning",
-          "description": "5 of 8 oracle DAO members report the rate daily, moving it at most 2% per report. If they stop, the last rate stays in force. The security council can switch reporting off."
+          "value": "5 of 9 · daily · ≤2% · warning",
+          "description": "5 of 9 oracle DAO members report the rate daily, moving it at most 2% per report. If they stop, the last rate stays in force. The security council can switch reporting off."
         },
         {
           "name": "Exit",
@@ -216,8 +216,8 @@
         },
         {
           "name": "Upgrades",
-          "value": "Oracle DAO (5/8) · 14d · council veto · warning",
-          "description": "Only the oracle DAO (5-of-8 majority) can change the code: 7 days before voting, then 7 days in which the 2 of 3 (67%) security council can veto. The vault and token contracts cannot be upgraded."
+          "value": "Oracle DAO (5/9) · 14d · council veto · warning",
+          "description": "Only the oracle DAO (5-of-9 majority) can change the code: 7 days before voting, then 7 days in which the 2 of 3 (67%) security council can veto. The vault and token contracts cannot be upgraded."
         }
       ],
       "url": "https://ethbeat.org/defi/projects/rocketpool",
@@ -228,7 +228,7 @@
           "items": [
             {
               "name": "TVL",
-              "value": "$471.4M",
+              "value": "$465.3M",
               "description": "As ETHBEAT reads it."
             },
             {
@@ -249,7 +249,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-16T01:19:39.771Z"
+      "since": "2026-12-16T16:03:52.523Z"
     },
     "ethbeat-crops": {
       "status": "none",
