@@ -1,0 +1,601 @@
+{
+  "protocolId": "liquity-v1",
+  "feeds": {
+    "credora": {
+      "status": "none",
+      "note": "Credora has no data for Liquity v1.",
+      "since": "2026-10-15T20:22:38.297Z"
+    },
+    "defipunkd": {
+      "value": "Control: green · Ability to exit: green · Autonomy: green · Open Access: green · Verifiability: green (all tentative)",
+      "summary": "Liquity V1 is an immutable, ETH-collateralized CDP protocol on Ethereum. Users open Troves by depositing ETH and minting LUSD (a USD-pegged stablecoin) at a 110% minimum collateral ratio with a one-time borrowing fee; LUSD holders can redeem 1 LUSD for $1 of ETH at any time, and Stability Pool depositors absorb liquidations in exchange for ETH gains. Core contracts have owner()=0x0 (renounced) — no admin, no governance, no upgrade path.",
+      "details": [
+        {
+          "name": "Control",
+          "value": "tentative green",
+          "description": "Fully immutable, no admin keys or upgrades — Assessed by 3 models — Choosing green because on-chain reads at block 25052268–25053830 show owner()==address(0) on all five inspected core contracts (BorrowerOperations, TroveManager, StabilityPool, ActivePool, PriceFeed), and their verified ABIs contain no proxy upgrade hooks, no pause, no parameter setters, and no governor wiring — so the highest tier reachable on any control path is 'no path exists,' which clears the rubric's 'T1 reachable only via immutable contracts' green criterion. The orange steel-man (oracle dependency) is a verifiability concern, not a control concern, since Liquity itself cannot rotate the oracle."
+        },
+        {
+          "name": "Ability to exit",
+          "value": "tentative green",
+          "description": "Immutable contracts, no admin pause possible — Assessed by 3 models — Choosing green because all exit functions (closeTrove, withdrawColl, repayLUSD, withdrawFromSP) are public, have no access restrictions, cannot be paused by any party, execute immediately on-chain, and require no frontend. The contracts are immutable (owner renounced to 0x0), have no pause guards, and the codebase explicitly documents the absence of admin control. This is a reference implementation of fully permissionless exit."
+        },
+        {
+          "name": "Autonomy",
+          "value": "tentative green",
+          "description": "Immutable, dual-oracle fallback, zero admin keys — Assessed by 3 models — Choosing green because the steel-man for green is supported by direct on-chain reads (owner=0x0 on all three core contracts, PriceFeed status=0 with non-zero priceAggregator and non-zero tellorCaller, on-chain constants TIMEOUT/MAX_PRICE_DEVIATION/MAX_PRICE_DIFFERENCE_BETWEEN_ORACLES), while the red steel-man requires a simultaneous compromise of two independent oracle providers AND a price-manipulation that lands within 5% of the malicious feed — a multi-failure correlated scenario, not a single-dependency failure. Module weighting: Liquity V1 ships a single core module (Trove + Stability Pool) holding 100% of TVS (~$53M coll / 28.6M LUSD debt at block 25052269); there are no separate sub-modules or product lines, so weighted overall = green. Impacted TVS under any single-dependency failure: <1%, bounded by the on-chain deviation/timeout caps and the lastGoodPrice fallback."
+        },
+        {
+          "name": "Open Access",
+          "value": "tentative green",
+          "description": "Permissionless immutable contracts, no operator gates — Assessed by 3 models — Choosing green because every checklist item that bears on the grade resolves cleanly toward permissionless: BorrowerOperations and TroveManager have owner()=0x0 with no whitelist modifiers (A1), all user actions are directly callable without operator approval (A2), the LUSD token has no blacklist function (A4), and the official frontend page itself enumerates ~9 legally independent third-party frontends plus a published SDK (A3b), so the orange 'operational capture' steel-man fails on its facts and the red 'contract-level censorship' steel-man has no ABI surface to support it."
+        },
+        {
+          "name": "Verifiability",
+          "value": "tentative green",
+          "description": "Verified source, immutable, multiple top audits — Assessed by 3 models — Choosing green because all three rubric conditions are satisfied: (a) deployed bytecode is verified on Etherscan for both BorrowerOperations and TroveManager (ABI source 'etherscan'), (b) a public source repo (github.com/liquity/dev) corresponds to the deployed system, and (c) ≥1 audit from a recognized firm (Trail of Bits, twice; Coinspect) covered the deployed contracts. The 'orange (audit staleness)' steel-man is structurally defused because owner() returns 0x0 on the inspected contracts and the protocol is immutable — there is no governance / admin path by which the deployed code could have drifted from the audited code, so the >6-month-staleness clause does not apply. The missing pinned commit-SHA / bytecode-match is a scope limit of this run, not a verifiability gap of the protocol, and is recorded in unknowns[]."
+        }
+      ],
+      "url": "https://defipunkd.com/protocol/liquity-v1",
+      "note": "DeFiPunk’d files Liquity v1 as Liquity V1 (\"liquity-v1\"). Grades cover the deployment on every chain it runs on, not Ethereum mainnet alone, and DeFiPunk’d publishes no date with them.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Tier",
+              "value": "silver · Weak AI consensus on all dimensions"
+            },
+            {
+              "name": "Category",
+              "value": "CDP"
+            },
+            {
+              "name": "Upgradeability",
+              "value": "immutable"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Links",
+          "columns": [
+            {
+              "key": "what",
+              "label": "Page",
+              "href": "url"
+            },
+            {
+              "key": "url",
+              "label": "Address"
+            }
+          ],
+          "rows": [
+            {
+              "what": "Bug bounty",
+              "url": "https://immunefi.com/bounty/liquity/"
+            },
+            {
+              "what": "Docs",
+              "url": "https://docs.liquity.org/"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-01T20:51:22.509Z"
+    },
+    "defiscan": {
+      "value": "2 external vendors",
+      "summary": "Liquity V1 is an immutable, governance-free borrowing protocol on Ethereum that issues LUSD stablecoins against ETH collateral at a minimum 110% collateralization ratio. All smart contracts are non-upgradeable with ownership renounced to the zero address, making the protocol fully autonomous. The system relies on Chainlink and Tellor as dual oracle sources for ETH/USD pricing, with an automatic fallback mechanism between the two. The protocol holds $0 in total value across its contracts.",
+      "details": [
+        {
+          "name": "Admins",
+          "value": "0"
+        },
+        {
+          "name": "Contracts",
+          "value": "18"
+        },
+        {
+          "name": "Permissioned functions",
+          "value": "32"
+        },
+        {
+          "name": "Capital at risk",
+          "value": "$0"
+        },
+        {
+          "name": "Token value at risk",
+          "value": "$0"
+        },
+        {
+          "name": "Dependencies",
+          "value": "2"
+        },
+        {
+          "name": "Verified coverage",
+          "value": "100%"
+        }
+      ],
+      "updatedAt": "2026-04-15",
+      "url": "https://www.defiscan.info/protocol/liquity-v1",
+      "note": "Review covers Ethereum. The headline and the findings are the ones DeFiScan’s own page derives from this review, under its rules and in its words. DeFiScan’s review date is 2026-04-15; the compiled JSON was rebuilt on 2026-09-30.",
+      "blocks": [
+        {
+          "type": "findings",
+          "items": [
+            {
+              "title": "Fully immutable protocol",
+              "severity": "positive",
+              "category": null,
+              "description": "All admin controls resolve to immutable contracts or revoked addresses. No admin can modify protocol behavior after deployment."
+            },
+            {
+              "title": "$50.4M TVS",
+              "severity": "info",
+              "category": null,
+              "description": "Total Value Secured by the protocol, consisting of $50.4M in protocol token market cap."
+            },
+            {
+              "title": "2 external vendors",
+              "severity": "warning",
+              "category": null,
+              "description": "The protocol depends on 2 external contracts from 2 vendors, introducing third-party risk. A failure or compromise in any dependency could affect protocol operations."
+            }
+          ]
+        },
+        {
+          "type": "facts",
+          "title": "Governance",
+          "items": [
+            {
+              "name": "Framework",
+              "value": "None"
+            },
+            {
+              "name": "Vote execution",
+              "value": "onchain"
+            },
+            {
+              "name": "Voting unit",
+              "value": "None"
+            },
+            {
+              "name": "Proposal requirements",
+              "value": "The protocol is immutable"
+            }
+          ]
+        },
+        {
+          "type": "bars",
+          "title": "Funds held by contracts",
+          "scale": "USD held by each contract in DeFiScan’s funds list",
+          "items": [
+            {
+              "label": "ActivePool (ETH)",
+              "value": 195520746.0908863,
+              "display": "$195.5M"
+            },
+            {
+              "label": "StabilityPool (LUSD + ETH)",
+              "value": 9217494.59115608,
+              "display": "$9.2M"
+            },
+            {
+              "label": "CollSurplusPool (ETH)",
+              "value": 4382234.665046188,
+              "display": "$4.4M"
+            },
+            {
+              "label": "GasPool (LUSD)",
+              "value": 14083.245295130138,
+              "display": "$14K"
+            }
+          ]
+        },
+        {
+          "type": "bars",
+          "title": "Token supply value",
+          "scale": "USD value of each token’s supply, from DeFiScan’s funds list",
+          "items": [
+            {
+              "label": "LUSD Stablecoin Token",
+              "value": 26316553.5588743,
+              "display": "$26.3M"
+            },
+            {
+              "label": "LQTY Token",
+              "value": 24110000,
+              "display": "$24.1M"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Admins",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Admin"
+            },
+            {
+              "key": "type",
+              "label": "Type"
+            },
+            {
+              "key": "governance",
+              "label": "Governance"
+            },
+            {
+              "key": "capital",
+              "label": "Reachable capital",
+              "format": "usd"
+            },
+            {
+              "key": "tokens",
+              "label": "Reachable token value",
+              "format": "usd"
+            },
+            {
+              "key": "about",
+              "label": "About"
+            }
+          ],
+          "rows": [
+            {
+              "name": "eth:0x0000000000000000000000000000000000000000",
+              "type": "Revoked",
+              "governance": null,
+              "capital": 209120475.34708858,
+              "tokens": 50426553.5588743,
+              "about": null
+            },
+            {
+              "name": "BorrowerOperations",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 209120475.34708858,
+              "tokens": 50426553.5588743,
+              "about": null
+            },
+            {
+              "name": "TroveManager",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 209120475.34708858,
+              "tokens": 50426553.5588743,
+              "about": null
+            },
+            {
+              "name": "StabilityPool",
+              "type": "Immutable",
+              "governance": null,
+              "capital": 209120475.34708858,
+              "tokens": 50426553.5588743,
+              "about": null
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Audits",
+          "columns": [
+            {
+              "key": "author",
+              "label": "Auditor",
+              "href": "url"
+            },
+            {
+              "key": "date",
+              "label": "Date"
+            },
+            {
+              "key": "scope",
+              "label": "Scope"
+            }
+          ],
+          "rows": [
+            {
+              "author": "Trail of Bits",
+              "url": "https://github.com/trailofbits/publications/blob/master/reviews/Liquity.pdf",
+              "date": "2021-01",
+              "scope": "Security Assessment"
+            },
+            {
+              "author": "Trail of Bits",
+              "url": "https://github.com/trailofbits/publications/blob/master/reviews/LiquityProtocolandStabilityPoolFinalReport.pdf",
+              "date": "2021-03",
+              "scope": "Protocol and Stability Pool"
+            },
+            {
+              "author": "Trail of Bits",
+              "url": "https://github.com/trailofbits/publications/blob/master/reviews/LiquityProxyContracts.pdf",
+              "date": "2021-03",
+              "scope": "Proxy Contracts"
+            },
+            {
+              "author": "Coinspect",
+              "url": "https://www.coinspect.com/doc/Liquity%20-%20Smart%20Contract%20Audit%202021.pdf",
+              "date": "2021-03",
+              "scope": "Smart Contracts"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-01T20:51:22.509Z"
+    },
+    "defiscoring": {
+      "value": "43 · red",
+      "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security; unobserved components earn no points; score withheld below 50% coverage",
+      "details": [
+        {
+          "name": "Trust",
+          "value": "50",
+          "description": "audit_count: 2"
+        },
+        {
+          "name": "Liveness",
+          "value": "75",
+          "description": "tvl_change_7d_pct: 2.18"
+        }
+      ],
+      "updatedAt": "2026-12-17",
+      "url": "https://defiscoring.com/protocols/liquity-v1",
+      "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
+      "blocks": [
+        {
+          "type": "bars",
+          "title": "Score and pillars",
+          "scale": "Out of 100: the score and each pillar, as DeFi Scoring publishes them",
+          "max": 100,
+          "items": [
+            {
+              "label": "Score",
+              "value": 43,
+              "display": "43 · red"
+            },
+            {
+              "label": "Trust",
+              "value": 50,
+              "display": "50"
+            },
+            {
+              "label": "Liveness",
+              "value": 75,
+              "display": "75"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Disclaimer",
+          "paragraphs": [
+            "Not financial advice. DeFi Scoring outputs are research opinions, not audits and not investment guidance. See https://defiscoring.com/disclaimer/."
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-17T21:18:12.420Z"
+    },
+    "defisentinel": {
+      "value": "AAA · 95/100",
+      "details": [
+        {
+          "name": "Active risk alerts",
+          "value": "2 · high 0 · medium 2 · low 0",
+          "description": "DeFi Sentinel’s own count of its active risk alerts for the protocol, by the severity it assigned. Its API publishes the counts only; the alert text is not public."
+        },
+        {
+          "name": "Audit status",
+          "value": "Audited"
+        },
+        {
+          "name": "Badges",
+          "value": "Audited · Blue Chip · Immutable"
+        },
+        {
+          "name": "Rated",
+          "value": "2026-05-21"
+        }
+      ],
+      "updatedAt": "2026-10-20",
+      "url": "https://defisentinel.org/protocols/liquity",
+      "note": "DeFi Sentinel rates Liquity as a whole, not Liquity v1 alone, across 1 chain(s), Ethereum among them. Its five field scores are on the protocol page; the API does not publish them.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Filed under",
+              "value": "Liquity (liquity)"
+            },
+            {
+              "name": "Covers (DefiLlama ids)",
+              "value": "liquity-v1, liquity-v2"
+            },
+            {
+              "name": "Chains",
+              "value": "Ethereum"
+            },
+            {
+              "name": "Last updated",
+              "value": "2026-10-20"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Products (4)",
+          "note": "Each product’s risk level as DeFi Sentinel publishes it.",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Product"
+            },
+            {
+              "key": "type",
+              "label": "Type"
+            },
+            {
+              "key": "risk",
+              "label": "Risk level"
+            }
+          ],
+          "rows": [
+            {
+              "name": "LUSD Borrowing (V1)",
+              "type": "Lending",
+              "risk": "Medium"
+            },
+            {
+              "name": "BOLD Borrowing (V2)",
+              "type": "Lending",
+              "risk": "Medium"
+            },
+            {
+              "name": "Stability Pool (LUSD or BOLD)",
+              "type": "Savings",
+              "risk": "Medium"
+            },
+            {
+              "name": "LQTY Staking",
+              "type": "Staking",
+              "risk": "Medium"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-15T21:01:09.607Z"
+    },
+    "ethbeat": {
+      "status": "none",
+      "note": "ETHBEAT has no data for Liquity v1.",
+      "since": "2026-12-06T23:26:05.998Z"
+    },
+    "ethbeat-crops": {
+      "status": "none",
+      "note": "ETHBEAT CROPS has no data for Liquity v1.",
+      "since": "2026-12-08T05:43:15.466Z"
+    },
+    "foreshock": {
+      "value": "43 · Moderate",
+      "updatedAt": "2026-09-07",
+      "url": "https://foreshock.tech/library/liquity-v1",
+      "note": "Foreshock files Liquity v1 as “Liquity V1” and scores the protocol as a whole, not one deployment. In Foreshock’s words, each reading “is fixed at the date beside it”.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Band",
+              "value": "Moderate"
+            },
+            {
+              "name": "Scale",
+              "value": "0-100, higher is riskier"
+            },
+            {
+              "name": "Reading date",
+              "value": "2026-09-07"
+            },
+            {
+              "name": "Filed under",
+              "value": "Liquity V1 (liquity-v1)"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-15T21:01:09.607Z"
+    },
+    "philidor": {
+      "status": "none",
+      "note": "Philidor Analytics has no data for Liquity v1.",
+      "since": "2026-10-11T16:59:48.502Z"
+    },
+    "pigi": {
+      "value": "B 78.96/100",
+      "summary": "Liquity V1 — ownerless LUSD CDP system (Ethereum, since 2021-04-05)",
+      "details": [
+        {
+          "name": "Node rating",
+          "value": "78/100",
+          "description": "pigi’s own rating of liquity-v1-protocol itself, 0–100, higher = safer. Its rubric covers audits and bounty, admin and pause authority, operational history and scale. Rated 2026-10-08, methodology 1.15.0. Weight in the score: 0.6."
+        },
+        {
+          "name": "Vault score, TVL-weighted",
+          "value": "80.4",
+          "description": "The mean of pigi’s latest scores of the 1 rated Ethereum vault(s) that deposit into liquity-v1-protocol, weighted by their 30-day average TVL ($5.9M in all). Weight in the score: 0.4. Vaults by band: A 0, B 1, C 0, D 0, F 0."
+        },
+        {
+          "name": "Weights",
+          "value": "node 0.6 · vaults 0.4",
+          "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
+        }
+      ],
+      "updatedAt": "2026-12-17",
+      "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
+      "note": "Headline: liquity-v1-protocol. Vault score counts Ethereum vaults only.",
+      "blocks": [
+        {
+          "type": "table",
+          "title": "Vaults (1)",
+          "note": "Score is out of 100, as pigi publishes it; the bar only shows its length.",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Vault",
+              "href": "url"
+            },
+            {
+              "key": "protocol",
+              "label": "Protocol"
+            },
+            {
+              "key": "band",
+              "label": "Band"
+            },
+            {
+              "key": "score",
+              "label": "Score",
+              "format": "bar",
+              "max": 100
+            },
+            {
+              "key": "tvl",
+              "label": "TVL",
+              "format": "usd"
+            },
+            {
+              "key": "scored",
+              "label": "Scored"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Liquity v1 - Stability Pool",
+              "url": "https://app.pigi.finance/vault/3",
+              "protocol": "Liquity v1",
+              "band": "B",
+              "score": 80.4,
+              "tvl": 5931889,
+              "scored": "2026-12-17"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "pigi’s formula",
+          "paragraphs": [
+            "score = 0.6 × the protocol node's own rating + 0.4 × the TVL-weighted mean (weight = tvl_30d_ma share) of the latest published score of every rated vault that deposits into it; with no rated vault the node rating stands alone (applied.k1 = 1). The band is read straight off the thresholds, without the dwell rule that smooths vault bands, so it can move on any day. A vault that deposits into more than one protocol node (every Morpho vault: the framework and the Blue instance) counts toward each. Vault scores are the published ones — their caps were computed against the node rating as of their own date, so after a node re-rate the two terms agree again at the next nightly. chain_id narrows the vault set only."
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-17T11:45:13.492Z"
+    }
+  }
+}
