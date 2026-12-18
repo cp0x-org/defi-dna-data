@@ -208,7 +208,7 @@
       "since": "2026-12-01T20:51:22.509Z"
     },
     "defiscoring": {
-      "value": "42 · red",
+      "value": "43 · red",
       "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security; unobserved components earn no points; score withheld below 50% coverage",
       "details": [
         {
@@ -218,8 +218,8 @@
         },
         {
           "name": "Liveness",
-          "value": "72",
-          "description": "tvl_change_7d_pct: -1.14"
+          "value": "75",
+          "description": "tvl_change_7d_pct: 2.69"
         }
       ],
       "updatedAt": "2026-12-18",
@@ -234,8 +234,8 @@
           "items": [
             {
               "label": "Score",
-              "value": 42,
-              "display": "42 · red"
+              "value": 43,
+              "display": "43 · red"
             },
             {
               "label": "Trust",
@@ -244,8 +244,8 @@
             },
             {
               "label": "Liveness",
-              "value": 72,
-              "display": "72"
+              "value": 75,
+              "display": "75"
             }
           ]
         },
@@ -258,7 +258,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-18T11:26:21.621Z"
+      "since": "2026-12-18T21:13:10.241Z"
     },
     "defisentinel": {
       "value": "AAA · 99/100",
@@ -548,23 +548,23 @@
       "details": [
         {
           "name": "Uniswap V2 USDC/WETH",
-          "value": "Prime 8.47",
-          "description": "Version v2 · TVL $15.6M · Scored 2026-12-18"
+          "value": "Prime 8.57",
+          "description": "Version v2 · TVL $15.9M · Scored 2026-12-18"
         },
         {
           "name": "Uniswap V2 WETH/USDT",
-          "value": "Core 7.90",
-          "description": "Version v2 · TVL $11.3M · Scored 2026-12-18"
+          "value": "Prime 8.38",
+          "description": "Version v2 · TVL $11.5M · Scored 2026-12-18"
         },
         {
           "name": "Uniswap V2 DAI/WETH",
-          "value": "Prime 8.42",
-          "description": "Version v2 · TVL $5.9M · Scored 2026-12-18"
+          "value": "Prime 8.52",
+          "description": "Version v2 · TVL $6.0M · Scored 2026-12-18"
         },
         {
           "name": "Uniswap V2 WBTC/WETH",
-          "value": "Core 7.90",
-          "description": "Version v2 · TVL $5.0M · Scored 2026-12-18"
+          "value": "Prime 8.39",
+          "description": "Version v2 · TVL $5.1M · Scored 2026-12-18"
         },
         {
           "name": "Uniswap V2 USDC/USDT",
@@ -573,8 +573,8 @@
         },
         {
           "name": "Uniswap V2 UNI/WETH",
-          "value": "Core 7.70",
-          "description": "Version v2 · TVL $2.0M · Scored 2026-12-18"
+          "value": "Core 7.80",
+          "description": "Version v2 · TVL $2.2M · Scored 2026-12-18"
         },
         {
           "name": "Uniswap V2 DAI/USDC",
@@ -584,7 +584,7 @@
         {
           "name": "Uniswap V2 LINK/WETH",
           "value": "Core 7.90",
-          "description": "Version v2 · TVL $779K · Scored 2026-12-18"
+          "description": "Version v2 · TVL $805K · Scored 2026-12-18"
         }
       ],
       "updatedAt": "2026-12-18",
@@ -665,8 +665,8 @@
               "version": "v2",
               "curator": null,
               "tier": "Prime",
-              "score": 8.47,
-              "tvl": 15568045,
+              "score": 8.57,
+              "tvl": 15867573,
               "scored": "2026-12-18"
             },
             {
@@ -674,9 +674,9 @@
               "url": "https://analytics.philidor.io/vault/ethereum/0x0d4a11d5eeaac28ec3f61d100daf4d40471f1852",
               "version": "v2",
               "curator": null,
-              "tier": "Core",
-              "score": 7.9,
-              "tvl": 11299408,
+              "tier": "Prime",
+              "score": 8.38,
+              "tvl": 11518455,
               "scored": "2026-12-18"
             },
             {
@@ -685,8 +685,8 @@
               "version": "v2",
               "curator": null,
               "tier": "Prime",
-              "score": 8.42,
-              "tvl": 5897191,
+              "score": 8.52,
+              "tvl": 6010051,
               "scored": "2026-12-18"
             },
             {
@@ -694,9 +694,9 @@
               "url": "https://analytics.philidor.io/vault/ethereum/0xbb2b8038a1640196fbe3e38816f3e67cba72d940",
               "version": "v2",
               "curator": null,
-              "tier": "Core",
-              "score": 7.9,
-              "tvl": 4974507,
+              "tier": "Prime",
+              "score": 8.39,
+              "tvl": 5120789,
               "scored": "2026-12-18"
             },
             {
@@ -706,7 +706,7 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.53,
-              "tvl": 2423071,
+              "tvl": 2423173,
               "scored": "2026-12-18"
             },
             {
@@ -715,8 +715,8 @@
               "version": "v2",
               "curator": null,
               "tier": "Core",
-              "score": 7.7,
-              "tvl": 2028373,
+              "score": 7.8,
+              "tvl": 2150305,
               "scored": "2026-12-18"
             },
             {
@@ -726,7 +726,7 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.67,
-              "tvl": 855675,
+              "tvl": 855579,
               "scored": "2026-12-18"
             },
             {
@@ -736,14 +736,14 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 779492,
+              "tvl": 805399,
               "scored": "2026-12-18"
             }
           ]
         }
       ],
       "status": "ok",
-      "since": "2026-12-18T11:26:21.621Z"
+      "since": "2026-12-18T21:13:10.241Z"
     },
     "pigi": {
       "status": "none",
