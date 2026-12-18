@@ -327,7 +327,7 @@
       "since": "2026-12-01T20:51:22.509Z"
     },
     "defiscoring": {
-      "value": "43 · red",
+      "value": "40 · red",
       "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security; unobserved components earn no points; score withheld below 50% coverage",
       "details": [
         {
@@ -337,11 +337,11 @@
         },
         {
           "name": "Liveness",
-          "value": "75",
-          "description": "tvl_change_7d_pct: 2.18"
+          "value": "68",
+          "description": "tvl_change_7d_pct: -2.81"
         }
       ],
-      "updatedAt": "2026-12-17",
+      "updatedAt": "2026-12-18",
       "url": "https://defiscoring.com/protocols/liquity-v1",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -353,8 +353,8 @@
           "items": [
             {
               "label": "Score",
-              "value": 43,
-              "display": "43 · red"
+              "value": 40,
+              "display": "40 · red"
             },
             {
               "label": "Trust",
@@ -363,8 +363,8 @@
             },
             {
               "label": "Liveness",
-              "value": 75,
-              "display": "75"
+              "value": 68,
+              "display": "68"
             }
           ]
         },
@@ -377,7 +377,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-17T21:18:12.420Z"
+      "since": "2026-12-18T11:26:21.621Z"
     },
     "defisentinel": {
       "value": "AAA · 95/100",
@@ -536,7 +536,7 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2026-12-17",
+      "updatedAt": "2026-12-18",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: liquity-v1-protocol. Vault score counts Ethereum vaults only.",
       "blocks": [
@@ -581,8 +581,8 @@
               "protocol": "Liquity v1",
               "band": "B",
               "score": 80.4,
-              "tvl": 5931889,
-              "scored": "2026-12-17"
+              "tvl": 5915708,
+              "scored": "2026-12-18"
             }
           ]
         },
@@ -595,7 +595,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-17T11:45:13.492Z"
+      "since": "2026-12-18T11:26:21.621Z"
     }
   }
 }

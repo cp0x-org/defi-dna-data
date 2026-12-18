@@ -1615,7 +1615,7 @@
       "since": "2026-12-01T20:51:22.509Z"
     },
     "defiscoring": {
-      "value": "42 · red",
+      "value": "41 · red",
       "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security; unobserved components earn no points; score withheld below 50% coverage",
       "details": [
         {
@@ -1625,11 +1625,11 @@
         },
         {
           "name": "Liveness",
-          "value": "74",
-          "description": "tvl_change_7d_pct: -0.35"
+          "value": "69",
+          "description": "tvl_change_7d_pct: -2.54"
         }
       ],
-      "updatedAt": "2026-12-17",
+      "updatedAt": "2026-12-18",
       "url": "https://defiscoring.com/protocols/aave-v3",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -1641,8 +1641,8 @@
           "items": [
             {
               "label": "Score",
-              "value": 42,
-              "display": "42 · red"
+              "value": 41,
+              "display": "41 · red"
             },
             {
               "label": "Trust",
@@ -1651,8 +1651,8 @@
             },
             {
               "label": "Liveness",
-              "value": 74,
-              "display": "74"
+              "value": 69,
+              "display": "69"
             }
           ]
         },
@@ -1665,7 +1665,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-17T21:18:12.420Z"
+      "since": "2026-12-18T11:26:21.621Z"
     },
     "defisentinel": {
       "value": "AAA · 97/100",
@@ -1800,56 +1800,56 @@
       "details": [
         {
           "name": "Aave Ethereum WETH",
-          "value": "Prime 8.89",
-          "description": "Version v3 · TVL $3.31B · Scored 2026-12-17"
+          "value": "Core 7.90",
+          "description": "Version v3 · TVL $3.21B · Scored 2026-12-18"
         },
         {
           "name": "Aave Ethereum USDC",
           "value": "Prime 9.04",
-          "description": "Version v3 · TVL $2.94B · Scored 2026-12-17"
+          "description": "Version v3 · TVL $2.94B · Scored 2026-12-18"
         },
         {
           "name": "Aave Ethereum USDT",
           "value": "Prime 8.85",
-          "description": "Version v3 · TVL $2.46B · Scored 2026-12-17"
+          "description": "Version v3 · TVL $2.45B · Scored 2026-12-18"
         },
         {
           "name": "Aave Ethereum weETH",
           "value": "Core 7.90",
-          "description": "Version v3 · TVL $2.11B · Scored 2026-12-17"
+          "description": "Version v3 · TVL $2.09B · Scored 2026-12-18"
         },
         {
           "name": "Aave Ethereum wstETH",
-          "value": "Prime 8.89",
-          "description": "Version v3 · TVL $2.04B · Scored 2026-12-17"
+          "value": "Core 7.90",
+          "description": "Version v3 · TVL $1.99B · Scored 2026-12-18"
         },
         {
           "name": "Aave Ethereum WBTC",
           "value": "Prime 8.86",
-          "description": "Version v3 · TVL $1.71B · Scored 2026-12-17"
+          "description": "Version v3 · TVL $1.66B · Scored 2026-12-18"
         },
         {
           "name": "Aave Ethereum cbBTC",
           "value": "Prime 8.91",
-          "description": "Version v3 · TVL $1.29B · Scored 2026-12-17"
+          "description": "Version v3 · TVL $1.25B · Scored 2026-12-18"
         },
         {
           "name": "Aave Ethereum USDe",
           "value": "Core 7.90",
-          "description": "Version v3 · TVL $534.6M · Scored 2026-12-17"
+          "description": "Version v3 · TVL $546.0M · Scored 2026-12-18"
         },
         {
           "name": "Aave Ethereum sUSDe",
           "value": "Core 7.90",
-          "description": "Version v3 · TVL $271.4M · Scored 2026-12-17"
+          "description": "Version v3 · TVL $271.5M · Scored 2026-12-18"
         },
         {
           "name": "Aave EthereumHorizon RLUSD",
           "value": "Core 7.54",
-          "description": "Version v3-horizon · TVL $148.2M · Scored 2026-12-17"
+          "description": "Version v3-horizon · TVL $148.1M · Scored 2026-12-18"
         }
       ],
-      "updatedAt": "2026-12-17",
+      "updatedAt": "2026-12-18",
       "url": "https://analytics.philidor.io/protocols/aave",
       "note": "Counted: 38 of the 38 live vault(s) Philidor lists for aave under version v3, v3-lido, v3-horizon, with 15 shut-down vault(s) left out. No vault stands in for the protocol and nothing is averaged — Philidor publishes no protocol-level score.",
       "blocks": [
@@ -1926,10 +1926,10 @@
               "url": "https://analytics.philidor.io/vault/ethereum/0x4d5f47fa6a74757f35c14fd3a6ef8e3c9bc514e8",
               "version": "v3",
               "curator": null,
-              "tier": "Prime",
-              "score": 8.89,
-              "tvl": 3313016546,
-              "scored": "2026-12-17"
+              "tier": "Core",
+              "score": 7.9,
+              "tvl": 3208797026,
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave Ethereum USDC",
@@ -1938,8 +1938,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 9.04,
-              "tvl": 2936696948,
-              "scored": "2026-12-17"
+              "tvl": 2941176434,
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave Ethereum USDT",
@@ -1948,8 +1948,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.85,
-              "tvl": 2461626389,
-              "scored": "2026-12-17"
+              "tvl": 2450312117,
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave Ethereum weETH",
@@ -1958,18 +1958,18 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 2107592418,
-              "scored": "2026-12-17"
+              "tvl": 2091047593,
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave Ethereum wstETH",
               "url": "https://analytics.philidor.io/vault/ethereum/0x0b925ed163218f6662a35e0f0371ac234f9e9371",
               "version": "v3",
               "curator": null,
-              "tier": "Prime",
-              "score": 8.89,
-              "tvl": 2043326805,
-              "scored": "2026-12-17"
+              "tier": "Core",
+              "score": 7.9,
+              "tvl": 1990187651,
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave Ethereum WBTC",
@@ -1978,8 +1978,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.86,
-              "tvl": 1708366553,
-              "scored": "2026-12-17"
+              "tvl": 1656030980,
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave Ethereum cbBTC",
@@ -1988,8 +1988,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.91,
-              "tvl": 1290222367,
-              "scored": "2026-12-17"
+              "tvl": 1252741598,
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave Ethereum USDe",
@@ -1998,8 +1998,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 534632562,
-              "scored": "2026-12-17"
+              "tvl": 545964704,
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave Ethereum sUSDe",
@@ -2008,8 +2008,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 271373217,
-              "scored": "2026-12-17"
+              "tvl": 271491766,
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave EthereumHorizon RLUSD",
@@ -2018,8 +2018,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.54,
-              "tvl": 148200350,
-              "scored": "2026-12-17"
+              "tvl": 148120510,
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave Ethereum GHO",
@@ -2027,9 +2027,9 @@
               "version": "v3",
               "curator": null,
               "tier": "Prime",
-              "score": 8.87,
-              "tvl": 135353888,
-              "scored": "2026-12-17"
+              "score": 8.42,
+              "tvl": 135359360,
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave Ethereum DAI",
@@ -2038,8 +2038,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.99,
-              "tvl": 111460548,
-              "scored": "2026-12-17"
+              "tvl": 111343610,
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave Ethereum syrupUSDT",
@@ -2048,8 +2048,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 104069154,
-              "scored": "2026-12-17"
+              "tvl": 104078523,
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave Ethereum AAVE",
@@ -2058,8 +2058,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 91582962,
-              "scored": "2026-12-17"
+              "tvl": 89755101,
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave EthereumHorizon JAAA",
@@ -2068,18 +2068,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.77,
-              "tvl": 78715179,
-              "scored": "2026-12-17"
-            },
-            {
-              "name": "Aave Ethereum XAUt",
-              "url": "https://analytics.philidor.io/vault/ethereum/0x8a2b6f94ff3a89a03e8c02ee92b55af90c9454a2",
-              "version": "v3",
-              "curator": null,
-              "tier": "Core",
-              "score": 7.9,
-              "tvl": 54707513,
-              "scored": "2026-12-17"
+              "tvl": 78715168,
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave Ethereum LINK",
@@ -2088,8 +2078,18 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 53879231,
-              "scored": "2026-12-17"
+              "tvl": 53586142,
+              "scored": "2026-12-18"
+            },
+            {
+              "name": "Aave Ethereum XAUt",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x8a2b6f94ff3a89a03e8c02ee92b55af90c9454a2",
+              "version": "v3",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.9,
+              "tvl": 53564251,
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave EthereumHorizon mGLOBAL",
@@ -2099,7 +2099,7 @@
               "tier": "Core",
               "score": 7.54,
               "tvl": 49680593,
-              "scored": "2026-12-17"
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave EthereumLido wstETH",
@@ -2108,8 +2108,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 45444370,
-              "scored": "2026-12-17"
+              "tvl": 44004779,
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave Ethereum EURC",
@@ -2117,9 +2117,9 @@
               "version": "v3",
               "curator": null,
               "tier": "Prime",
-              "score": 8.91,
-              "tvl": 41442227,
-              "scored": "2026-12-17"
+              "score": 8.88,
+              "tvl": 41533403,
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave EthereumHorizon GHO",
@@ -2128,8 +2128,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.79,
-              "tvl": 36164464,
-              "scored": "2026-12-17"
+              "tvl": 36165191,
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave EthereumLido tETH",
@@ -2138,8 +2138,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 28480389,
-              "scored": "2026-12-17"
+              "tvl": 27577634,
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave EthereumLido WETH",
@@ -2148,8 +2148,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 27899078,
-              "scored": "2026-12-17"
+              "tvl": 27018063,
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave EthereumLido GHO",
@@ -2158,18 +2158,18 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 21958943,
-              "scored": "2026-12-17"
+              "tvl": 21959239,
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave Ethereum USDtb",
               "url": "https://analytics.philidor.io/vault/ethereum/0xec4ef66d4fceeba34abb4de69db391bc5476ccc8",
               "version": "v3",
               "curator": null,
-              "tier": "Prime",
-              "score": 8.82,
-              "tvl": 11079857,
-              "scored": "2026-12-17"
+              "tier": "Core",
+              "score": 7.98,
+              "tvl": 11080113,
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave EthereumHorizon HINC",
@@ -2179,7 +2179,7 @@
               "tier": "Core",
               "score": 7.27,
               "tvl": 10009623,
-              "scored": "2026-12-17"
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave Ethereum PYUSD",
@@ -2188,18 +2188,18 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.91,
-              "tvl": 8863255,
-              "scored": "2026-12-17"
+              "tvl": 8862486,
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave Ethereum cbETH",
               "url": "https://analytics.philidor.io/vault/ethereum/0x977b6fc5de62598b08c85ac8cf2b745874e8b78c",
               "version": "v3",
               "curator": null,
-              "tier": "Prime",
-              "score": 8.87,
-              "tvl": 8463851,
-              "scored": "2026-12-17"
+              "tier": "Core",
+              "score": 7.9,
+              "tvl": 8195549,
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave EthereumHorizon USTB",
@@ -2209,7 +2209,7 @@
               "tier": "Core",
               "score": 7.76,
               "tvl": 7593917,
-              "scored": "2026-12-17"
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave EthereumHorizon mWIN",
@@ -2219,7 +2219,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 6506627,
-              "scored": "2026-12-17"
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave Ethereum cirBTC",
@@ -2228,8 +2228,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 5111776,
-              "scored": "2026-12-17"
+              "tvl": 4953403,
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave Ethereum USDS",
@@ -2237,9 +2237,9 @@
               "version": "v3",
               "curator": null,
               "tier": "Prime",
-              "score": 8.54,
-              "tvl": 4537382,
-              "scored": "2026-12-17"
+              "score": 8.02,
+              "tvl": 4537425,
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave EthereumLido USDC",
@@ -2247,9 +2247,9 @@
               "version": "v3-lido",
               "curator": null,
               "tier": "Prime",
-              "score": 8.86,
-              "tvl": 3187579,
-              "scored": "2026-12-17"
+              "score": 8.79,
+              "tvl": 3187752,
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave EthereumHorizon USDC",
@@ -2258,8 +2258,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.01,
-              "tvl": 2947587,
-              "scored": "2026-12-17"
+              "tvl": 2947814,
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave Ethereum RLUSD",
@@ -2268,8 +2268,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.88,
-              "tvl": 1958659,
-              "scored": "2026-12-17"
+              "tvl": 1958829,
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave Ethereum USDG",
@@ -2278,8 +2278,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 1854819,
-              "scored": "2026-12-17"
+              "tvl": 1854942,
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave EthereumHorizon USCC",
@@ -2289,7 +2289,7 @@
               "tier": "Core",
               "score": 7.5,
               "tvl": 1835486,
-              "scored": "2026-12-17"
+              "scored": "2026-12-18"
             },
             {
               "name": "Aave EthereumHorizon VBILL",
@@ -2298,17 +2298,17 @@
               "curator": null,
               "tier": "Core",
               "score": 7.73,
-              "tvl": 1250000,
-              "scored": "2026-12-17"
+              "tvl": 250000,
+              "scored": "2026-12-18"
             }
           ]
         }
       ],
       "status": "ok",
-      "since": "2026-12-17T21:18:12.420Z"
+      "since": "2026-12-18T11:26:21.621Z"
     },
     "pigi": {
-      "value": "C 67.29/100",
+      "value": "C 67.34/100",
       "summary": "Aave V3 — Ethereum",
       "details": [
         {
@@ -2318,8 +2318,8 @@
         },
         {
           "name": "Vault score, TVL-weighted",
-          "value": "75.22",
-          "description": "The mean of pigi’s latest scores of the 27 rated Ethereum vault(s) that deposit into aave-v3-ethereum, weighted by their 30-day average TVL ($18.78B in all). Weight in the score: 0.4. Vaults by band: A 0, B 16, C 4, D 2, F 5. 2 vault(s) left out as stale (no rating for over a week)."
+          "value": "75.36",
+          "description": "The mean of pigi’s latest scores of the 27 rated Ethereum vault(s) that deposit into aave-v3-ethereum, weighted by their 30-day average TVL ($18.69B in all). Weight in the score: 0.4. Vaults by band: A 0, B 16, C 4, D 2, F 5. 2 vault(s) left out as stale (no rating for over a week)."
         },
         {
           "name": "Weights",
@@ -2327,7 +2327,7 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2026-12-17",
+      "updatedAt": "2026-12-18",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: aave-v3-ethereum. Also rated, shown separately: aave-v3-ethereum-lido, aave-v3-ethereum-horizon. Vault score counts Ethereum vaults only.",
       "blocks": [
@@ -2337,11 +2337,11 @@
           "items": [
             {
               "name": "Aave v3 — Ethereum Prime (Lido) instance (pool rev 11)",
-              "value": "C 67.73/100 · 2026-12-17"
+              "value": "C 67.74/100 · 2026-12-18"
             },
             {
               "name": "Aave Horizon — Ethereum RWA instance (Aave v3.3 fork, pool rev 7)",
-              "value": "C 61.44/100 · 2026-12-17"
+              "value": "C 61.44/100 · 2026-12-18"
             }
           ]
         },
@@ -2386,8 +2386,8 @@
               "protocol": "Aave",
               "band": "B",
               "score": 77,
-              "tvl": 3542893828,
-              "scored": "2026-12-17"
+              "tvl": 3549886873,
+              "scored": "2026-12-18"
             },
             {
               "name": "Wrapped Ether",
@@ -2395,8 +2395,8 @@
               "protocol": "Aave",
               "band": "B",
               "score": 77,
-              "tvl": 3436268836,
-              "scored": "2026-12-17"
+              "tvl": 3412862576,
+              "scored": "2026-12-18"
             },
             {
               "name": "Tether USD",
@@ -2404,8 +2404,8 @@
               "protocol": "Aave",
               "band": "B",
               "score": 77,
-              "tvl": 2725491217,
-              "scored": "2026-12-17"
+              "tvl": 2710927542,
+              "scored": "2026-12-18"
             },
             {
               "name": "Wrapped eETH",
@@ -2413,8 +2413,8 @@
               "protocol": "Aave",
               "band": "B",
               "score": 77,
-              "tvl": 2337086409,
-              "scored": "2026-12-17"
+              "tvl": 2313540588,
+              "scored": "2026-12-18"
             },
             {
               "name": "Wrapped BTC",
@@ -2422,17 +2422,17 @@
               "protocol": "Aave",
               "band": "B",
               "score": 77,
-              "tvl": 1977502758,
-              "scored": "2026-12-17"
+              "tvl": 1957130941,
+              "scored": "2026-12-18"
             },
             {
               "name": "Wrapped Liquid Staked Ether 2.0",
               "url": "https://app.pigi.finance/vault/3252",
               "protocol": "Aave",
               "band": "B",
-              "score": 75.4,
-              "tvl": 1604811187,
-              "scored": "2026-12-17"
+              "score": 77,
+              "tvl": 1606443417,
+              "scored": "2026-12-18"
             },
             {
               "name": "Coinbase Wrapped BTC",
@@ -2440,8 +2440,8 @@
               "protocol": "Aave",
               "band": "B",
               "score": 77,
-              "tvl": 1484826810,
-              "scored": "2026-12-17"
+              "tvl": 1479789688,
+              "scored": "2026-12-18"
             },
             {
               "name": "USDe",
@@ -2449,8 +2449,8 @@
               "protocol": "Aave",
               "band": "B",
               "score": 71,
-              "tvl": 791192448,
-              "scored": "2026-12-17"
+              "tvl": 788324523,
+              "scored": "2026-12-18"
             },
             {
               "name": "Mellow stRATEGY",
@@ -2458,8 +2458,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 144006476,
-              "scored": "2026-12-17"
+              "tvl": 142512464,
+              "scored": "2026-12-18"
             },
             {
               "name": "Lido Earn ETH",
@@ -2467,8 +2467,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 141915001,
-              "scored": "2026-12-17"
+              "tvl": 140440103,
+              "scored": "2026-12-18"
             },
             {
               "name": "Dai Stablecoin",
@@ -2476,8 +2476,8 @@
               "protocol": "Aave",
               "band": "B",
               "score": 77,
-              "tvl": 119166056,
-              "scored": "2026-12-17"
+              "tvl": 118696157,
+              "scored": "2026-12-18"
             },
             {
               "name": "Instadapp ETH v2",
@@ -2485,17 +2485,17 @@
               "protocol": "Fluid (InstaDapp)",
               "band": "D",
               "score": 51.55,
-              "tvl": 114469177,
-              "scored": "2026-12-17"
+              "tvl": 112793743,
+              "scored": "2026-12-18"
             },
             {
               "name": "ChainLink Token",
               "url": "https://app.pigi.finance/vault/3277",
               "protocol": "Aave",
               "band": "B",
-              "score": 76.2,
-              "tvl": 60624769,
-              "scored": "2026-12-17"
+              "score": 77,
+              "tvl": 60039457,
+              "scored": "2026-12-18"
             },
             {
               "name": "Lido Earn USD",
@@ -2503,8 +2503,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 57720218,
-              "scored": "2026-12-17"
+              "tvl": 57639187,
+              "scored": "2026-12-18"
             },
             {
               "name": "tBTC v2",
@@ -2512,8 +2512,8 @@
               "protocol": "Aave",
               "band": "C",
               "score": 61.9,
-              "tvl": 57301932,
-              "scored": "2026-12-17"
+              "tvl": 55284216,
+              "scored": "2026-12-18"
             },
             {
               "name": "Experimental earnUSD",
@@ -2521,8 +2521,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 30,
-              "tvl": 53708178,
-              "scored": "2026-12-17"
+              "tvl": 53597810,
+              "scored": "2026-12-18"
             },
             {
               "name": "Rocket Pool ETH",
@@ -2530,8 +2530,8 @@
               "protocol": "Aave",
               "band": "C",
               "score": 65.2,
-              "tvl": 50010248,
-              "scored": "2026-12-17"
+              "tvl": 48794108,
+              "scored": "2026-12-18"
             },
             {
               "name": "Euro Coin",
@@ -2539,8 +2539,8 @@
               "protocol": "Aave",
               "band": "B",
               "score": 77,
-              "tvl": 42760993,
-              "scored": "2026-12-17"
+              "tvl": 42698020,
+              "scored": "2026-12-18"
             },
             {
               "name": "USDtb",
@@ -2548,17 +2548,17 @@
               "protocol": "Aave",
               "band": "B",
               "score": 73,
-              "tvl": 11226295,
-              "scored": "2026-12-17"
+              "tvl": 11218255,
+              "scored": "2026-12-18"
             },
             {
               "name": "Coinbase Wrapped Staked ETH",
               "url": "https://app.pigi.finance/vault/3253",
               "protocol": "Aave",
               "band": "B",
-              "score": 73.4,
-              "tvl": 6963859,
-              "scored": "2026-12-17"
+              "score": 72.6,
+              "tvl": 6976603,
+              "scored": "2026-12-18"
             },
             {
               "name": "PayPal USD",
@@ -2566,8 +2566,8 @@
               "protocol": "Aave",
               "band": "B",
               "score": 75,
-              "tvl": 6888119,
-              "scored": "2026-12-17"
+              "tvl": 6954254,
+              "scored": "2026-12-18"
             },
             {
               "name": "USDS Stablecoin",
@@ -2575,8 +2575,8 @@
               "protocol": "Aave",
               "band": "B",
               "score": 73,
-              "tvl": 4745702,
-              "scored": "2026-12-17"
+              "tvl": 4729827,
+              "scored": "2026-12-18"
             },
             {
               "name": "Conservative earnUSD",
@@ -2584,8 +2584,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 4142262,
-              "scored": "2026-12-17"
+              "tvl": 4142833,
+              "scored": "2026-12-18"
             },
             {
               "name": "RLUSD",
@@ -2593,8 +2593,8 @@
               "protocol": "Aave",
               "band": "B",
               "score": 74.2,
-              "tvl": 2328348,
-              "scored": "2026-12-17"
+              "tvl": 2305520,
+              "scored": "2026-12-18"
             },
             {
               "name": "Curve DAO Token",
@@ -2602,8 +2602,8 @@
               "protocol": "Aave",
               "band": "C",
               "score": 61.2,
-              "tvl": 598903,
-              "scored": "2026-12-17"
+              "tvl": 553951,
+              "scored": "2026-12-18"
             },
             {
               "name": "Lido DAO Token",
@@ -2611,8 +2611,8 @@
               "protocol": "Aave",
               "band": "C",
               "score": 59.7,
-              "tvl": 155023,
-              "scored": "2026-12-17"
+              "tvl": 153078,
+              "scored": "2026-12-18"
             },
             {
               "name": "Theoriq AlphaVault ETH",
@@ -2620,7 +2620,7 @@
               "protocol": "Mellow",
               "band": "D",
               "score": 43.4,
-              "tvl": 107719,
+              "tvl": 105010,
               "scored": "2026-12-14"
             }
           ]
@@ -2634,7 +2634,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-17T11:45:13.492Z"
+      "since": "2026-12-18T11:26:21.621Z"
     }
   }
 }
