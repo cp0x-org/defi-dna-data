@@ -1,0 +1,180 @@
+{
+  "protocolId": "compound-v2",
+  "feeds": {
+    "credora": {
+      "status": "none",
+      "note": "Credora has no data for Compound v2.",
+      "since": "2026-10-15T20:22:38.297Z"
+    },
+    "defipunkd": {
+      "status": "none",
+      "note": "DeFiPunk’d has no data for Compound v2.",
+      "since": "2026-10-17T20:20:41.256Z"
+    },
+    "defiscan": {
+      "status": "none",
+      "note": "DeFiScan has no data for Compound v2.",
+      "since": "2026-10-11T16:59:48.502Z"
+    },
+    "defiscoring": {
+      "value": "39 · red",
+      "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security; unobserved components earn no points; score withheld below 50% coverage",
+      "details": [
+        {
+          "name": "Trust",
+          "value": "50",
+          "description": "audit_count: 2"
+        },
+        {
+          "name": "Liveness",
+          "value": "63",
+          "description": "tvl_change_7d_pct: -4.62"
+        }
+      ],
+      "updatedAt": "2026-12-19",
+      "url": "https://defiscoring.com/protocols/compound-v2",
+      "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
+      "blocks": [
+        {
+          "type": "bars",
+          "title": "Score and pillars",
+          "scale": "Out of 100: the score and each pillar, as DeFi Scoring publishes them",
+          "max": 100,
+          "items": [
+            {
+              "label": "Score",
+              "value": 39,
+              "display": "39 · red"
+            },
+            {
+              "label": "Trust",
+              "value": 50,
+              "display": "50"
+            },
+            {
+              "label": "Liveness",
+              "value": 63,
+              "display": "63"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Disclaimer",
+          "paragraphs": [
+            "Not financial advice. DeFi Scoring outputs are research opinions, not audits and not investment guidance. See https://defiscoring.com/disclaimer/."
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-19T20:19:47.716Z"
+    },
+    "defisentinel": {
+      "value": "AAA · 94/100",
+      "details": [
+        {
+          "name": "Active risk alerts",
+          "value": "4 · high 0 · medium 2 · low 2",
+          "description": "DeFi Sentinel’s own count of its active risk alerts for the protocol, by the severity it assigned. Its API publishes the counts only; the alert text is not public."
+        },
+        {
+          "name": "Audit status",
+          "value": "Audited"
+        },
+        {
+          "name": "Badges",
+          "value": "Audited · Verified"
+        },
+        {
+          "name": "Rated",
+          "value": "2026-05-15"
+        }
+      ],
+      "updatedAt": "2026-09-16",
+      "url": "https://defisentinel.org/protocols/compound",
+      "note": "DeFi Sentinel rates Compound Finance as a whole, not Compound v2 alone, across 7 chain(s), Ethereum among them. Its five field scores are on the protocol page; the API does not publish them.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Filed under",
+              "value": "Compound Finance (compound)"
+            },
+            {
+              "name": "Covers (DefiLlama ids)",
+              "value": "compound-v3, compound-v2, compound-v1"
+            },
+            {
+              "name": "Chains",
+              "value": "Ethereum, Arbitrum, Base, Optimism, Polygon, Scroll, Mantle"
+            },
+            {
+              "name": "Last updated",
+              "value": "2026-09-16"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Products (2)",
+          "note": "Each product’s risk level as DeFi Sentinel publishes it.",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Product"
+            },
+            {
+              "key": "type",
+              "label": "Type"
+            },
+            {
+              "key": "risk",
+              "label": "Risk level"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Compound III (Comet) Markets",
+              "type": "Single-Base-Asset Lending",
+              "risk": "Low"
+            },
+            {
+              "name": "Compound V2 Pools",
+              "type": "Pooled Lending",
+              "risk": "Low"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-15T21:01:09.607Z"
+    },
+    "ethbeat": {
+      "status": "none",
+      "note": "ETHBEAT has no data for Compound v2.",
+      "since": "2026-12-06T23:26:05.998Z"
+    },
+    "ethbeat-crops": {
+      "status": "none",
+      "note": "ETHBEAT CROPS has no data for Compound v2.",
+      "since": "2026-12-08T05:43:15.466Z"
+    },
+    "foreshock": {
+      "url": "https://foreshock.tech/library/compound-v2",
+      "note": "Foreshock’s export carries no reading for Compound v2 (“compound-v2”) this run.",
+      "status": "none",
+      "since": "2026-12-19T10:51:02.700Z"
+    },
+    "philidor": {
+      "status": "none",
+      "note": "Philidor Analytics has no data for Compound v2.",
+      "since": "2026-10-11T16:59:48.502Z"
+    },
+    "pigi": {
+      "status": "none",
+      "note": "pigi.finance has no data for Compound v2.",
+      "since": "2026-10-11T16:59:48.502Z"
+    }
+  }
+}
