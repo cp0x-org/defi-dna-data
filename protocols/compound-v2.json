@@ -17,7 +17,7 @@
       "since": "2026-10-11T16:59:48.502Z"
     },
     "defiscoring": {
-      "value": "38 · red",
+      "value": "40 · red",
       "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security; unobserved components earn no points; score withheld below 50% coverage",
       "details": [
         {
@@ -27,11 +27,11 @@
         },
         {
           "name": "Liveness",
-          "value": "59",
-          "description": "tvl_change_7d_pct: -6.23"
+          "value": "66",
+          "description": "tvl_change_7d_pct: -3.76"
         }
       ],
-      "updatedAt": "2026-12-18",
+      "updatedAt": "2026-12-19",
       "url": "https://defiscoring.com/protocols/compound-v2",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -43,8 +43,8 @@
           "items": [
             {
               "label": "Score",
-              "value": 38,
-              "display": "38 · red"
+              "value": 40,
+              "display": "40 · red"
             },
             {
               "label": "Trust",
@@ -53,8 +53,8 @@
             },
             {
               "label": "Liveness",
-              "value": 59,
-              "display": "59"
+              "value": 66,
+              "display": "66"
             }
           ]
         },
@@ -67,7 +67,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-18T21:13:10.241Z"
+      "since": "2026-12-19T10:51:02.700Z"
     },
     "defisentinel": {
       "value": "AAA · 94/100",
@@ -161,35 +161,10 @@
       "since": "2026-12-08T05:43:15.466Z"
     },
     "foreshock": {
-      "value": "46.5 · Moderate",
-      "updatedAt": "2026-09-06",
       "url": "https://foreshock.tech/library/compound-v2",
-      "note": "Foreshock files Compound v2 as “Compound V2” and scores the protocol as a whole, not one deployment. In Foreshock’s words, each reading “is fixed at the date beside it”.",
-      "blocks": [
-        {
-          "type": "facts",
-          "items": [
-            {
-              "name": "Band",
-              "value": "Moderate"
-            },
-            {
-              "name": "Scale",
-              "value": "0-100, higher is riskier"
-            },
-            {
-              "name": "Reading date",
-              "value": "2026-09-06"
-            },
-            {
-              "name": "Filed under",
-              "value": "Compound V2 (compound-v2)"
-            }
-          ]
-        }
-      ],
-      "status": "ok",
-      "since": "2026-12-15T21:01:09.607Z"
+      "note": "Foreshock’s export carries no reading for Compound v2 (“compound-v2”) this run.",
+      "status": "none",
+      "since": "2026-12-19T10:51:02.700Z"
     },
     "philidor": {
       "status": "none",

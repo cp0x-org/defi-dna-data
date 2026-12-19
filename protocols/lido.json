@@ -1028,18 +1028,18 @@
           "items": [
             {
               "name": "TVL",
-              "value": "$14.45B",
+              "value": "$15.10B",
               "description": "As ETHBEAT reads it."
             },
             {
               "name": "Share of staked ETH",
               "value": "21.76%",
-              "description": "As of 2026-12-17."
+              "description": "As of 2026-12-18."
             },
             {
               "name": "Rate-implied yield",
-              "value": "2.58%",
-              "description": "As of 2026-12-18."
+              "value": "2.81%",
+              "description": "As of 2026-12-19."
             },
             {
               "name": "Tokens",
@@ -1049,7 +1049,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-18T21:13:10.241Z"
+      "since": "2026-12-19T10:51:02.700Z"
     },
     "ethbeat-crops": {
       "status": "none",
@@ -1057,35 +1057,10 @@
       "since": "2026-12-08T05:43:15.466Z"
     },
     "foreshock": {
-      "value": "35.3 · Moderate",
-      "updatedAt": "2026-09-06",
       "url": "https://foreshock.tech/library/lido-liquid-staking",
-      "note": "Foreshock files Lido as “Lido Liquid Staking” and scores the protocol as a whole, not one deployment. In Foreshock’s words, each reading “is fixed at the date beside it”.",
-      "blocks": [
-        {
-          "type": "facts",
-          "items": [
-            {
-              "name": "Band",
-              "value": "Moderate"
-            },
-            {
-              "name": "Scale",
-              "value": "0-100, higher is riskier"
-            },
-            {
-              "name": "Reading date",
-              "value": "2026-09-06"
-            },
-            {
-              "name": "Filed under",
-              "value": "Lido Liquid Staking (lido-liquid-staking)"
-            }
-          ]
-        }
-      ],
-      "status": "ok",
-      "since": "2026-12-15T21:01:09.607Z"
+      "note": "Foreshock’s export carries no reading for Lido (“lido-liquid-staking”) this run.",
+      "status": "none",
+      "since": "2026-12-19T10:51:02.700Z"
     },
     "philidor": {
       "status": "none",
@@ -1093,7 +1068,7 @@
       "since": "2026-10-11T16:59:48.502Z"
     },
     "pigi": {
-      "value": "B 81.13/100",
+      "value": "B 80.97/100",
       "summary": "Lido",
       "details": [
         {
@@ -1103,8 +1078,8 @@
         },
         {
           "name": "Vault score, TVL-weighted",
-          "value": "79.82",
-          "description": "The mean of pigi’s latest scores of the 4 rated Ethereum vault(s) that deposit into lido-protocol, weighted by their 30-day average TVL ($15.37B in all). Weight in the score: 0.4. Vaults by band: A 0, B 1, C 0, D 1, F 2."
+          "value": "79.42",
+          "description": "The mean of pigi’s latest scores of the 4 rated Ethereum vault(s) that deposit into lido-protocol, weighted by their 30-day average TVL ($15.28B in all). Weight in the score: 0.4. Vaults by band: A 0, B 1, C 0, D 1, F 2."
         },
         {
           "name": "Weights",
@@ -1112,7 +1087,7 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2026-12-18",
+      "updatedAt": "2026-12-19",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: lido-protocol. Vault score counts Ethereum vaults only.",
       "blocks": [
@@ -1156,9 +1131,9 @@
               "url": "https://app.pigi.finance/vault/13",
               "protocol": "Lido",
               "band": "B",
-              "score": 80.9,
-              "tvl": 15088158444,
-              "scored": "2026-12-18"
+              "score": 80.5,
+              "tvl": 14996879017,
+              "scored": "2026-12-19"
             },
             {
               "name": "Mellow stRATEGY",
@@ -1166,8 +1141,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 142512464,
-              "scored": "2026-12-18"
+              "tvl": 141416160,
+              "scored": "2026-12-19"
             },
             {
               "name": "Lido Earn ETH",
@@ -1175,8 +1150,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 140440103,
-              "scored": "2026-12-18"
+              "tvl": 139337816,
+              "scored": "2026-12-19"
             },
             {
               "name": "Theoriq AlphaVault ETH",
@@ -1184,7 +1159,7 @@
               "protocol": "Mellow",
               "band": "D",
               "score": 43.4,
-              "tvl": 105010,
+              "tvl": 102444,
               "scored": "2026-12-14"
             }
           ]
@@ -1198,7 +1173,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-18T11:26:21.621Z"
+      "since": "2026-12-19T10:51:02.700Z"
     }
   }
 }

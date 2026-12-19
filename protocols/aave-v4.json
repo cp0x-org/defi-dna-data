@@ -28,10 +28,10 @@
         {
           "name": "Liveness",
           "value": "75",
-          "description": "tvl_change_7d_pct: 3.86"
+          "description": "tvl_change_7d_pct: 5.19"
         }
       ],
-      "updatedAt": "2026-12-18",
+      "updatedAt": "2026-12-19",
       "url": "https://defiscoring.com/protocols/aave-v4",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -67,7 +67,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-18T21:13:10.241Z"
+      "since": "2026-12-19T10:51:02.700Z"
     },
     "defisentinel": {
       "value": "AAA · 97/100",
@@ -166,35 +166,10 @@
       "since": "2026-12-08T05:43:15.466Z"
     },
     "foreshock": {
-      "value": "39 · Moderate",
-      "updatedAt": "2026-09-06",
       "url": "https://foreshock.tech/library/aave-v4",
-      "note": "Foreshock files Aave v4 as “Aave V4” and scores the protocol as a whole, not one deployment. In Foreshock’s words, each reading “is fixed at the date beside it”.",
-      "blocks": [
-        {
-          "type": "facts",
-          "items": [
-            {
-              "name": "Band",
-              "value": "Moderate"
-            },
-            {
-              "name": "Scale",
-              "value": "0-100, higher is riskier"
-            },
-            {
-              "name": "Reading date",
-              "value": "2026-09-06"
-            },
-            {
-              "name": "Filed under",
-              "value": "Aave V4 (aave-v4)"
-            }
-          ]
-        }
-      ],
-      "status": "ok",
-      "since": "2026-12-15T21:01:09.607Z"
+      "note": "Foreshock’s export carries no reading for Aave v4 (“aave-v4”) this run.",
+      "status": "none",
+      "since": "2026-12-19T10:51:02.700Z"
     },
     "philidor": {
       "value": "43 vaults rated",
@@ -203,55 +178,55 @@
         {
           "name": "Aave V4 RLUSD Yield RLUSD",
           "value": "Core 7.90",
-          "description": "Version v4 · TVL $122.7M · Scored 2026-12-18"
+          "description": "Version v4 · TVL $124.3M · Scored 2026-12-19"
         },
         {
           "name": "Aave V4 Main USDC",
           "value": "Prime 8.28",
-          "description": "Version v4 · TVL $112.1M · Scored 2026-12-18"
+          "description": "Version v4 · TVL $112.5M · Scored 2026-12-19"
         },
         {
           "name": "Aave V4 Main WETH",
-          "value": "Prime 8.11",
-          "description": "Version v4 · TVL $96.9M · Scored 2026-12-18"
+          "value": "Prime 8.12",
+          "description": "Version v4 · TVL $101.8M · Scored 2026-12-19"
         },
         {
           "name": "Aave V4 Main wstETH",
           "value": "Prime 8.12",
-          "description": "Version v4 · TVL $95.2M · Scored 2026-12-18"
+          "description": "Version v4 · TVL $100.1M · Scored 2026-12-19"
         },
         {
           "name": "Aave V4 Main WBTC",
-          "value": "Prime 8.09",
-          "description": "Version v4 · TVL $79.1M · Scored 2026-12-18"
+          "value": "Prime 8.10",
+          "description": "Version v4 · TVL $82.0M · Scored 2026-12-19"
         },
         {
           "name": "Aave V4 Etherfi weETH",
           "value": "Core 7.90",
-          "description": "Version v4 · TVL $75.3M · Scored 2026-12-18"
+          "description": "Version v4 · TVL $81.2M · Scored 2026-12-19"
         },
         {
           "name": "Aave V4 RLUSD Yield USDe",
-          "value": "Core 7.70",
-          "description": "Version v4 · TVL $65.0M · Scored 2026-12-18"
+          "value": "Core 7.71",
+          "description": "Version v4 · TVL $65.0M · Scored 2026-12-19"
         },
         {
           "name": "Aave V4 Maple SyrupUSDG syrupUSDG",
           "value": "Edge 4.90",
-          "description": "Version v4 · TVL $60.5M · Scored 2026-12-18"
+          "description": "Version v4 · TVL $60.5M · Scored 2026-12-19"
         },
         {
           "name": "Aave V4 Maple SyrupUSDG USDG",
           "value": "Core 7.80",
-          "description": "Version v4 · TVL $51.1M · Scored 2026-12-18"
+          "description": "Version v4 · TVL $51.1M · Scored 2026-12-19"
         },
         {
           "name": "Aave V4 Main USDG",
           "value": "Core 7.90",
-          "description": "Version v4 · TVL $50.4M · Scored 2026-12-18"
+          "description": "Version v4 · TVL $51.1M · Scored 2026-12-19"
         }
       ],
-      "updatedAt": "2026-12-18",
+      "updatedAt": "2026-12-19",
       "url": "https://analytics.philidor.io/protocols/aave",
       "note": "Counted: 43 of the 43 live vault(s) Philidor lists for aave under version v4, with 1 shut-down vault(s) left out. No vault stands in for the protocol and nothing is averaged — Philidor publishes no protocol-level score.",
       "blocks": [
@@ -330,8 +305,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 122727309,
-              "scored": "2026-12-18"
+              "tvl": 124304128,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Main USDC",
@@ -340,8 +315,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.28,
-              "tvl": 112089454,
-              "scored": "2026-12-18"
+              "tvl": 112483652,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Main WETH",
@@ -349,9 +324,9 @@
               "version": "v4",
               "curator": null,
               "tier": "Prime",
-              "score": 8.11,
-              "tvl": 96861733,
-              "scored": "2026-12-18"
+              "score": 8.12,
+              "tvl": 101788935,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Main wstETH",
@@ -360,8 +335,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.12,
-              "tvl": 95150491,
-              "scored": "2026-12-18"
+              "tvl": 100057488,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Main WBTC",
@@ -369,9 +344,9 @@
               "version": "v4",
               "curator": null,
               "tier": "Prime",
-              "score": 8.09,
-              "tvl": 79094793,
-              "scored": "2026-12-18"
+              "score": 8.1,
+              "tvl": 82023336,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Etherfi weETH",
@@ -380,8 +355,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 75250103,
-              "scored": "2026-12-18"
+              "tvl": 81169943,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 RLUSD Yield USDe",
@@ -389,9 +364,9 @@
               "version": "v4",
               "curator": null,
               "tier": "Core",
-              "score": 7.7,
-              "tvl": 64974697,
-              "scored": "2026-12-18"
+              "score": 7.71,
+              "tvl": 64991222,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Maple SyrupUSDG syrupUSDG",
@@ -400,8 +375,8 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 60496868,
-              "scored": "2026-12-18"
+              "tvl": 60534209,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Maple SyrupUSDG USDG",
@@ -410,8 +385,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.8,
-              "tvl": 51121338,
-              "scored": "2026-12-18"
+              "tvl": 51123671,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Main USDG",
@@ -420,8 +395,18 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 50366422,
-              "scored": "2026-12-18"
+              "tvl": 51087918,
+              "scored": "2026-12-19"
+            },
+            {
+              "name": "Aave V4 Bluechip kBTC",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xbbb6608d29b39920423592d6803ec88b011d6d1b",
+              "version": "v4",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.64,
+              "tvl": 45126046,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Main cbBTC",
@@ -430,18 +415,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.14,
-              "tvl": 35321431,
-              "scored": "2026-12-18"
-            },
-            {
-              "name": "Aave V4 Bluechip kBTC",
-              "url": "https://analytics.philidor.io/vault/ethereum/0xbbb6608d29b39920423592d6803ec88b011d6d1b",
-              "version": "v4",
-              "curator": null,
-              "tier": "Core",
-              "score": 7.76,
-              "tvl": 33932145,
-              "scored": "2026-12-18"
+              "tvl": 36356059,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 RLUSD Yield PST",
@@ -449,9 +424,9 @@
               "version": "v4",
               "curator": null,
               "tier": "Core",
-              "score": 7.7,
-              "tvl": 33612425,
-              "scored": "2026-12-18"
+              "score": 7.71,
+              "tvl": 33616645,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Main USDT",
@@ -460,8 +435,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.09,
-              "tvl": 28437070,
-              "scored": "2026-12-18"
+              "tvl": 28542556,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Ethena Ecosystem USDe",
@@ -470,8 +445,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 27003849,
-              "scored": "2026-12-18"
+              "tvl": 26374337,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Main frxUSD",
@@ -480,8 +455,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 22747632,
-              "scored": "2026-12-18"
+              "tvl": 22754810,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Bluechip wstETH",
@@ -490,8 +465,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.45,
-              "tvl": 21036126,
-              "scored": "2026-12-18"
+              "tvl": 22353144,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Main weETH",
@@ -500,8 +475,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 20505358,
-              "scored": "2026-12-18"
+              "tvl": 21676663,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Bluechip WBTC",
@@ -510,8 +485,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.43,
-              "tvl": 16240781,
-              "scored": "2026-12-18"
+              "tvl": 16824884,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Gold XAUt",
@@ -520,8 +495,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 9013793,
-              "scored": "2026-12-18"
+              "tvl": 9024688,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Bluechip cbBTC",
@@ -530,8 +505,18 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.47,
-              "tvl": 7207750,
-              "scored": "2026-12-18"
+              "tvl": 7455169,
+              "scored": "2026-12-19"
+            },
+            {
+              "name": "Aave V4 Bluechip WETH",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xcad06ce6a6753100274d57ce91db2b461a310081",
+              "version": "v4",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.46,
+              "tvl": 6836633,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Bluechip USDC",
@@ -540,8 +525,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.61,
-              "tvl": 6695199,
-              "scored": "2026-12-18"
+              "tvl": 6755817,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Main AAVE",
@@ -550,18 +535,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.78,
-              "tvl": 6549961,
-              "scored": "2026-12-18"
-            },
-            {
-              "name": "Aave V4 Bluechip WETH",
-              "url": "https://analytics.philidor.io/vault/ethereum/0xcad06ce6a6753100274d57ce91db2b461a310081",
-              "version": "v4",
-              "curator": null,
-              "tier": "Prime",
-              "score": 8.45,
-              "tvl": 6523573,
-              "scored": "2026-12-18"
+              "tvl": 6571423,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 PAXG Gold PAXG",
@@ -570,8 +545,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.64,
-              "tvl": 6302864,
-              "scored": "2026-12-18"
+              "tvl": 6406810,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Main cirBTC",
@@ -580,8 +555,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.55,
-              "tvl": 6185301,
-              "scored": "2026-12-18"
+              "tvl": 6398242,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Main LINK",
@@ -589,9 +564,9 @@
               "version": "v4",
               "curator": null,
               "tier": "Core",
-              "score": 7.88,
-              "tvl": 6056587,
-              "scored": "2026-12-18"
+              "score": 7.89,
+              "tvl": 6386216,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Ethena Ecosystem sUSDe",
@@ -600,8 +575,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 3589624,
-              "scored": "2026-12-18"
+              "tvl": 3590237,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Forex USDC",
@@ -609,9 +584,9 @@
               "version": "v4",
               "curator": null,
               "tier": "Prime",
-              "score": 8.63,
-              "tvl": 3504241,
-              "scored": "2026-12-18"
+              "score": 8.64,
+              "tvl": 3504447,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Ethena Ecosystem USDT",
@@ -620,8 +595,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 3057697,
-              "scored": "2026-12-18"
+              "tvl": 3057904,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Ethena Ecosystem USDC",
@@ -630,8 +605,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 3040670,
-              "scored": "2026-12-18"
+              "tvl": 3040820,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Lido wstETH",
@@ -640,8 +615,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.46,
-              "tvl": 2343073,
-              "scored": "2026-12-18"
+              "tvl": 2458063,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Forex USDT",
@@ -650,8 +625,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.44,
-              "tvl": 2182125,
-              "scored": "2026-12-18"
+              "tvl": 2182238,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 USDG Pendle USDC",
@@ -660,8 +635,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 2150140,
-              "scored": "2026-12-18"
+              "tvl": 2150232,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Forex EURC",
@@ -669,9 +644,9 @@
               "version": "v4",
               "curator": null,
               "tier": "Prime",
-              "score": 8.5,
-              "tvl": 2034927,
-              "scored": "2026-12-18"
+              "score": 8.51,
+              "tvl": 2028902,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Bluechip USDT",
@@ -679,9 +654,9 @@
               "version": "v4",
               "curator": null,
               "tier": "Prime",
-              "score": 8.41,
-              "tvl": 1928395,
-              "scored": "2026-12-18"
+              "score": 8.42,
+              "tvl": 1928490,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Gold Correlated PAXGy",
@@ -691,7 +666,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 1235218,
-              "scored": "2026-12-18"
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Main GHO",
@@ -700,8 +675,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.06,
-              "tvl": 653015,
-              "scored": "2026-12-18"
+              "tvl": 653049,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Bluechip GHO",
@@ -710,8 +685,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.39,
-              "tvl": 610040,
-              "scored": "2026-12-18"
+              "tvl": 610067,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Main EURC",
@@ -720,8 +695,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.15,
-              "tvl": 575052,
-              "scored": "2026-12-18"
+              "tvl": 587063,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Lombard LBTC",
@@ -730,8 +705,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 228777,
-              "scored": "2026-12-18"
+              "tvl": 236696,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 PAXG Gold PAXGy",
@@ -741,7 +716,7 @@
               "tier": "Core",
               "score": 7.64,
               "tvl": 176805,
-              "scored": "2026-12-18"
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 PAXG Gold USDG",
@@ -750,17 +725,17 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 122911,
-              "scored": "2026-12-18"
+              "tvl": 122917,
+              "scored": "2026-12-19"
             }
           ]
         }
       ],
       "status": "ok",
-      "since": "2026-12-18T21:13:10.241Z"
+      "since": "2026-12-19T10:51:02.700Z"
     },
     "pigi": {
-      "value": "C 57.77/100",
+      "value": "C 57.85/100",
       "summary": "Aave V4 — Ethereum",
       "details": [
         {
@@ -770,8 +745,8 @@
         },
         {
           "name": "Vault score, TVL-weighted",
-          "value": "66.42",
-          "description": "The mean of pigi’s latest scores of the 18 rated Ethereum vault(s) that deposit into aave-v4-ethereum, weighted by their 30-day average TVL ($400.4M in all). Weight in the score: 0.4. Vaults by band: A 0, B 0, C 18, D 0, F 0."
+          "value": "66.63",
+          "description": "The mean of pigi’s latest scores of the 18 rated Ethereum vault(s) that deposit into aave-v4-ethereum, weighted by their 30-day average TVL ($404.1M in all). Weight in the score: 0.4. Vaults by band: A 0, B 0, C 18, D 0, F 0."
         },
         {
           "name": "Weights",
@@ -779,7 +754,7 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2026-12-18",
+      "updatedAt": "2026-12-19",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: aave-v4-ethereum. Vault score counts Ethereum vaults only.",
       "blocks": [
@@ -824,8 +799,8 @@
               "protocol": "Aave v4",
               "band": "C",
               "score": 67,
-              "tvl": 104120893,
-              "scored": "2026-12-18"
+              "tvl": 105661306,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Main — WETH",
@@ -833,8 +808,8 @@
               "protocol": "Aave v4",
               "band": "C",
               "score": 67,
-              "tvl": 93802022,
-              "scored": "2026-12-18"
+              "tvl": 94059167,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Main — WBTC",
@@ -842,8 +817,8 @@
               "protocol": "Aave v4",
               "band": "C",
               "score": 67,
-              "tvl": 66545933,
-              "scored": "2026-12-18"
+              "tvl": 67739257,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Main — USDT (Ethereum Mainnet)",
@@ -851,17 +826,17 @@
               "protocol": "Aave v4",
               "band": "C",
               "score": 67,
-              "tvl": 28452501,
-              "scored": "2026-12-18"
+              "tvl": 28752405,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Main — cbBTC",
               "url": "https://app.pigi.finance/vault/110006",
               "protocol": "Aave v4",
               "band": "C",
-              "score": 62.4,
-              "tvl": 26838578,
-              "scored": "2026-12-18"
+              "score": 65.4,
+              "tvl": 27626378,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Ethena Ecosystem — USDe",
@@ -869,8 +844,8 @@
               "protocol": "Aave v4",
               "band": "C",
               "score": 65.4,
-              "tvl": 26766398,
-              "scored": "2026-12-18"
+              "tvl": 26657238,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Main — frxUSD",
@@ -878,8 +853,8 @@
               "protocol": "Aave v4",
               "band": "C",
               "score": 67,
-              "tvl": 22657603,
-              "scored": "2026-12-18"
+              "tvl": 22653316,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Bluechip — USDC (Prime Hub)",
@@ -887,8 +862,8 @@
               "protocol": "Aave v4",
               "band": "C",
               "score": 66.6,
-              "tvl": 7337022,
-              "scored": "2026-12-18"
+              "tvl": 7315326,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Forex — USDT (Ethereum Mainnet)",
@@ -896,8 +871,8 @@
               "protocol": "Aave v4",
               "band": "C",
               "score": 62.6,
-              "tvl": 4693808,
-              "scored": "2026-12-18"
+              "tvl": 4563082,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Ethena Ecosystem — USDT (Plus Hub)",
@@ -905,8 +880,8 @@
               "protocol": "Aave v4",
               "band": "C",
               "score": 61.4,
-              "tvl": 3805447,
-              "scored": "2026-12-18"
+              "tvl": 3764106,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Forex — USDC (Ethereum Mainnet)",
@@ -914,8 +889,8 @@
               "protocol": "Aave v4",
               "band": "C",
               "score": 64.2,
-              "tvl": 3733351,
-              "scored": "2026-12-18"
+              "tvl": 3696268,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Ethena Ecosystem — USDC (Plus Hub)",
@@ -923,8 +898,8 @@
               "protocol": "Aave v4",
               "band": "C",
               "score": 67,
-              "tvl": 3018102,
-              "scored": "2026-12-18"
+              "tvl": 3019434,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 USDG Pendle — USDC",
@@ -932,8 +907,8 @@
               "protocol": "Aave v4",
               "band": "C",
               "score": 67,
-              "tvl": 2463276,
-              "scored": "2026-12-18"
+              "tvl": 2451790,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Bluechip — USDT (Prime Hub)",
@@ -941,8 +916,8 @@
               "protocol": "Aave v4",
               "band": "C",
               "score": 64.2,
-              "tvl": 2416689,
-              "scored": "2026-12-18"
+              "tvl": 2386800,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Forex — EURC",
@@ -950,8 +925,8 @@
               "protocol": "Aave v4",
               "band": "C",
               "score": 67,
-              "tvl": 1966993,
-              "scored": "2026-12-18"
+              "tvl": 1971664,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Main — GHO",
@@ -959,8 +934,8 @@
               "protocol": "Aave v4",
               "band": "C",
               "score": 63.8,
-              "tvl": 664091,
-              "scored": "2026-12-18"
+              "tvl": 663731,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Bluechip — GHO",
@@ -968,8 +943,8 @@
               "protocol": "Aave v4",
               "band": "C",
               "score": 67,
-              "tvl": 609393,
-              "scored": "2026-12-18"
+              "tvl": 609436,
+              "scored": "2026-12-19"
             },
             {
               "name": "Aave V4 Main — EURC",
@@ -977,8 +952,8 @@
               "protocol": "Aave v4",
               "band": "C",
               "score": 64.9,
-              "tvl": 544329,
-              "scored": "2026-12-18"
+              "tvl": 545425,
+              "scored": "2026-12-19"
             }
           ]
         },
@@ -991,7 +966,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-18T11:26:21.621Z"
+      "since": "2026-12-19T10:51:02.700Z"
     }
   }
 }
