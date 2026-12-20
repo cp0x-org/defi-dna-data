@@ -200,7 +200,7 @@
       "since": "2026-10-11T16:59:48.502Z"
     },
     "pigi": {
-      "value": "D 48.38/100",
+      "value": "D 49.02/100",
       "summary": "Fluid (Instadapp) — unified liquidity layer / lending / DEX / vaults ($1.01B, Ethereum-led)",
       "details": [
         {
@@ -210,8 +210,8 @@
         },
         {
           "name": "Vault score, TVL-weighted",
-          "value": "45.96",
-          "description": "The mean of pigi’s latest scores of the 3 rated Ethereum vault(s) that deposit into fluid, weighted by their 30-day average TVL ($168.0M in all). Weight in the score: 0.4. Vaults by band: A 0, B 0, C 1, D 1, F 1."
+          "value": "47.55",
+          "description": "The mean of pigi’s latest scores of the 3 rated Ethereum vault(s) that deposit into fluid, weighted by their 30-day average TVL ($166.8M in all). Weight in the score: 0.4. Vaults by band: A 0, B 0, C 1, D 1, F 1."
         },
         {
           "name": "Weights",
@@ -219,7 +219,7 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2026-12-19",
+      "updatedAt": "2026-12-20",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: fluid. Vault score counts Ethereum vaults only.",
       "blocks": [
@@ -263,9 +263,9 @@
               "url": "https://app.pigi.finance/vault/9",
               "protocol": "Fluid (InstaDapp)",
               "band": "D",
-              "score": 49.15,
-              "tvl": 111448260,
-              "scored": "2026-12-19"
+              "score": 51.55,
+              "tvl": 110260554,
+              "scored": "2026-12-20"
             },
             {
               "name": "Fluid Lite - USD Vault",
@@ -273,8 +273,8 @@
               "protocol": "Fluid Lite",
               "band": "F",
               "score": 25,
-              "tvl": 35787069,
-              "scored": "2026-12-19"
+              "tvl": 35694850,
+              "scored": "2026-12-20"
             },
             {
               "name": "Fluid (InstaDapp) - GHO Lending",
@@ -282,8 +282,8 @@
               "protocol": "Fluid (InstaDapp)",
               "band": "C",
               "score": 65,
-              "tvl": 20749676,
-              "scored": "2026-12-19"
+              "tvl": 20823327,
+              "scored": "2026-12-20"
             }
           ]
         },
@@ -296,7 +296,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-19T10:51:02.700Z"
+      "since": "2026-12-20T10:55:10.273Z"
     }
   }
 }
