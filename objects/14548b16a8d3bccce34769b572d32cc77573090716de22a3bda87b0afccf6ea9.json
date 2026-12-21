@@ -1,0 +1,2714 @@
+{
+  "generatedAt": "2026-12-21T23:38:56.378Z",
+  "sources": {
+    "credora": {
+      "lastRunAt": "2026-12-21T23:38:56.378Z",
+      "lastOkAt": "2026-12-21T23:38:56.378Z"
+    },
+    "defipunkd": {
+      "lastRunAt": "2026-12-21T23:38:56.378Z",
+      "lastOkAt": "2026-12-21T23:38:56.378Z"
+    },
+    "defiscan": {
+      "lastRunAt": "2026-12-21T23:38:56.378Z",
+      "lastOkAt": "2026-12-21T23:38:56.378Z"
+    },
+    "defiscoring": {
+      "lastRunAt": "2026-12-21T23:38:56.378Z",
+      "lastOkAt": "2026-12-21T23:38:56.378Z"
+    },
+    "defisentinel": {
+      "lastRunAt": "2026-12-21T23:38:56.378Z",
+      "lastOkAt": "2026-12-21T23:38:56.378Z"
+    },
+    "ethbeat": {
+      "lastRunAt": "2026-12-21T23:38:56.378Z",
+      "lastOkAt": "2026-12-21T23:38:56.378Z"
+    },
+    "ethbeat-crops": {
+      "lastRunAt": "2026-12-21T23:38:56.378Z",
+      "lastOkAt": "2026-12-21T23:38:56.378Z"
+    },
+    "foreshock": {
+      "lastRunAt": "2026-12-21T23:38:56.378Z",
+      "lastOkAt": "2026-12-21T23:38:56.378Z"
+    },
+    "philidor": {
+      "lastRunAt": "2026-12-21T23:38:56.378Z",
+      "lastOkAt": "2026-12-21T23:38:56.378Z"
+    },
+    "pigi": {
+      "lastRunAt": "2026-12-21T23:38:56.378Z",
+      "lastOkAt": "2026-12-21T23:38:56.378Z"
+    },
+    "ack3": {
+      "lastRunAt": "2026-12-21T23:38:56.378Z",
+      "lastOkAt": "2026-12-21T23:38:56.378Z"
+    },
+    "defi-crime-landscape": {
+      "lastRunAt": "2026-12-21T23:38:56.378Z",
+      "lastOkAt": "2026-12-21T23:38:56.378Z"
+    },
+    "defihacklabs": {
+      "lastRunAt": "2026-12-21T23:38:56.378Z",
+      "lastOkAt": "2026-12-21T23:38:56.378Z"
+    },
+    "governance": {
+      "lastRunAt": "2026-12-21T23:38:56.378Z",
+      "lastOkAt": "2026-12-21T23:38:56.378Z"
+    },
+    "incidents": {
+      "lastRunAt": "2026-12-21T23:38:56.378Z",
+      "lastOkAt": "2026-12-21T23:38:56.378Z"
+    },
+    "tvl": {
+      "lastRunAt": "2026-12-21T23:38:56.378Z",
+      "lastOkAt": "2026-12-21T23:38:56.378Z"
+    },
+    "volume": {
+      "lastRunAt": "2026-12-21T23:38:56.378Z",
+      "lastOkAt": "2026-12-21T23:38:56.378Z"
+    }
+  },
+  "rows": [
+    {
+      "id": "aave-v3",
+      "tvl": 10388530097,
+      "feeds": {
+        "credora": false,
+        "defipunkd": true,
+        "defiscan": true,
+        "defiscoring": true,
+        "defisentinel": true,
+        "ethbeat": false,
+        "ethbeat-crops": false,
+        "foreshock": true,
+        "philidor": true,
+        "pigi": true
+      },
+      "readings": {
+        "defiscoring": "negative",
+        "defisentinel": "positive",
+        "foreshock": "neutral",
+        "pigi": "neutral"
+      },
+      "briefs": {
+        "defipunkd": {
+          "value": "Control: orange · Ability to exit: red · Autonomy: orange · Open Access: orange · Verifiability: green (all tentative)",
+          "details": [
+            {
+              "name": "Control",
+              "value": "tentative orange"
+            },
+            {
+              "name": "Ability to exit",
+              "value": "tentative red"
+            },
+            {
+              "name": "Autonomy",
+              "value": "tentative orange"
+            },
+            {
+              "name": "Open Access",
+              "value": "tentative orange"
+            },
+            {
+              "name": "Verifiability",
+              "value": "tentative green"
+            }
+          ],
+          "summary": "Aave V3 is a decentralized non-custodial lending protocol where users supply assets to earn interest and borrow assets by providing overcollateralized deposits. It operates across 20+ chains with isolated markets and…"
+        },
+        "defiscan": {
+          "value": "2 EOAs with permissioned access · 10 multisigs with permissioned access · 43 external vendors",
+          "details": [
+            {
+              "name": "Admins",
+              "value": "33"
+            },
+            {
+              "name": "Contracts",
+              "value": "494"
+            },
+            {
+              "name": "Permissioned functions",
+              "value": "1208"
+            },
+            {
+              "name": "Capital at risk",
+              "value": "$49.0M"
+            },
+            {
+              "name": "Token value at risk",
+              "value": "$20.04B"
+            },
+            {
+              "name": "Dependencies",
+              "value": "163"
+            }
+          ],
+          "more": 1,
+          "summary": "Aave V3 is a multi-pool overcollateralised lending market on Ethereum with four parallel deployments — Main, Lido, Prime/EtherFi, and Horizon RWA — each with its own Pool/PoolConfigurator/ACLManager triplet and a shared…"
+        },
+        "defiscoring": {
+          "value": "43 · red",
+          "details": [
+            {
+              "name": "Trust",
+              "value": "50"
+            },
+            {
+              "name": "Liveness",
+              "value": "75"
+            }
+          ],
+          "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security; unobserved components earn no points; score withheld below 50% coverage"
+        },
+        "defisentinel": {
+          "value": "AAA · 97/100",
+          "details": [
+            {
+              "name": "Active risk alerts",
+              "value": "2 · high 0 · medium 1 · low 1"
+            },
+            {
+              "name": "Audit status",
+              "value": "Audited"
+            },
+            {
+              "name": "Badges",
+              "value": "Audited · Verified · Blue Chip"
+            },
+            {
+              "name": "Rated",
+              "value": "2026-04-29"
+            }
+          ]
+        },
+        "foreshock": {
+          "value": "40.8 · Moderate"
+        },
+        "philidor": {
+          "value": "38 vaults rated",
+          "details": [
+            {
+              "name": "Aave Ethereum WETH",
+              "value": "Prime 8.89"
+            },
+            {
+              "name": "Aave Ethereum USDC",
+              "value": "Prime 9.04"
+            },
+            {
+              "name": "Aave Ethereum USDT",
+              "value": "Prime 8.85"
+            },
+            {
+              "name": "Aave Ethereum weETH",
+              "value": "Core 7.90"
+            },
+            {
+              "name": "Aave Ethereum wstETH",
+              "value": "Prime 8.89"
+            },
+            {
+              "name": "Aave Ethereum WBTC",
+              "value": "Prime 8.86"
+            }
+          ],
+          "more": 4,
+          "summary": "Philidor scores individual vaults rather than protocols. It rates 38 live Ethereum vault(s) of aave (version v3, v3-lido, v3-horizon)."
+        },
+        "pigi": {
+          "value": "C 67.34/100",
+          "details": [
+            {
+              "name": "Node rating",
+              "value": "62/100"
+            },
+            {
+              "name": "Vault score, TVL-weighted",
+              "value": "75.34"
+            },
+            {
+              "name": "Weights",
+              "value": "node 0.6 · vaults 0.4"
+            }
+          ],
+          "summary": "Aave V3 — Ethereum"
+        }
+      }
+    },
+    {
+      "id": "aave-v4",
+      "tvl": 735034179,
+      "feeds": {
+        "credora": false,
+        "defipunkd": false,
+        "defiscan": false,
+        "defiscoring": true,
+        "defisentinel": true,
+        "ethbeat": false,
+        "ethbeat-crops": false,
+        "foreshock": true,
+        "philidor": true,
+        "pigi": true
+      },
+      "readings": {
+        "defiscoring": "negative",
+        "defisentinel": "positive",
+        "foreshock": "neutral",
+        "pigi": "neutral"
+      },
+      "briefs": {
+        "defiscoring": {
+          "value": "43 · red",
+          "details": [
+            {
+              "name": "Trust",
+              "value": "50"
+            },
+            {
+              "name": "Liveness",
+              "value": "75"
+            }
+          ],
+          "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security; unobserved components earn no points; score withheld below 50% coverage"
+        },
+        "defisentinel": {
+          "value": "AAA · 97/100",
+          "details": [
+            {
+              "name": "Active risk alerts",
+              "value": "2 · high 0 · medium 1 · low 1"
+            },
+            {
+              "name": "Audit status",
+              "value": "Audited"
+            },
+            {
+              "name": "Badges",
+              "value": "Audited · Verified · Blue Chip"
+            },
+            {
+              "name": "Rated",
+              "value": "2026-04-29"
+            }
+          ]
+        },
+        "foreshock": {
+          "value": "39 · Moderate"
+        },
+        "philidor": {
+          "value": "43 vaults rated",
+          "details": [
+            {
+              "name": "Aave V4 RLUSD Yield RLUSD",
+              "value": "Core 7.90"
+            },
+            {
+              "name": "Aave V4 Main USDC",
+              "value": "Prime 8.28"
+            },
+            {
+              "name": "Aave V4 Main WETH",
+              "value": "Prime 8.12"
+            },
+            {
+              "name": "Aave V4 Main wstETH",
+              "value": "Prime 8.12"
+            },
+            {
+              "name": "Aave V4 Main WBTC",
+              "value": "Prime 8.10"
+            },
+            {
+              "name": "Aave V4 Etherfi weETH",
+              "value": "Core 7.90"
+            }
+          ],
+          "more": 4,
+          "summary": "Philidor scores individual vaults rather than protocols. It rates 43 live Ethereum vault(s) of aave (version v4)."
+        },
+        "pigi": {
+          "value": "C 57.87/100",
+          "details": [
+            {
+              "name": "Node rating",
+              "value": "52/100"
+            },
+            {
+              "name": "Vault score, TVL-weighted",
+              "value": "66.67"
+            },
+            {
+              "name": "Weights",
+              "value": "node 0.6 · vaults 0.4"
+            }
+          ],
+          "summary": "Aave V4 — Ethereum"
+        }
+      }
+    },
+    {
+      "id": "balancer-v2",
+      "tvl": 9012405,
+      "feeds": {
+        "credora": false,
+        "defipunkd": false,
+        "defiscan": false,
+        "defiscoring": true,
+        "defisentinel": true,
+        "ethbeat": false,
+        "ethbeat-crops": false,
+        "foreshock": true,
+        "philidor": false,
+        "pigi": false
+      },
+      "readings": {
+        "defiscoring": "negative",
+        "defisentinel": "positive",
+        "foreshock": "neutral"
+      },
+      "briefs": {
+        "defiscoring": {
+          "value": "43 · red",
+          "details": [
+            {
+              "name": "Trust",
+              "value": "50"
+            },
+            {
+              "name": "Liveness",
+              "value": "75"
+            }
+          ],
+          "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security; unobserved components earn no points; score withheld below 50% coverage"
+        },
+        "defisentinel": {
+          "value": "A · 78/100",
+          "details": [
+            {
+              "name": "Active risk alerts",
+              "value": "7 · high 1 · medium 3 · low 3"
+            },
+            {
+              "name": "Audit status",
+              "value": "Audited"
+            },
+            {
+              "name": "Badges",
+              "value": "Audited · Verified · Has Risk Alert · Winding Down"
+            },
+            {
+              "name": "Rated",
+              "value": "2026-05-21"
+            }
+          ]
+        },
+        "foreshock": {
+          "value": "50.3 · Elevated"
+        }
+      }
+    },
+    {
+      "id": "balancer-v3",
+      "tvl": 1548739,
+      "feeds": {
+        "credora": false,
+        "defipunkd": true,
+        "defiscan": false,
+        "defiscoring": true,
+        "defisentinel": true,
+        "ethbeat": false,
+        "ethbeat-crops": false,
+        "foreshock": true,
+        "philidor": false,
+        "pigi": false
+      },
+      "readings": {
+        "defiscoring": "negative",
+        "defisentinel": "positive",
+        "foreshock": "positive"
+      },
+      "briefs": {
+        "defipunkd": {
+          "value": "Control: orange · Ability to exit: orange · Autonomy: red · Open Access: unknown · Verifiability: orange (all tentative)",
+          "details": [
+            {
+              "name": "Control",
+              "value": "tentative orange (2/3 models submitted)"
+            },
+            {
+              "name": "Ability to exit",
+              "value": "tentative orange"
+            },
+            {
+              "name": "Autonomy",
+              "value": "tentative red (2/3 models submitted)"
+            },
+            {
+              "name": "Open Access",
+              "value": "tentative unknown (2/3 models submitted)"
+            },
+            {
+              "name": "Verifiability",
+              "value": "tentative orange"
+            }
+          ],
+          "summary": "Balancer V3 is a programmable AMM protocol that allows users to swap tokens and provide liquidity across weighted, stable, and custom pool types on Ethereum and multiple EVM chains. Liquidity providers deposit assets…"
+        },
+        "defiscoring": {
+          "value": "23 · red",
+          "details": [
+            {
+              "name": "Trust",
+              "value": "0"
+            },
+            {
+              "name": "Liveness",
+              "value": "75"
+            }
+          ],
+          "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security; unobserved components earn no points; score withheld below 50% coverage"
+        },
+        "defisentinel": {
+          "value": "A · 78/100",
+          "details": [
+            {
+              "name": "Active risk alerts",
+              "value": "7 · high 1 · medium 3 · low 3"
+            },
+            {
+              "name": "Audit status",
+              "value": "Audited"
+            },
+            {
+              "name": "Badges",
+              "value": "Audited · Verified · Has Risk Alert · Winding Down"
+            },
+            {
+              "name": "Rated",
+              "value": "2026-05-21"
+            }
+          ]
+        },
+        "foreshock": {
+          "value": "32 · Moderate"
+        }
+      }
+    },
+    {
+      "id": "compound-v3",
+      "tvl": 876090203,
+      "feeds": {
+        "credora": false,
+        "defipunkd": false,
+        "defiscan": true,
+        "defiscoring": false,
+        "defisentinel": true,
+        "ethbeat": false,
+        "ethbeat-crops": false,
+        "foreshock": true,
+        "philidor": true,
+        "pigi": false
+      },
+      "readings": {
+        "defisentinel": "positive",
+        "foreshock": "neutral"
+      },
+      "briefs": {
+        "defiscan": {
+          "value": "2 external vendors",
+          "details": [
+            {
+              "name": "Admins",
+              "value": "1"
+            },
+            {
+              "name": "Contracts",
+              "value": "40"
+            },
+            {
+              "name": "Permissioned functions",
+              "value": "82"
+            },
+            {
+              "name": "Capital at risk",
+              "value": "$987.0M"
+            },
+            {
+              "name": "Token value at risk",
+              "value": "$0"
+            },
+            {
+              "name": "Dependencies",
+              "value": "5"
+            }
+          ],
+          "more": 1,
+          "summary": "Compound V3 (Comet) is a lending protocol that operates isolated markets for individual base assets (USDC, USDT, WETH), each accepting a curated set of collateral tokens. Unlike Compound V2's shared-pool model, V3…"
+        },
+        "defisentinel": {
+          "value": "AAA · 94/100",
+          "details": [
+            {
+              "name": "Active risk alerts",
+              "value": "4 · high 0 · medium 2 · low 2"
+            },
+            {
+              "name": "Audit status",
+              "value": "Audited"
+            },
+            {
+              "name": "Badges",
+              "value": "Audited · Verified"
+            },
+            {
+              "name": "Rated",
+              "value": "2026-05-15"
+            }
+          ]
+        },
+        "foreshock": {
+          "value": "44 · Moderate"
+        },
+        "philidor": {
+          "value": "6 vaults rated",
+          "details": [
+            {
+              "name": "Compound V3 USDC",
+              "value": "Core 7.50"
+            },
+            {
+              "name": "Compound V3 USDT",
+              "value": "Core 7.50"
+            },
+            {
+              "name": "Compound V3 WETH",
+              "value": "Prime 8.24"
+            },
+            {
+              "name": "Compound V3 USDS",
+              "value": "Prime 8.45"
+            },
+            {
+              "name": "Compound V3 WBTC",
+              "value": "Prime 8.71"
+            },
+            {
+              "name": "Compound V3 wstETH",
+              "value": "Prime 8.24"
+            }
+          ],
+          "summary": "Philidor scores individual vaults rather than protocols. It rates 6 live Ethereum vault(s) of compound (version v3)."
+        }
+      }
+    },
+    {
+      "id": "compound-v2",
+      "tvl": 57280807,
+      "feeds": {
+        "credora": false,
+        "defipunkd": false,
+        "defiscan": false,
+        "defiscoring": true,
+        "defisentinel": true,
+        "ethbeat": false,
+        "ethbeat-crops": false,
+        "foreshock": true,
+        "philidor": false,
+        "pigi": false
+      },
+      "readings": {
+        "defiscoring": "negative",
+        "defisentinel": "positive",
+        "foreshock": "neutral"
+      },
+      "briefs": {
+        "defiscoring": {
+          "value": "40 · red",
+          "details": [
+            {
+              "name": "Trust",
+              "value": "50"
+            },
+            {
+              "name": "Liveness",
+              "value": "65"
+            }
+          ],
+          "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security; unobserved components earn no points; score withheld below 50% coverage"
+        },
+        "defisentinel": {
+          "value": "AAA · 94/100",
+          "details": [
+            {
+              "name": "Active risk alerts",
+              "value": "4 · high 0 · medium 2 · low 2"
+            },
+            {
+              "name": "Audit status",
+              "value": "Audited"
+            },
+            {
+              "name": "Badges",
+              "value": "Audited · Verified"
+            },
+            {
+              "name": "Rated",
+              "value": "2026-05-15"
+            }
+          ]
+        },
+        "foreshock": {
+          "value": "46.5 · Moderate"
+        }
+      }
+    },
+    {
+      "id": "cowswap",
+      "tvl": null,
+      "feeds": {
+        "credora": false,
+        "defipunkd": false,
+        "defiscan": false,
+        "defiscoring": false,
+        "defisentinel": true,
+        "ethbeat": false,
+        "ethbeat-crops": false,
+        "foreshock": true,
+        "philidor": false,
+        "pigi": false
+      },
+      "readings": {
+        "defisentinel": "positive",
+        "foreshock": "neutral"
+      },
+      "briefs": {
+        "defisentinel": {
+          "value": "A · 76/100",
+          "details": [
+            {
+              "name": "Active risk alerts",
+              "value": "9 · high 0 · medium 6 · low 3"
+            },
+            {
+              "name": "Audit status",
+              "value": "Audited"
+            },
+            {
+              "name": "Badges",
+              "value": "Audited · Verified"
+            },
+            {
+              "name": "Rated",
+              "value": "2026-11-06"
+            }
+          ]
+        },
+        "foreshock": {
+          "value": "53.8 · Elevated"
+        }
+      }
+    },
+    {
+      "id": "curve",
+      "tvl": 859170248,
+      "feeds": {
+        "credora": false,
+        "defipunkd": true,
+        "defiscan": false,
+        "defiscoring": false,
+        "defisentinel": true,
+        "ethbeat": false,
+        "ethbeat-crops": false,
+        "foreshock": true,
+        "philidor": false,
+        "pigi": true
+      },
+      "readings": {
+        "defisentinel": "positive",
+        "foreshock": "neutral",
+        "pigi": "neutral"
+      },
+      "briefs": {
+        "defipunkd": {
+          "value": "Curve DEX — green, green, green, green, green (all tentative) · crvUSD — orange, unknown, orange, unknown, green (all tentative)",
+          "details": [
+            {
+              "name": "Curve DEX · Control",
+              "value": "tentative green"
+            },
+            {
+              "name": "Curve DEX · Ability to exit",
+              "value": "tentative green"
+            },
+            {
+              "name": "Curve DEX · Autonomy",
+              "value": "tentative green"
+            },
+            {
+              "name": "Curve DEX · Open Access",
+              "value": "tentative green"
+            },
+            {
+              "name": "Curve DEX · Verifiability",
+              "value": "tentative green"
+            },
+            {
+              "name": "crvUSD · Control",
+              "value": "tentative orange (3/3 models submitted)"
+            }
+          ],
+          "more": 4,
+          "summary": "Curve DEX is an automated market maker (AMM) for stablecoin and pegged-asset swaps on Ethereum and 28 other chains, where users swap tokens or provide liquidity to earn trading fees and CRV emissions. Stableswap pools…"
+        },
+        "defisentinel": {
+          "value": "AA · 88/100",
+          "details": [
+            {
+              "name": "Active risk alerts",
+              "value": "6 · high 1 · medium 3 · low 2"
+            },
+            {
+              "name": "Audit status",
+              "value": "Audited"
+            },
+            {
+              "name": "Badges",
+              "value": "Audited · Verified"
+            },
+            {
+              "name": "Rated",
+              "value": "2026-05-14"
+            }
+          ]
+        },
+        "foreshock": {
+          "value": "51.8 · Elevated"
+        },
+        "pigi": {
+          "value": "C 59/100",
+          "details": [
+            {
+              "name": "Node rating",
+              "value": "59/100"
+            },
+            {
+              "name": "Weights",
+              "value": "node 1 · vaults 0"
+            }
+          ],
+          "summary": "Curve Finance — DEX, crvUSD and LlamaLend under the Curve DAO (immutable markets, DAO + Emergency DAO admin)"
+        }
+      }
+    },
+    {
+      "id": "euler",
+      "tvl": 28558527,
+      "feeds": {
+        "credora": false,
+        "defipunkd": false,
+        "defiscan": false,
+        "defiscoring": false,
+        "defisentinel": true,
+        "ethbeat": false,
+        "ethbeat-crops": false,
+        "foreshock": true,
+        "philidor": false,
+        "pigi": true
+      },
+      "readings": {
+        "defisentinel": "positive",
+        "foreshock": "neutral",
+        "pigi": "neutral"
+      },
+      "briefs": {
+        "defisentinel": {
+          "value": "AA · 88/100",
+          "details": [
+            {
+              "name": "Active risk alerts",
+              "value": "6 · high 0 · medium 4 · low 2"
+            },
+            {
+              "name": "Audit status",
+              "value": "Audited"
+            },
+            {
+              "name": "Badges",
+              "value": "Audited · Verified"
+            },
+            {
+              "name": "Rated",
+              "value": "2026-05-21"
+            }
+          ]
+        },
+        "foreshock": {
+          "value": "48 · Moderate"
+        },
+        "pigi": {
+          "value": "C 58.13/100",
+          "details": [
+            {
+              "name": "Node rating",
+              "value": "73/100"
+            },
+            {
+              "name": "Vault score, TVL-weighted",
+              "value": "35.83"
+            },
+            {
+              "name": "Weights",
+              "value": "node 0.6 · vaults 0.4"
+            }
+          ],
+          "summary": "Euler v2 — EVK framework, GenericFactory & EVC (all chains)"
+        }
+      }
+    },
+    {
+      "id": "fluid",
+      "tvl": 480312310,
+      "feeds": {
+        "credora": false,
+        "defipunkd": true,
+        "defiscan": false,
+        "defiscoring": false,
+        "defisentinel": true,
+        "ethbeat": false,
+        "ethbeat-crops": false,
+        "foreshock": true,
+        "philidor": false,
+        "pigi": true
+      },
+      "readings": {
+        "defisentinel": "positive",
+        "foreshock": "neutral",
+        "pigi": "negative"
+      },
+      "briefs": {
+        "defipunkd": {
+          "value": "Control: unknown · Ability to exit: unknown · Autonomy: unknown · Open Access: unknown · Verifiability: green (1 tentative)",
+          "details": [
+            {
+              "name": "Control",
+              "value": "unknown"
+            },
+            {
+              "name": "Ability to exit",
+              "value": "unknown"
+            },
+            {
+              "name": "Autonomy",
+              "value": "unknown"
+            },
+            {
+              "name": "Open Access",
+              "value": "unknown"
+            },
+            {
+              "name": "Verifiability",
+              "value": "tentative green"
+            }
+          ],
+          "summary": "Fluid DEX is a decentralized exchange built by Instadapp (rebranded from Instadapp in late 2024) on top of the Fluid Liquidity Layer — a unified liquidity primitive shared across lending, vaulting, and DEX protocols…"
+        },
+        "defisentinel": {
+          "value": "AAA · 92/100",
+          "details": [
+            {
+              "name": "Active risk alerts",
+              "value": "7 · high 0 · medium 3 · low 4"
+            },
+            {
+              "name": "Audit status",
+              "value": "Audited"
+            },
+            {
+              "name": "Badges",
+              "value": "Audited · Verified · Trending"
+            },
+            {
+              "name": "Rated",
+              "value": "2026-05-21"
+            }
+          ]
+        },
+        "foreshock": {
+          "value": "45.3 · Moderate"
+        },
+        "pigi": {
+          "value": "D 49.02/100",
+          "details": [
+            {
+              "name": "Node rating",
+              "value": "50/100"
+            },
+            {
+              "name": "Vault score, TVL-weighted",
+              "value": "47.55"
+            },
+            {
+              "name": "Weights",
+              "value": "node 0.6 · vaults 0.4"
+            }
+          ],
+          "summary": "Fluid (Instadapp) — unified liquidity layer / lending / DEX / vaults ($1.01B, Ethereum-led)"
+        }
+      }
+    },
+    {
+      "id": "gearbox",
+      "tvl": 12735680,
+      "feeds": {
+        "credora": false,
+        "defipunkd": false,
+        "defiscan": false,
+        "defiscoring": true,
+        "defisentinel": false,
+        "ethbeat": false,
+        "ethbeat-crops": false,
+        "foreshock": true,
+        "philidor": false,
+        "pigi": true
+      },
+      "readings": {
+        "defiscoring": "neutral",
+        "foreshock": "neutral",
+        "pigi": "negative"
+      },
+      "briefs": {
+        "defiscoring": {
+          "value": "50 · yellow",
+          "details": [
+            {
+              "name": "Trust",
+              "value": "50"
+            },
+            {
+              "name": "Liveness",
+              "value": "100"
+            }
+          ],
+          "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security; unobserved components earn no points; score withheld below 50% coverage"
+        },
+        "foreshock": {
+          "value": "45.8 · Moderate"
+        },
+        "pigi": {
+          "value": "D 48/100",
+          "details": [
+            {
+              "name": "Node rating",
+              "value": "48/100"
+            },
+            {
+              "name": "Weights",
+              "value": "node 1 · vaults 0"
+            }
+          ],
+          "summary": "Gearbox Protocol — credit-account lending: immutable pools under curator MarketConfigurators (v3.1 Permissionless) and the sunset DAO v3.0 markets"
+        }
+      }
+    },
+    {
+      "id": "lido",
+      "tvl": 14189206363,
+      "feeds": {
+        "credora": false,
+        "defipunkd": true,
+        "defiscan": true,
+        "defiscoring": false,
+        "defisentinel": true,
+        "ethbeat": true,
+        "ethbeat-crops": false,
+        "foreshock": true,
+        "philidor": false,
+        "pigi": true
+      },
+      "readings": {
+        "defisentinel": "positive",
+        "foreshock": "neutral",
+        "pigi": "positive"
+      },
+      "briefs": {
+        "defipunkd": {
+          "value": "Control: orange · Ability to exit: orange · Autonomy: orange · Open Access: green · Verifiability: green (all tentative)",
+          "details": [
+            {
+              "name": "Control",
+              "value": "tentative orange"
+            },
+            {
+              "name": "Ability to exit",
+              "value": "tentative orange"
+            },
+            {
+              "name": "Autonomy",
+              "value": "tentative orange"
+            },
+            {
+              "name": "Open Access",
+              "value": "tentative green"
+            },
+            {
+              "name": "Verifiability",
+              "value": "tentative green"
+            }
+          ],
+          "summary": "Lido is a liquid staking protocol on Ethereum where users deposit ETH and receive stETH, a rebasing ERC-20 token representing their staked position plus accrued rewards. Deposited ETH is pooled and delegated to a…"
+        },
+        "defiscan": {
+          "value": "5 multisigs with permissioned access · 1 external vendor",
+          "details": [
+            {
+              "name": "Admins",
+              "value": "20"
+            },
+            {
+              "name": "Contracts",
+              "value": "256"
+            },
+            {
+              "name": "Permissioned functions",
+              "value": "498"
+            },
+            {
+              "name": "Capital at risk",
+              "value": "$115.5M"
+            },
+            {
+              "name": "Token value at risk",
+              "value": "$26.66B"
+            },
+            {
+              "name": "Dependencies",
+              "value": "1"
+            }
+          ],
+          "more": 1,
+          "summary": "Lido is a liquid staking protocol that allows users to stake ETH and receive stETH, a rebasing liquid staking token representing their staked position. Governance operates through an Aragon-based DAO (LDO token voting)…"
+        },
+        "defisentinel": {
+          "value": "AAA · 98/100",
+          "details": [
+            {
+              "name": "Active risk alerts",
+              "value": "1 · high 0 · medium 1 · low 0"
+            },
+            {
+              "name": "Audit status",
+              "value": "Audited"
+            },
+            {
+              "name": "Badges",
+              "value": "Audited · Verified · Bluechip"
+            },
+            {
+              "name": "Rated",
+              "value": "2026-05-02"
+            }
+          ]
+        },
+        "ethbeat": {
+          "value": "Minting: Permissionless · Node operators: Hybrid · Backing: Protocol vault · Oracle: 5 of 9 · Exit: Oracle-gated · Upgrades: Lido DAO",
+          "details": [
+            {
+              "name": "Minting",
+              "value": "Permissionless · gated by DSM 4/6 · good"
+            },
+            {
+              "name": "Node operators",
+              "value": "Hybrid · no bond; CSM bonded · neutral"
+            },
+            {
+              "name": "Backing",
+              "value": "Protocol vault · creds: protocol · good"
+            },
+            {
+              "name": "Oracle",
+              "value": "5 of 9 · daily · ≤0.075% · warning"
+            },
+            {
+              "name": "Exit",
+              "value": "Oracle-gated · daily batches · pausable · warning"
+            },
+            {
+              "name": "Upgrades",
+              "value": "Lido DAO · 4d min · stETH veto · neutral"
+            }
+          ],
+          "summary": "Lido is Ethereum’s largest liquid staking protocol. Users deposit ETH and receive stETH, a rebasing token whose supply tracks the protocol’s total pooled ETH staked across 5 node-operator modules. Because staked ETH…"
+        },
+        "foreshock": {
+          "value": "35.3 · Moderate"
+        },
+        "pigi": {
+          "value": "B 82.07/100",
+          "details": [
+            {
+              "name": "Node rating",
+              "value": "82/100"
+            },
+            {
+              "name": "Vault score, TVL-weighted",
+              "value": "82.18"
+            },
+            {
+              "name": "Weights",
+              "value": "node 0.6 · vaults 0.4"
+            }
+          ],
+          "summary": "Lido"
+        }
+      }
+    },
+    {
+      "id": "liquity-v1",
+      "tvl": 98576503,
+      "feeds": {
+        "credora": false,
+        "defipunkd": true,
+        "defiscan": true,
+        "defiscoring": true,
+        "defisentinel": true,
+        "ethbeat": false,
+        "ethbeat-crops": false,
+        "foreshock": true,
+        "philidor": false,
+        "pigi": true
+      },
+      "readings": {
+        "defiscoring": "negative",
+        "defisentinel": "positive",
+        "foreshock": "neutral",
+        "pigi": "positive"
+      },
+      "briefs": {
+        "defipunkd": {
+          "value": "Control: green · Ability to exit: green · Autonomy: green · Open Access: green · Verifiability: green (all tentative)",
+          "details": [
+            {
+              "name": "Control",
+              "value": "tentative green"
+            },
+            {
+              "name": "Ability to exit",
+              "value": "tentative green"
+            },
+            {
+              "name": "Autonomy",
+              "value": "tentative green"
+            },
+            {
+              "name": "Open Access",
+              "value": "tentative green"
+            },
+            {
+              "name": "Verifiability",
+              "value": "tentative green"
+            }
+          ],
+          "summary": "Liquity V1 is an immutable, ETH-collateralized CDP protocol on Ethereum. Users open Troves by depositing ETH and minting LUSD (a USD-pegged stablecoin) at a 110% minimum collateral ratio with a one-time borrowing fee…"
+        },
+        "defiscan": {
+          "value": "2 external vendors",
+          "details": [
+            {
+              "name": "Admins",
+              "value": "0"
+            },
+            {
+              "name": "Contracts",
+              "value": "18"
+            },
+            {
+              "name": "Permissioned functions",
+              "value": "32"
+            },
+            {
+              "name": "Capital at risk",
+              "value": "$0"
+            },
+            {
+              "name": "Token value at risk",
+              "value": "$0"
+            },
+            {
+              "name": "Dependencies",
+              "value": "2"
+            }
+          ],
+          "more": 1,
+          "summary": "Liquity V1 is an immutable, governance-free borrowing protocol on Ethereum that issues LUSD stablecoins against ETH collateral at a minimum 110% collateralization ratio. All smart contracts are non-upgradeable with…"
+        },
+        "defiscoring": {
+          "value": "43 · red",
+          "details": [
+            {
+              "name": "Trust",
+              "value": "50"
+            },
+            {
+              "name": "Liveness",
+              "value": "75"
+            }
+          ],
+          "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security; unobserved components earn no points; score withheld below 50% coverage"
+        },
+        "defisentinel": {
+          "value": "AAA · 95/100",
+          "details": [
+            {
+              "name": "Active risk alerts",
+              "value": "2 · high 0 · medium 2 · low 0"
+            },
+            {
+              "name": "Audit status",
+              "value": "Audited"
+            },
+            {
+              "name": "Badges",
+              "value": "Audited · Blue Chip · Immutable"
+            },
+            {
+              "name": "Rated",
+              "value": "2026-05-21"
+            }
+          ]
+        },
+        "foreshock": {
+          "value": "43 · Moderate"
+        },
+        "pigi": {
+          "value": "B 78.96/100",
+          "details": [
+            {
+              "name": "Node rating",
+              "value": "78/100"
+            },
+            {
+              "name": "Vault score, TVL-weighted",
+              "value": "80.4"
+            },
+            {
+              "name": "Weights",
+              "value": "node 0.6 · vaults 0.4"
+            }
+          ],
+          "summary": "Liquity V1 — ownerless LUSD CDP system (Ethereum, since 2021-04-05)"
+        }
+      }
+    },
+    {
+      "id": "liquity-v2",
+      "tvl": 44794673,
+      "feeds": {
+        "credora": false,
+        "defipunkd": false,
+        "defiscan": true,
+        "defiscoring": true,
+        "defisentinel": true,
+        "ethbeat": false,
+        "ethbeat-crops": false,
+        "foreshock": true,
+        "philidor": false,
+        "pigi": true
+      },
+      "readings": {
+        "defiscoring": "negative",
+        "defisentinel": "positive",
+        "foreshock": "neutral",
+        "pigi": "positive"
+      },
+      "briefs": {
+        "defiscan": {
+          "value": "3 external vendors",
+          "details": [
+            {
+              "name": "Admins",
+              "value": "0"
+            },
+            {
+              "name": "Contracts",
+              "value": "41"
+            },
+            {
+              "name": "Permissioned functions",
+              "value": "115"
+            },
+            {
+              "name": "Capital at risk",
+              "value": "$0"
+            },
+            {
+              "name": "Token value at risk",
+              "value": "$0"
+            },
+            {
+              "name": "Dependencies",
+              "value": "5"
+            }
+          ],
+          "more": 1,
+          "summary": "Liquity V2 is an immutable borrowing protocol that lets users open collateralized debt positions (Troves) against wstETH, rETH, or WETH to mint BOLD, a USD-pegged stablecoin. All 44 smart contracts are deployed as…"
+        },
+        "defiscoring": {
+          "value": "43 · red",
+          "details": [
+            {
+              "name": "Trust",
+              "value": "50"
+            },
+            {
+              "name": "Liveness",
+              "value": "75"
+            }
+          ],
+          "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security; unobserved components earn no points; score withheld below 50% coverage"
+        },
+        "defisentinel": {
+          "value": "AAA · 95/100",
+          "details": [
+            {
+              "name": "Active risk alerts",
+              "value": "2 · high 0 · medium 2 · low 0"
+            },
+            {
+              "name": "Audit status",
+              "value": "Audited"
+            },
+            {
+              "name": "Badges",
+              "value": "Audited · Blue Chip · Immutable"
+            },
+            {
+              "name": "Rated",
+              "value": "2026-05-21"
+            }
+          ]
+        },
+        "foreshock": {
+          "value": "41.8 · Moderate"
+        },
+        "pigi": {
+          "value": "B 80.2/100",
+          "details": [
+            {
+              "name": "Node rating",
+              "value": "83/100"
+            },
+            {
+              "name": "Vault score, TVL-weighted",
+              "value": "76"
+            },
+            {
+              "name": "Weights",
+              "value": "node 0.6 · vaults 0.4"
+            }
+          ],
+          "summary": "Liquity V2 — immutable BOLD CDP system (Ethereum; current deployment 2025-05-19)"
+        }
+      }
+    },
+    {
+      "id": "mellow",
+      "tvl": 173419843,
+      "feeds": {
+        "credora": false,
+        "defipunkd": false,
+        "defiscan": false,
+        "defiscoring": true,
+        "defisentinel": true,
+        "ethbeat": false,
+        "ethbeat-crops": false,
+        "foreshock": true,
+        "philidor": false,
+        "pigi": true
+      },
+      "readings": {
+        "defiscoring": "negative",
+        "defisentinel": "positive",
+        "foreshock": "neutral",
+        "pigi": "negative"
+      },
+      "briefs": {
+        "defiscoring": {
+          "value": "23 · red",
+          "details": [
+            {
+              "name": "Trust",
+              "value": "0"
+            },
+            {
+              "name": "Liveness",
+              "value": "75"
+            }
+          ],
+          "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security; unobserved components earn no points; score withheld below 50% coverage"
+        },
+        "defisentinel": {
+          "value": "A · 73/100",
+          "details": [
+            {
+              "name": "Active risk alerts",
+              "value": "11 · high 3 · medium 4 · low 4"
+            },
+            {
+              "name": "Audit status",
+              "value": "Audited"
+            },
+            {
+              "name": "Badges",
+              "value": "Audited · Verified · Restaking"
+            },
+            {
+              "name": "Rated",
+              "value": "2026-07-08"
+            }
+          ]
+        },
+        "foreshock": {
+          "value": "42.5 · Moderate"
+        },
+        "pigi": {
+          "value": "F 37.44/100",
+          "details": [
+            {
+              "name": "Node rating",
+              "value": "47/100"
+            },
+            {
+              "name": "Vault score, TVL-weighted",
+              "value": "23.1"
+            },
+            {
+              "name": "Weights",
+              "value": "node 0.6 · vaults 0.4"
+            }
+          ],
+          "summary": "Mellow Core — flexible-vaults framework: upgradeable per-vault proxies, Merkle-gated curator, report-priced shares"
+        }
+      }
+    },
+    {
+      "id": "morpho-blue",
+      "tvl": 3579333348,
+      "feeds": {
+        "credora": false,
+        "defipunkd": true,
+        "defiscan": false,
+        "defiscoring": true,
+        "defisentinel": true,
+        "ethbeat": false,
+        "ethbeat-crops": false,
+        "foreshock": true,
+        "philidor": false,
+        "pigi": true
+      },
+      "readings": {
+        "defiscoring": "negative",
+        "defisentinel": "positive",
+        "foreshock": "positive",
+        "pigi": "positive"
+      },
+      "briefs": {
+        "defipunkd": {
+          "value": "Control: orange · Ability to exit: green · Autonomy: red · Open Access: orange · Verifiability: green (all tentative)",
+          "details": [
+            {
+              "name": "Control",
+              "value": "tentative orange"
+            },
+            {
+              "name": "Ability to exit",
+              "value": "tentative green"
+            },
+            {
+              "name": "Autonomy",
+              "value": "tentative red (2/3 models submitted)"
+            },
+            {
+              "name": "Open Access",
+              "value": "tentative orange (2/3 models submitted)"
+            },
+            {
+              "name": "Verifiability",
+              "value": "tentative green"
+            }
+          ],
+          "summary": "Morpho Blue is an immutable, permissionless lending primitive that allows anyone to create isolated lending markets. Users supply or borrow assets in markets defined by a loan token, collateral token, oracle, interest…"
+        },
+        "defiscoring": {
+          "value": "43 · red",
+          "details": [
+            {
+              "name": "Trust",
+              "value": "50"
+            },
+            {
+              "name": "Liveness",
+              "value": "75"
+            }
+          ],
+          "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security; unobserved components earn no points; score withheld below 50% coverage"
+        },
+        "defisentinel": {
+          "value": "AAA · 93/100",
+          "details": [
+            {
+              "name": "Active risk alerts",
+              "value": "3 · high 0 · medium 3 · low 0"
+            },
+            {
+              "name": "Audit status",
+              "value": "Audited"
+            },
+            {
+              "name": "Badges",
+              "value": "Audited · Verified · Trending"
+            },
+            {
+              "name": "Rated",
+              "value": "2026-05-02"
+            }
+          ]
+        },
+        "foreshock": {
+          "value": "29.5 · Moderate"
+        },
+        "pigi": {
+          "value": "B 71.18/100",
+          "details": [
+            {
+              "name": "Node rating",
+              "value": "92/100"
+            },
+            {
+              "name": "Vault score, TVL-weighted",
+              "value": "39.96"
+            },
+            {
+              "name": "Weights",
+              "value": "node 0.6 · vaults 0.4"
+            }
+          ],
+          "summary": "Morpho Blue — Ethereum (primitive only)"
+        }
+      }
+    },
+    {
+      "id": "morpho-vaults",
+      "tvl": null,
+      "feeds": {
+        "credora": true,
+        "defipunkd": false,
+        "defiscan": false,
+        "defiscoring": false,
+        "defisentinel": true,
+        "ethbeat": false,
+        "ethbeat-crops": false,
+        "foreshock": false,
+        "philidor": true,
+        "pigi": true
+      },
+      "readings": {
+        "defisentinel": "positive",
+        "pigi": "neutral"
+      },
+      "briefs": {
+        "credora": {
+          "value": "125 vaults rated",
+          "details": [
+            {
+              "name": " Usual Boosted USDC",
+              "value": "B- · PSL 0.047462076726"
+            },
+            {
+              "name": "0x5e577eFb2807D106e2A8BDDE3fC5FCFffFC9ec13",
+              "value": "A · PSL 0.002000000000000004"
+            },
+            {
+              "name": "3F x Steakhouse USDC",
+              "value": "B- · PSL 0.05538462351602449"
+            },
+            {
+              "name": "Apyx apxUSD",
+              "value": "D · PSL 0.9999999984205789"
+            },
+            {
+              "name": "Belem RWA EURCV",
+              "value": "B+ · PSL 0.008574650000000017"
+            },
+            {
+              "name": "Bitwise Premium RWA AUSD",
+              "value": "B · PSL 0.02612884612544984"
+            }
+          ],
+          "more": 4
+        },
+        "defisentinel": {
+          "value": "AAA · 93/100",
+          "details": [
+            {
+              "name": "Active risk alerts",
+              "value": "3 · high 0 · medium 3 · low 0"
+            },
+            {
+              "name": "Audit status",
+              "value": "Audited"
+            },
+            {
+              "name": "Badges",
+              "value": "Audited · Verified · Trending"
+            },
+            {
+              "name": "Rated",
+              "value": "2026-05-02"
+            }
+          ]
+        },
+        "philidor": {
+          "value": "179 vaults rated",
+          "details": [
+            {
+              "name": "Sentora x Spark RLUSD",
+              "value": "Prime 8.52"
+            },
+            {
+              "name": "Paypal USD Main",
+              "value": "Core 7.74"
+            },
+            {
+              "name": "Sentora RLUSD Main",
+              "value": "Core 7.80"
+            },
+            {
+              "name": "Steakhouse Prime EURCV",
+              "value": "Prime 8.51"
+            },
+            {
+              "name": "Steakhouse Prime USDC",
+              "value": "Prime 8.58"
+            },
+            {
+              "name": "Gauntlet USDC Prime",
+              "value": "Prime 8.60"
+            }
+          ],
+          "more": 4,
+          "summary": "Philidor scores individual vaults rather than protocols. It rates 179 live Ethereum vault(s) of morpho (version v1, v2)."
+        },
+        "pigi": {
+          "value": "C 58.72/100",
+          "details": [
+            {
+              "name": "Node rating",
+              "value": "71/100"
+            },
+            {
+              "name": "Vault score, TVL-weighted",
+              "value": "40.31"
+            },
+            {
+              "name": "Weights",
+              "value": "node 0.6 · vaults 0.4"
+            }
+          ],
+          "summary": "Morpho Vaults V2 — framework, adapter & registry"
+        }
+      }
+    },
+    {
+      "id": "oneinch",
+      "tvl": 1749393,
+      "feeds": {
+        "credora": false,
+        "defipunkd": false,
+        "defiscan": false,
+        "defiscoring": false,
+        "defisentinel": true,
+        "ethbeat": false,
+        "ethbeat-crops": false,
+        "foreshock": true,
+        "philidor": false,
+        "pigi": false
+      },
+      "readings": {
+        "defisentinel": "positive",
+        "foreshock": "neutral"
+      },
+      "briefs": {
+        "defisentinel": {
+          "value": "AA · 83/100",
+          "details": [
+            {
+              "name": "Active risk alerts",
+              "value": "7 · high 1 · medium 4 · low 2"
+            },
+            {
+              "name": "Audit status",
+              "value": "Audited"
+            },
+            {
+              "name": "Badges",
+              "value": "Audited · Verified"
+            },
+            {
+              "name": "Rated",
+              "value": "2026-11-06"
+            }
+          ]
+        },
+        "foreshock": {
+          "value": "48.3 · Moderate"
+        }
+      }
+    },
+    {
+      "id": "pendle",
+      "tvl": 301689426,
+      "feeds": {
+        "credora": false,
+        "defipunkd": true,
+        "defiscan": false,
+        "defiscoring": false,
+        "defisentinel": true,
+        "ethbeat": false,
+        "ethbeat-crops": false,
+        "foreshock": true,
+        "philidor": false,
+        "pigi": false
+      },
+      "readings": {
+        "defisentinel": "positive",
+        "foreshock": "neutral"
+      },
+      "briefs": {
+        "defipunkd": {
+          "value": "Control: orange · Ability to exit: orange · Autonomy: orange · Open Access: green · Verifiability: green (2 tentative)",
+          "details": [
+            {
+              "name": "Control",
+              "value": "orange"
+            },
+            {
+              "name": "Ability to exit",
+              "value": "tentative orange (3/3 models submitted)"
+            },
+            {
+              "name": "Autonomy",
+              "value": "tentative orange"
+            },
+            {
+              "name": "Open Access",
+              "value": "green"
+            },
+            {
+              "name": "Verifiability",
+              "value": "green"
+            }
+          ],
+          "summary": "Pendle V2 splits yield-bearing assets into PT/YT via SY wrappers and trades them on a time-decay AMM. The Router V3 and PendleMarketV3 contracts are immutable; SY adapters and several factories are upgradable via a…"
+        },
+        "defisentinel": {
+          "value": "AAA · 94/100",
+          "details": [
+            {
+              "name": "Active risk alerts",
+              "value": "2 · high 0 · medium 2 · low 0"
+            },
+            {
+              "name": "Audit status",
+              "value": "Audited"
+            },
+            {
+              "name": "Badges",
+              "value": "Audited · Blue Chip"
+            },
+            {
+              "name": "Rated",
+              "value": "2026-04-28"
+            }
+          ]
+        },
+        "foreshock": {
+          "value": "37.8 · Moderate"
+        }
+      }
+    },
+    {
+      "id": "rocketpool",
+      "tvl": 701676343,
+      "feeds": {
+        "credora": false,
+        "defipunkd": true,
+        "defiscan": false,
+        "defiscoring": false,
+        "defisentinel": true,
+        "ethbeat": true,
+        "ethbeat-crops": false,
+        "foreshock": true,
+        "philidor": false,
+        "pigi": false
+      },
+      "readings": {
+        "defisentinel": "positive",
+        "foreshock": "neutral"
+      },
+      "briefs": {
+        "defipunkd": {
+          "value": "Control: orange · Ability to exit: green · Autonomy: orange · Open Access: green · Verifiability: green",
+          "details": [
+            {
+              "name": "Control",
+              "value": "orange"
+            },
+            {
+              "name": "Ability to exit",
+              "value": "green"
+            },
+            {
+              "name": "Autonomy",
+              "value": "orange"
+            },
+            {
+              "name": "Open Access",
+              "value": "green"
+            },
+            {
+              "name": "Verifiability",
+              "value": "green"
+            }
+          ],
+          "summary": "Rocket Pool lets users stake ETH and receive rETH, a transferable receipt whose ETH exchange rate incorporates validator rewards. Permissionless node operators bond ETH and RPL while pooled liquid-staker ETH supplies…"
+        },
+        "defisentinel": {
+          "value": "AA · 88/100",
+          "details": [
+            {
+              "name": "Active risk alerts",
+              "value": "5 · high 0 · medium 2 · low 3"
+            },
+            {
+              "name": "Audit status",
+              "value": "Audited"
+            },
+            {
+              "name": "Badges",
+              "value": "Audited · Verified · Bluechip"
+            },
+            {
+              "name": "Rated",
+              "value": "2026-05-21"
+            }
+          ]
+        },
+        "ethbeat": {
+          "value": "Minting: Permissionless · Node operators: Permissionless · Backing: Minipools · Oracle: 5 of 9 · Exit: Burn from buffer · Upgrades: Oracle DAO (5/9)",
+          "details": [
+            {
+              "name": "Minting",
+              "value": "Permissionless · ungated FIFO queue · good"
+            },
+            {
+              "name": "Node operators",
+              "value": "Permissionless · ETH bond · good"
+            },
+            {
+              "name": "Backing",
+              "value": "Minipools · creds: minipool · good"
+            },
+            {
+              "name": "Oracle",
+              "value": "5 of 9 · daily · ≤2% · warning"
+            },
+            {
+              "name": "Exit",
+              "value": "Burn from buffer · instant · no pause · good"
+            },
+            {
+              "name": "Upgrades",
+              "value": "Oracle DAO (5/9) · 14d · council veto · warning"
+            }
+          ],
+          "summary": "Rocket Pool is an Ethereum liquid staking protocol. Users deposit ETH and receive rETH, a token whose value tracks the protocol's pooled ETH and staking rewards. Validators are run by registered node operators who…"
+        },
+        "foreshock": {
+          "value": "53.3 · Elevated"
+        }
+      }
+    },
+    {
+      "id": "spark",
+      "tvl": 4940848491,
+      "feeds": {
+        "credora": true,
+        "defipunkd": true,
+        "defiscan": true,
+        "defiscoring": false,
+        "defisentinel": true,
+        "ethbeat": false,
+        "ethbeat-crops": false,
+        "foreshock": true,
+        "philidor": true,
+        "pigi": true
+      },
+      "readings": {
+        "defisentinel": "positive",
+        "foreshock": "neutral",
+        "pigi": "positive"
+      },
+      "briefs": {
+        "credora": {
+          "value": "6 vaults rated",
+          "details": [
+            {
+              "name": "Savings ETH",
+              "value": "A · PSL 0.0036"
+            },
+            {
+              "name": "Savings PYUSD",
+              "value": "A- · PSL 0.004"
+            },
+            {
+              "name": "Savings USDC",
+              "value": "A- · PSL 0.0057"
+            },
+            {
+              "name": "Savings USDS",
+              "value": "A- · PSL 0.0061"
+            },
+            {
+              "name": "Savings USDT",
+              "value": "A · PSL 0.0036"
+            },
+            {
+              "name": "Staked USDS",
+              "value": "B- · PSL 0.0509"
+            }
+          ]
+        },
+        "defipunkd": {
+          "value": "Control: orange · Ability to exit: red · Autonomy: red · Open Access: orange · Verifiability: green (all tentative)",
+          "details": [
+            {
+              "name": "Control",
+              "value": "tentative orange (2/3 models submitted)"
+            },
+            {
+              "name": "Ability to exit",
+              "value": "tentative red"
+            },
+            {
+              "name": "Autonomy",
+              "value": "tentative red"
+            },
+            {
+              "name": "Open Access",
+              "value": "tentative orange (2/3 models submitted)"
+            },
+            {
+              "name": "Verifiability",
+              "value": "tentative green"
+            }
+          ],
+          "summary": "SparkLend is a decentralized non-custodial lending protocol forked from Aave V3. Users supply assets to liquidity pools to earn interest or borrow against collateral. SparkLend benefits from direct stablecoin liquidity…"
+        },
+        "defiscan": {
+          "value": "4 multisigs with permissioned access · 8 external vendors",
+          "details": [
+            {
+              "name": "Admins",
+              "value": "10"
+            },
+            {
+              "name": "Contracts",
+              "value": "102"
+            },
+            {
+              "name": "Permissioned functions",
+              "value": "201"
+            },
+            {
+              "name": "Capital at risk",
+              "value": "$5.67B"
+            },
+            {
+              "name": "Token value at risk",
+              "value": "$249.4M"
+            },
+            {
+              "name": "Dependencies",
+              "value": "23"
+            }
+          ],
+          "more": 1,
+          "summary": "Spark is a lending protocol built on an Aave V3 fork (SparkLend) with an integrated savings layer that routes deposits through the Sky (formerly MakerDAO) DAI Savings Rate (DSR) via the Pot contract. Governance…"
+        },
+        "defisentinel": {
+          "value": "AAA · 94/100",
+          "details": [
+            {
+              "name": "Active risk alerts",
+              "value": "3 · high 0 · medium 2 · low 1"
+            },
+            {
+              "name": "Audit status",
+              "value": "Audited"
+            },
+            {
+              "name": "Badges",
+              "value": "Audited · Verified"
+            },
+            {
+              "name": "Rated",
+              "value": "2026-05-08"
+            }
+          ]
+        },
+        "foreshock": {
+          "value": "49.8 · Moderate"
+        },
+        "philidor": {
+          "value": "19 vaults rated",
+          "details": [
+            {
+              "name": "USDS Savings Vault",
+              "value": "Core 7.90"
+            },
+            {
+              "name": "SparkLend wstETH",
+              "value": "Prime 8.74"
+            },
+            {
+              "name": "SparkLend WETH",
+              "value": "Prime 8.89"
+            },
+            {
+              "name": "Spark Savings USDT",
+              "value": "Prime 8.36"
+            },
+            {
+              "name": "SparkLend USDS",
+              "value": "Prime 8.73"
+            },
+            {
+              "name": "SparkLend DAI",
+              "value": "Prime 8.90"
+            }
+          ],
+          "more": 4,
+          "summary": "Philidor scores individual vaults rather than protocols. It rates 19 live Ethereum vault(s) of spark (every version it files)."
+        },
+        "pigi": {
+          "value": "B 78.99/100",
+          "details": [
+            {
+              "name": "Node rating",
+              "value": "80/100"
+            },
+            {
+              "name": "Vault score, TVL-weighted",
+              "value": "77.47"
+            },
+            {
+              "name": "Weights",
+              "value": "node 0.6 · vaults 0.4"
+            }
+          ],
+          "summary": "SparkLend — Aave v3.0.2 fork under Sky governance (Ethereum)"
+        }
+      }
+    },
+    {
+      "id": "uniswap-v2",
+      "tvl": 498682742,
+      "feeds": {
+        "credora": false,
+        "defipunkd": false,
+        "defiscan": true,
+        "defiscoring": true,
+        "defisentinel": true,
+        "ethbeat": false,
+        "ethbeat-crops": true,
+        "foreshock": true,
+        "philidor": true,
+        "pigi": false
+      },
+      "readings": {
+        "defiscoring": "negative",
+        "defisentinel": "positive",
+        "foreshock": "neutral"
+      },
+      "briefs": {
+        "defiscan": {
+          "value": "Fully autonomous protocol",
+          "details": [
+            {
+              "name": "Admins",
+              "value": "2"
+            },
+            {
+              "name": "Contracts",
+              "value": "12"
+            },
+            {
+              "name": "Permissioned functions",
+              "value": "2"
+            },
+            {
+              "name": "Capital at risk",
+              "value": "$900.5M"
+            },
+            {
+              "name": "Token value at risk",
+              "value": "$179.7M"
+            },
+            {
+              "name": "Dependencies",
+              "value": "0"
+            }
+          ],
+          "more": 1,
+          "summary": "Uniswap V2 is an automated market maker (AMM) DEX that uses constant-product (x*y=k) liquidity pools for permissionless token swaps on Ethereum. All 9 protocol contracts are immutable with no upgradeability. Governance…"
+        },
+        "defiscoring": {
+          "value": "43 · red",
+          "details": [
+            {
+              "name": "Trust",
+              "value": "50"
+            },
+            {
+              "name": "Liveness",
+              "value": "75"
+            }
+          ],
+          "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security; unobserved components earn no points; score withheld below 50% coverage"
+        },
+        "defisentinel": {
+          "value": "AAA · 99/100",
+          "details": [
+            {
+              "name": "Active risk alerts",
+              "value": "1 · high 0 · medium 1 · low 0"
+            },
+            {
+              "name": "Audit status",
+              "value": "Audited"
+            },
+            {
+              "name": "Badges",
+              "value": "Audited · Verified · Blue Chip"
+            },
+            {
+              "name": "Rated",
+              "value": "2026-05-03"
+            }
+          ]
+        },
+        "ethbeat-crops": {
+          "value": "Censorship resistance: good · Open source: good · Privacy: neutral · fullyTransparent · Security: good",
+          "details": [
+            {
+              "name": "Censorship resistance",
+              "value": "good"
+            },
+            {
+              "name": "Open source",
+              "value": "good"
+            },
+            {
+              "name": "Privacy",
+              "value": "neutral · fullyTransparent"
+            },
+            {
+              "name": "Security",
+              "value": "good"
+            }
+          ]
+        },
+        "foreshock": {
+          "value": "38.5 · Moderate"
+        },
+        "philidor": {
+          "value": "8 vaults rated",
+          "details": [
+            {
+              "name": "Uniswap V2 USDC/WETH",
+              "value": "Prime 8.57"
+            },
+            {
+              "name": "Uniswap V2 WETH/USDT",
+              "value": "Prime 8.38"
+            },
+            {
+              "name": "Uniswap V2 DAI/WETH",
+              "value": "Prime 8.52"
+            },
+            {
+              "name": "Uniswap V2 WBTC/WETH",
+              "value": "Prime 8.39"
+            },
+            {
+              "name": "Uniswap V2 USDC/USDT",
+              "value": "Prime 8.53"
+            },
+            {
+              "name": "Uniswap V2 UNI/WETH",
+              "value": "Core 7.80"
+            }
+          ],
+          "more": 2,
+          "summary": "Philidor scores individual vaults rather than protocols. It rates 8 live Ethereum vault(s) of uniswap (version v2)."
+        }
+      }
+    },
+    {
+      "id": "uniswap-v3",
+      "tvl": 589766476,
+      "feeds": {
+        "credora": false,
+        "defipunkd": false,
+        "defiscan": true,
+        "defiscoring": true,
+        "defisentinel": true,
+        "ethbeat": false,
+        "ethbeat-crops": true,
+        "foreshock": true,
+        "philidor": true,
+        "pigi": true
+      },
+      "readings": {
+        "defiscoring": "negative",
+        "defisentinel": "positive",
+        "foreshock": "neutral",
+        "pigi": "positive"
+      },
+      "briefs": {
+        "defiscan": {
+          "value": "Fully autonomous protocol",
+          "details": [
+            {
+              "name": "Admins",
+              "value": "2"
+            },
+            {
+              "name": "Contracts",
+              "value": "12"
+            },
+            {
+              "name": "Permissioned functions",
+              "value": "34"
+            },
+            {
+              "name": "Capital at risk",
+              "value": "$949.7M"
+            },
+            {
+              "name": "Token value at risk",
+              "value": "$179.7M"
+            },
+            {
+              "name": "Dependencies",
+              "value": "0"
+            }
+          ],
+          "more": 1,
+          "summary": "Uniswap V3 is an automated market maker built around concentrated liquidity, where LP positions are issued as NFTs by the NonfungiblePositionManager and traded against pools deployed by the UniswapV3Factory. Governance…"
+        },
+        "defiscoring": {
+          "value": "43 · red",
+          "details": [
+            {
+              "name": "Trust",
+              "value": "50"
+            },
+            {
+              "name": "Liveness",
+              "value": "75"
+            }
+          ],
+          "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security; unobserved components earn no points; score withheld below 50% coverage"
+        },
+        "defisentinel": {
+          "value": "AAA · 99/100",
+          "details": [
+            {
+              "name": "Active risk alerts",
+              "value": "1 · high 0 · medium 1 · low 0"
+            },
+            {
+              "name": "Audit status",
+              "value": "Audited"
+            },
+            {
+              "name": "Badges",
+              "value": "Audited · Verified · Blue Chip"
+            },
+            {
+              "name": "Rated",
+              "value": "2026-05-03"
+            }
+          ]
+        },
+        "ethbeat-crops": {
+          "value": "Censorship resistance: good · Open source: good · Privacy: neutral · fullyTransparent · Security: good",
+          "details": [
+            {
+              "name": "Censorship resistance",
+              "value": "good"
+            },
+            {
+              "name": "Open source",
+              "value": "good"
+            },
+            {
+              "name": "Privacy",
+              "value": "neutral · fullyTransparent"
+            },
+            {
+              "name": "Security",
+              "value": "good"
+            }
+          ]
+        },
+        "foreshock": {
+          "value": "44 · Moderate"
+        },
+        "philidor": {
+          "value": "67 vaults rated",
+          "details": [
+            {
+              "name": "Uniswap V3 USDC/WETH 0.05%",
+              "value": "Prime 8.72"
+            },
+            {
+              "name": "Uniswap V3 USDC/WETH 0.3%",
+              "value": "Prime 8.72"
+            },
+            {
+              "name": "Uniswap V3 WETH/USDT 0.3%",
+              "value": "Prime 8.53"
+            },
+            {
+              "name": "Uniswap V3 WBTC/WETH 0.3%",
+              "value": "Prime 8.54"
+            },
+            {
+              "name": "Uniswap V3 WBTC/USDC 0.3%",
+              "value": "Prime 8.69"
+            },
+            {
+              "name": "Uniswap V3 WBTC/WETH 0.05%",
+              "value": "Prime 8.54"
+            }
+          ],
+          "more": 4,
+          "summary": "Philidor scores individual vaults rather than protocols. It rates 67 live Ethereum vault(s) of uniswap (version v3)."
+        },
+        "pigi": {
+          "value": "A 85.28/100",
+          "details": [
+            {
+              "name": "Node rating",
+              "value": "92/100"
+            },
+            {
+              "name": "Vault score, TVL-weighted",
+              "value": "75.19"
+            },
+            {
+              "name": "Weights",
+              "value": "node 0.6 · vaults 0.4"
+            }
+          ],
+          "summary": "Uniswap v3 — immutable AMM core; same factory address on every chain"
+        }
+      }
+    },
+    {
+      "id": "uniswap-v4",
+      "tvl": 571641921,
+      "feeds": {
+        "credora": false,
+        "defipunkd": true,
+        "defiscan": false,
+        "defiscoring": true,
+        "defisentinel": true,
+        "ethbeat": false,
+        "ethbeat-crops": false,
+        "foreshock": true,
+        "philidor": true,
+        "pigi": true
+      },
+      "readings": {
+        "defiscoring": "negative",
+        "defisentinel": "positive",
+        "foreshock": "neutral",
+        "pigi": "positive"
+      },
+      "briefs": {
+        "defipunkd": {
+          "value": "Control: green · Ability to exit: green · Autonomy: green · Open Access: green · Verifiability: green (all tentative)",
+          "details": [
+            {
+              "name": "Control",
+              "value": "tentative green"
+            },
+            {
+              "name": "Ability to exit",
+              "value": "tentative green"
+            },
+            {
+              "name": "Autonomy",
+              "value": "tentative green"
+            },
+            {
+              "name": "Open Access",
+              "value": "tentative green"
+            },
+            {
+              "name": "Verifiability",
+              "value": "tentative green"
+            }
+          ],
+          "summary": "Uniswap v4 is a non-custodial automated market maker where users swap tokens and provide liquidity to pools. Its singleton PoolManager holds pool state and uses flash accounting so swaps, liquidity changes, settlement…"
+        },
+        "defiscoring": {
+          "value": "43 · red",
+          "details": [
+            {
+              "name": "Trust",
+              "value": "50"
+            },
+            {
+              "name": "Liveness",
+              "value": "75"
+            }
+          ],
+          "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security; unobserved components earn no points; score withheld below 50% coverage"
+        },
+        "defisentinel": {
+          "value": "AAA · 99/100",
+          "details": [
+            {
+              "name": "Active risk alerts",
+              "value": "1 · high 0 · medium 1 · low 0"
+            },
+            {
+              "name": "Audit status",
+              "value": "Audited"
+            },
+            {
+              "name": "Badges",
+              "value": "Audited · Verified · Blue Chip"
+            },
+            {
+              "name": "Rated",
+              "value": "2026-05-03"
+            }
+          ]
+        },
+        "foreshock": {
+          "value": "41 · Moderate"
+        },
+        "philidor": {
+          "value": "39 vaults rated",
+          "details": [
+            {
+              "name": "Uniswap V4 ETH/WBTC 0.05%",
+              "value": "Core 7.90"
+            },
+            {
+              "name": "Uniswap V4 ETH/USDC 0.05%",
+              "value": "Core 7.90"
+            },
+            {
+              "name": "Uniswap V4 ETH/USDC 0.3%",
+              "value": "Core 7.90"
+            },
+            {
+              "name": "Uniswap V4 ETH/LINK 0.3%",
+              "value": "Core 7.69"
+            },
+            {
+              "name": "Uniswap V4 ETH/USDT 0.3%",
+              "value": "Core 7.89"
+            },
+            {
+              "name": "Uniswap V4 WBTC/cbBTC 0.005%",
+              "value": "Prime 8.61"
+            }
+          ],
+          "more": 4,
+          "summary": "Philidor scores individual vaults rather than protocols. It rates 39 live Ethereum vault(s) of uniswap (version v4)."
+        },
+        "pigi": {
+          "value": "B 79.76/100",
+          "details": [
+            {
+              "name": "Node rating",
+              "value": "81/100"
+            },
+            {
+              "name": "Vault score, TVL-weighted",
+              "value": "77.91"
+            },
+            {
+              "name": "Weights",
+              "value": "node 0.6 · vaults 0.4"
+            }
+          ],
+          "summary": "Uniswap v4 — the Ethereum PoolManager singleton; hookless pools only"
+        }
+      }
+    },
+    {
+      "id": "yearn",
+      "tvl": 119843859,
+      "feeds": {
+        "credora": false,
+        "defipunkd": false,
+        "defiscan": false,
+        "defiscoring": false,
+        "defisentinel": true,
+        "ethbeat": false,
+        "ethbeat-crops": false,
+        "foreshock": true,
+        "philidor": true,
+        "pigi": true
+      },
+      "readings": {
+        "defisentinel": "positive",
+        "foreshock": "neutral",
+        "pigi": "negative"
+      },
+      "briefs": {
+        "defisentinel": {
+          "value": "AA · 86/100",
+          "details": [
+            {
+              "name": "Active risk alerts",
+              "value": "6 · high 1 · medium 3 · low 2"
+            },
+            {
+              "name": "Audit status",
+              "value": "Audited"
+            },
+            {
+              "name": "Badges",
+              "value": "Audited · Blue Chip"
+            },
+            {
+              "name": "Rated",
+              "value": "2026-05-21"
+            }
+          ]
+        },
+        "foreshock": {
+          "value": "55.3 · Elevated"
+        },
+        "philidor": {
+          "value": "54 vaults rated",
+          "details": [
+            {
+              "name": "USDS-1 yVault",
+              "value": "Core 7.90"
+            },
+            {
+              "name": "USDC-1 yVault",
+              "value": "Prime 8.66"
+            },
+            {
+              "name": "Spark USDS Compounder",
+              "value": "Core 7.90"
+            },
+            {
+              "name": "USD yVault",
+              "value": "Prime 8.56"
+            },
+            {
+              "name": "Yearn BOLD",
+              "value": "Core 7.84"
+            },
+            {
+              "name": "Staked yBOLD",
+              "value": "Edge 4.90"
+            }
+          ],
+          "more": 4,
+          "summary": "Philidor scores individual vaults rather than protocols. It rates 54 live Ethereum vault(s) of yearn (every version it files)."
+        },
+        "pigi": {
+          "value": "D 51.66/100",
+          "details": [
+            {
+              "name": "Node rating",
+              "value": "47/100"
+            },
+            {
+              "name": "Vault score, TVL-weighted",
+              "value": "58.65"
+            },
+            {
+              "name": "Weights",
+              "value": "node 0.6 · vaults 0.4"
+            }
+          ],
+          "summary": "Yearn V3 — vault framework: VaultV3 allocator clones + TokenizedStrategy (all releases, all chains)"
+        }
+      }
+    },
+    {
+      "id": "zerox",
+      "tvl": null,
+      "feeds": {
+        "credora": false,
+        "defipunkd": false,
+        "defiscan": false,
+        "defiscoring": false,
+        "defisentinel": true,
+        "ethbeat": false,
+        "ethbeat-crops": false,
+        "foreshock": true,
+        "philidor": false,
+        "pigi": false
+      },
+      "readings": {
+        "defisentinel": "positive",
+        "foreshock": "neutral"
+      },
+      "briefs": {
+        "defisentinel": {
+          "value": "AA · 86/100",
+          "details": [
+            {
+              "name": "Active risk alerts",
+              "value": "7 · high 1 · medium 4 · low 2"
+            },
+            {
+              "name": "Audit status",
+              "value": "Audited"
+            },
+            {
+              "name": "Badges",
+              "value": "Audited · Verified · Immutable Core"
+            },
+            {
+              "name": "Rated",
+              "value": "2026-11-06"
+            }
+          ]
+        },
+        "foreshock": {
+          "value": "40.8 · Moderate"
+        }
+      }
+    }
+  ]
+}
