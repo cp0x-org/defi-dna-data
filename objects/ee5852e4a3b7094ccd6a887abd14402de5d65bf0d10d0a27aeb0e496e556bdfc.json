@@ -1,0 +1,276 @@
+{
+  "protocolId": "rocketpool",
+  "feeds": {
+    "credora": {
+      "status": "none",
+      "note": "Credora has no data for Rocket Pool.",
+      "since": "2026-10-15T20:22:38.297Z"
+    },
+    "defipunkd": {
+      "value": "Control: orange · Ability to exit: green · Autonomy: orange · Open Access: green · Verifiability: green",
+      "summary": "Rocket Pool lets users stake ETH and receive rETH, a transferable receipt whose ETH exchange rate incorporates validator rewards. Permissionless node operators bond ETH and RPL while pooled liquid-staker ETH supplies the remainder of validator deposits.",
+      "details": [
+        {
+          "name": "Control",
+          "value": "orange",
+          "description": "oDAO controls T1 upgrades behind 7-day delay — Assessed by 9 models — Choosing orange because the evidence shows a delayed T1 upgrade path, but the controlling actor for contract-code upgrades is the oDAO committee and this run did not verify that it satisfies the Security Council standard or that T1 upgrades are executed through broad token governance."
+        },
+        {
+          "name": "Ability to exit",
+          "value": "green",
+          "description": "Permissionless rETH burn, liquidity-gated only — Assessed by 6 models — Choosing green because the rETH burn() function in deployed bytecode has no pause guard, no role gate, and no admin signature requirement (only collateral availability and an anti-MEV per-user deposit delay); when collateral is insufficient, holders still have unconditional access via permissionless secondary markets (Uniswap V3, Balancer, CowSwap). The buffer-limit concern is a liquidity story, not a permission story, and the rubric grades the permission side here."
+        },
+        {
+          "name": "Autonomy",
+          "value": "orange",
+          "description": "oDAO committee sets rETH exchange rate — Assessed by 6 models — Choosing orange because the protocol has one material external dependency that cross-cuts every rETH holder — the oDAO balance/price oracle — and a failure of that committee can materially change expected performance (rETH price degradation, mis-priced burns) even though it cannot directly drain principal (validator deposits are on-chain ETH with the canonical Beacon Chain Deposit Contract). Saturn 1's on-chain constraints on oDAO submissions and oDAO penalty cap are a real A6 mitigation but they bound rather than eliminate the dependency, which matches the orange anchor ('failure can materially change expected performance but cannot cause loss of principal'). Impacted TVS under a successful oDAO mis-report is bounded by the sanity band — qualitatively a small fraction of the ~$900M rETH supply rather than the full TVS, but not de minimis."
+        },
+        {
+          "name": "Open Access",
+          "value": "green",
+          "description": "Permissionless contracts, independent DEX and CLI paths — Assessed by 6 models — Choosing green because (a) the on-chain rETH and deposit contracts impose no whitelist/KYC/operator-approval on entry or exit, (b) the team's own October 2025 update lists CowSwap as a launched integration distinct from the official UI, and (c) third-party AMM routing (Uniswap V3, Balancer V2) is documented and live. The frontend ToS posture on rocketpool.net could not be quoted verbatim this run, but per the rubric ToS posture on one client cannot move the grade when contracts are permissionless and an independent A3b path exists."
+        },
+        {
+          "name": "Verifiability",
+          "value": "green",
+          "description": "Verified source, public repo, multiple audits — Assessed by 8 models — Choosing green because every core deployed contract examined on-chain this run is verified on Etherscan (RocketStorage, rETH, RocketDAOProtocol, legacy RPL), the public github.com/rocket-pool/rocketpool repository contains source matching the verified Etherscan source, and the most recent in-scope work (Saturn 1, live February 2026) was reviewed by at least two recognized firms (Sigma Prime and Spearbit/Cantina) prior to mainnet deployment, with an active Immunefi bounty in place. The remaining caveats — no bytecode-diff run by this analyst, Bailsec not yet on the recognized-firm list — belong in unknowns, not the grade."
+        }
+      ],
+      "url": "https://defipunkd.com/protocol/rocket-pool",
+      "note": "DeFiPunk’d files Rocket Pool as Rocket Pool (\"rocket-pool\"). Grades cover the deployment on every chain it runs on, not Ethereum mainnet alone, and DeFiPunk’d publishes no date with them.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Tier",
+              "value": "gold · Strong AI consensus on all dimensions"
+            },
+            {
+              "name": "Category",
+              "value": "Liquid Staking"
+            },
+            {
+              "name": "Upgradeability",
+              "value": "mixed"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Links",
+          "columns": [
+            {
+              "key": "what",
+              "label": "Page",
+              "href": "url"
+            },
+            {
+              "key": "url",
+              "label": "Address"
+            }
+          ],
+          "rows": [
+            {
+              "what": "Bug bounty",
+              "url": "https://immunefi.com/bug-bounty/rocketpool/information/"
+            },
+            {
+              "what": "Governance forum",
+              "url": "https://dao.rocketpool.net"
+            },
+            {
+              "what": "Docs",
+              "url": "https://docs.rocketpool.net"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-01T20:51:22.509Z"
+    },
+    "defiscan": {
+      "status": "none",
+      "note": "DeFiScan has no data for Rocket Pool.",
+      "since": "2026-10-11T16:59:48.502Z"
+    },
+    "defiscoring": {
+      "status": "none",
+      "note": "DeFi Scoring has no data for Rocket Pool.",
+      "since": "2026-10-11T16:59:48.502Z"
+    },
+    "defisentinel": {
+      "value": "AA · 88/100",
+      "details": [
+        {
+          "name": "Active risk alerts",
+          "value": "5 · high 0 · medium 2 · low 3",
+          "description": "DeFi Sentinel’s own count of its active risk alerts for the protocol, by the severity it assigned. Its API publishes the counts only; the alert text is not public."
+        },
+        {
+          "name": "Audit status",
+          "value": "Audited"
+        },
+        {
+          "name": "Badges",
+          "value": "Audited · Verified · Bluechip"
+        },
+        {
+          "name": "Rated",
+          "value": "2026-05-21"
+        }
+      ],
+      "updatedAt": "2026-10-31",
+      "url": "https://defisentinel.org/protocols/rocket-pool",
+      "note": "DeFi Sentinel rates Rocket Pool on Ethereum. Its five field scores are on the protocol page; the API does not publish them.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Filed under",
+              "value": "Rocket Pool (rocket-pool)"
+            },
+            {
+              "name": "Covers (DefiLlama ids)",
+              "value": "rocket-pool"
+            },
+            {
+              "name": "Chains",
+              "value": "Ethereum"
+            },
+            {
+              "name": "Last updated",
+              "value": "2026-10-31"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Products (3)",
+          "note": "Each product’s risk level as DeFi Sentinel publishes it.",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Product"
+            },
+            {
+              "key": "type",
+              "label": "Type"
+            },
+            {
+              "key": "risk",
+              "label": "Risk level"
+            }
+          ],
+          "rows": [
+            {
+              "name": "rETH (Liquid Staking)",
+              "type": "Staking",
+              "risk": "Low"
+            },
+            {
+              "name": "Node Operator (Megapool)",
+              "type": "Staking",
+              "risk": "Medium"
+            },
+            {
+              "name": "RPL Staking (Saturn UARS)",
+              "type": "Staking",
+              "risk": "Medium"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-21T13:08:54.623Z"
+    },
+    "ethbeat": {
+      "value": "Minting: Permissionless · Node operators: Permissionless · Backing: Minipools · Oracle: 5 of 9 · Exit: Burn from buffer · Upgrades: Oracle DAO (5/9)",
+      "summary": "Rocket Pool is an Ethereum liquid staking protocol. Users deposit ETH and receive rETH, a token whose value tracks the protocol's pooled ETH and staking rewards. Validators are run by registered node operators who combine their own ETH bond with ETH supplied by the pool. Withdrawal credentials point to protocol contracts, so operators cannot take user principal. The core trust surface is a 5-of-9 oracle set that reports the balances used to price rETH, with each report limited to a 2% price move and one report every 1 day. The same oracle set can upgrade protocol contracts after a delay of 7 days, subject to a veto by a 2 of 3 (67%) security council Safe. On-chain redemptions cannot be paus…",
+      "details": [
+        {
+          "name": "Minting",
+          "value": "Permissionless · ungated FIFO queue · good",
+          "description": "Anyone can deposit ETH (minimum 0.01 ETH, 0.05% fee) for rETH. Deposits go to queued validators in order. The 2 of 3 (67%) security council or RPL governance can switch deposits off."
+        },
+        {
+          "name": "Node operators",
+          "value": "Permissionless · ETH bond · good",
+          "description": "Anyone can register as an operator (currently enabled). Operators bond part of each validator's ETH, which absorbs losses before holders. The protocol cannot force an operator to exit."
+        },
+        {
+          "name": "Backing",
+          "value": "Minipools · creds: minipool · good",
+          "description": "Each validator withdraws to its own Rocket Pool contract, fixed when it is funded. Returned ETH is split onchain between the operator and the pool, and the vault and token contracts cannot be upgraded."
+        },
+        {
+          "name": "Oracle",
+          "value": "5 of 9 · daily · ≤2% · warning",
+          "description": "5 of 9 oracle DAO members report the rate daily, moving it at most 2% per report. If they stop, the last rate stays in force. The security council can switch reporting off."
+        },
+        {
+          "name": "Exit",
+          "value": "Burn from buffer · instant · no pause · good",
+          "description": "Anyone can burn rETH for ETH instantly, with no queue or pause. ETH comes only from a liquid buffer (target 1% of backing); when it is empty, the burn fails. Caveat (warning): Pays only from the liquid buffer and reverts when it is empty; there is no forced validator exit."
+        },
+        {
+          "name": "Upgrades",
+          "value": "Oracle DAO (5/9) · 14d · council veto · warning",
+          "description": "Only the oracle DAO (5-of-9 majority) can change the code: 7 days before voting, then 7 days in which the 2 of 3 (67%) security council can veto. The vault and token contracts cannot be upgraded."
+        }
+      ],
+      "url": "https://ethbeat.org/defi/projects/rocketpool",
+      "note": "ETHBEAT files Rocket Pool as Rocket Pool (\"rocketpool\") on its liquid staking risk comparison. The six cells are its readings of the Ethereum mainnet protocol, each with ETHBEAT’s own sentiment; it publishes no review date with them.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "TVL",
+              "value": "$515.1M",
+              "description": "As ETHBEAT reads it."
+            },
+            {
+              "name": "Share of staked ETH",
+              "value": "0.79%",
+              "description": "As of 2026-12-20."
+            },
+            {
+              "name": "Rate-implied yield",
+              "value": "2.13%",
+              "description": "As of 2026-12-21."
+            },
+            {
+              "name": "Tokens",
+              "value": "rETH"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-21T13:08:54.623Z"
+    },
+    "ethbeat-crops": {
+      "status": "none",
+      "note": "ETHBEAT CROPS has no data for Rocket Pool.",
+      "since": "2026-12-08T05:43:15.466Z"
+    },
+    "foreshock": {
+      "url": "https://foreshock.tech/library/rocket-pool",
+      "note": "Foreshock’s export carries no reading for Rocket Pool (“rocket-pool”) this run.",
+      "status": "none",
+      "since": "2026-12-19T10:51:02.700Z"
+    },
+    "philidor": {
+      "status": "none",
+      "note": "Philidor Analytics has no data for Rocket Pool.",
+      "since": "2026-10-11T16:59:48.502Z"
+    },
+    "pigi": {
+      "status": "none",
+      "note": "pigi.finance has no data for Rocket Pool.",
+      "since": "2026-10-11T16:59:48.502Z"
+    }
+  }
+}

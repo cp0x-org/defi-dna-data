@@ -28,17 +28,17 @@
         {
           "name": "Liveness",
           "value": "75",
-          "description": "tvl_change_7d_pct: 4.15"
+          "description": "tvl_change_7d_pct: 8"
         }
       ],
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "url": "https://defiscoring.com/protocols/mellow",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
         {
           "type": "bars",
           "title": "Score and pillars",
-          "scale": "Out of 100: the score and each pillar, as DeFi Scoring publishes them",
+          "scale": "Scores out of 100",
           "max": 100,
           "items": [
             {
@@ -67,7 +67,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-20T20:36:41.039Z"
+      "since": "2026-12-21T13:08:54.623Z"
     },
     "defisentinel": {
       "value": "A · 73/100",
@@ -92,7 +92,7 @@
       ],
       "updatedAt": "2026-12-13",
       "url": "https://defisentinel.org/protocols/mellow-restaking",
-      "note": "DeFi Sentinel rates Mellow Restaking as a whole, not Mellow alone, across 7 chain(s), Ethereum among them. Its five field scores are on the protocol page; the API does not publish them.",
+      "note": "DeFi Sentinel rates Mellow Restaking across 7 chains, including Ethereum. Its five field scores are on the protocol page; the API does not publish them.",
       "blocks": [
         {
           "type": "facts",
@@ -163,7 +163,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-15T21:01:09.607Z"
+      "since": "2026-12-21T13:08:54.623Z"
     },
     "ethbeat": {
       "status": "none",
@@ -197,8 +197,8 @@
         },
         {
           "name": "Vault score, TVL-weighted",
-          "value": "23.09",
-          "description": "The mean of pigi’s latest scores of the 6 rated Ethereum vault(s) that deposit into mellow-core, weighted by their 30-day average TVL ($393.7M in all). Weight in the score: 0.4. Vaults by band: A 0, B 0, C 0, D 1, F 5."
+          "value": "23.1",
+          "description": "The mean of pigi’s latest scores of the 6 rated Ethereum vault(s) that deposit into mellow-core, weighted by their 30-day average TVL ($391.7M in all). Weight in the score: 0.4. Vaults by band: A 0, B 0, C 0, D 1, F 5."
         },
         {
           "name": "Weights",
@@ -206,14 +206,14 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: mellow-core. Vault score counts Ethereum vaults only.",
       "blocks": [
         {
           "type": "table",
           "title": "Vaults (6)",
-          "note": "Score is out of 100, as pigi publishes it; the bar only shows its length.",
+          "note": "Score out of 100",
           "columns": [
             {
               "key": "name",
@@ -251,8 +251,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 140543937,
-              "scored": "2026-12-20"
+              "tvl": 139660717,
+              "scored": "2026-12-21"
             },
             {
               "name": "Lido Earn ETH",
@@ -260,8 +260,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 138030936,
-              "scored": "2026-12-20"
+              "tvl": 137078435,
+              "scored": "2026-12-21"
             },
             {
               "name": "Lido Earn USD",
@@ -269,8 +269,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 57484100,
-              "scored": "2026-12-20"
+              "tvl": 57404084,
+              "scored": "2026-12-21"
             },
             {
               "name": "Experimental earnUSD",
@@ -278,8 +278,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 30,
-              "tvl": 53439878,
-              "scored": "2026-12-20"
+              "tvl": 53360823,
+              "scored": "2026-12-21"
             },
             {
               "name": "Conservative earnUSD",
@@ -287,8 +287,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 4143982,
-              "scored": "2026-12-20"
+              "tvl": 4144554,
+              "scored": "2026-12-21"
             },
             {
               "name": "Theoriq AlphaVault ETH",
@@ -296,7 +296,7 @@
               "protocol": "Mellow",
               "band": "D",
               "score": 43.4,
-              "tvl": 100192,
+              "tvl": 97871,
               "scored": "2026-12-14"
             }
           ]
@@ -310,7 +310,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-20T10:55:10.273Z"
+      "since": "2026-12-21T13:08:54.623Z"
     }
   }
 }

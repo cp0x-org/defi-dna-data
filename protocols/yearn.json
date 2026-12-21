@@ -44,7 +44,7 @@
       ],
       "updatedAt": "2026-10-31",
       "url": "https://defisentinel.org/protocols/yearn",
-      "note": "DeFi Sentinel rates Yearn Finance as a whole, not Yearn alone, across 7 chain(s), Ethereum among them. Its five field scores are on the protocol page; the API does not publish them.",
+      "note": "DeFi Sentinel rates Yearn Finance across 7 chains, including Ethereum. Its five field scores are on the protocol page; the API does not publish them.",
       "blocks": [
         {
           "type": "facts",
@@ -110,7 +110,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-15T21:01:09.607Z"
+      "since": "2026-12-21T13:08:54.623Z"
     },
     "ethbeat": {
       "status": "none",
@@ -135,55 +135,55 @@
         {
           "name": "USDS-1 yVault",
           "value": "Core 7.90",
-          "description": "Version v3 · TVL $18.7M · Scored 2026-12-20"
+          "description": "Version v3 · TVL $24.2M · Scored 2026-12-21"
         },
         {
           "name": "USDC-1 yVault",
           "value": "Prime 8.66",
-          "description": "Version v3 · TVL $17.4M · Scored 2026-12-20"
-        },
-        {
-          "name": "USD yVault",
-          "value": "Prime 8.56",
-          "description": "Version v3 · TVL $12.5M · Scored 2026-12-20"
+          "description": "Version v3 · TVL $17.4M · Scored 2026-12-21"
         },
         {
           "name": "Spark USDS Compounder",
           "value": "Core 7.90",
-          "description": "Version v3 · TVL $11.8M · Scored 2026-12-20"
+          "description": "Version v3 · TVL $17.2M · Scored 2026-12-21"
+        },
+        {
+          "name": "USD yVault",
+          "value": "Prime 8.56",
+          "description": "Version v3 · TVL $12.5M · Scored 2026-12-21"
         },
         {
           "name": "Yearn BOLD",
           "value": "Core 7.84",
-          "description": "Version v3 · TVL $8.9M · Scored 2026-12-20"
+          "description": "Version v3 · TVL $8.9M · Scored 2026-12-21"
         },
         {
           "name": "Staked yBOLD",
           "value": "Edge 4.90",
-          "description": "Version v3 · TVL $8.8M · Scored 2026-12-20"
-        },
-        {
-          "name": "WETH-2 yVault",
-          "value": "Prime 8.36",
-          "description": "Version v3 · TVL $7.2M · Scored 2026-12-20"
-        },
-        {
-          "name": "WETH-1 yVault",
-          "value": "Prime 8.36",
-          "description": "Version v3 · TVL $7.1M · Scored 2026-12-20"
+          "description": "Version v3 · TVL $8.9M · Scored 2026-12-21"
         },
         {
           "name": "Curve DOLA-sUSDe Factory yVault",
           "value": "Edge 4.90",
-          "description": "Version v2 · TVL $7.0M · Scored 2026-12-20"
+          "description": "Version v2 · TVL $7.0M · Scored 2026-12-21"
+        },
+        {
+          "name": "WETH-1 yVault",
+          "value": "Prime 8.36",
+          "description": "Version v3 · TVL $6.9M · Scored 2026-12-21"
+        },
+        {
+          "name": "WETH-2 yVault",
+          "value": "Prime 8.36",
+          "description": "Version v3 · TVL $6.8M · Scored 2026-12-21"
         },
         {
           "name": "DAI-1 yVault",
           "value": "Prime 8.55",
-          "description": "Version v3 · TVL $5.5M · Scored 2026-12-20"
+          "description": "Version v3 · TVL $5.5M · Scored 2026-12-21"
         }
       ],
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "url": "https://analytics.philidor.io/protocols/yearn",
       "note": "Counted: 55 of the 55 live vault(s) Philidor lists for yearn under every version it files, with 1 shut-down vault(s) left out. No vault stands in for the protocol and nothing is averaged — Philidor publishes no protocol-level score.",
       "blocks": [
@@ -219,7 +219,7 @@
         {
           "type": "table",
           "title": "Vaults (55)",
-          "note": "Score is out of 10, as Philidor publishes it; the bar only shows its length.",
+          "note": "Score out of 10",
           "columns": [
             {
               "key": "name",
@@ -262,8 +262,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 18679270,
-              "scored": "2026-12-20"
+              "tvl": 24220217,
+              "scored": "2026-12-21"
             },
             {
               "name": "USDC-1 yVault",
@@ -272,18 +272,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.66,
-              "tvl": 17422432,
-              "scored": "2026-12-20"
-            },
-            {
-              "name": "USD yVault",
-              "url": "https://analytics.philidor.io/vault/ethereum/0x696d02db93291651ed510704c9b286841d506987",
-              "version": "v3",
-              "curator": null,
-              "tier": "Prime",
-              "score": 8.56,
-              "tvl": 12513919,
-              "scored": "2026-12-20"
+              "tvl": 17410737,
+              "scored": "2026-12-21"
             },
             {
               "name": "Spark USDS Compounder",
@@ -292,8 +282,18 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 11763923,
-              "scored": "2026-12-20"
+              "tvl": 17168274,
+              "scored": "2026-12-21"
+            },
+            {
+              "name": "USD yVault",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x696d02db93291651ed510704c9b286841d506987",
+              "version": "v3",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.56,
+              "tvl": 12501290,
+              "scored": "2026-12-21"
             },
             {
               "name": "Yearn BOLD",
@@ -302,8 +302,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.84,
-              "tvl": 8856395,
-              "scored": "2026-12-20"
+              "tvl": 8938200,
+              "scored": "2026-12-21"
             },
             {
               "name": "Staked yBOLD",
@@ -312,28 +312,8 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 8781023,
-              "scored": "2026-12-20"
-            },
-            {
-              "name": "WETH-2 yVault",
-              "url": "https://analytics.philidor.io/vault/ethereum/0xac37729b76db6438ce62042ae1270ee574ca7571",
-              "version": "v3",
-              "curator": null,
-              "tier": "Prime",
-              "score": 8.36,
-              "tvl": 7237848,
-              "scored": "2026-12-20"
-            },
-            {
-              "name": "WETH-1 yVault",
-              "url": "https://analytics.philidor.io/vault/ethereum/0xc56413869c6cdf96496f2b1ef801fedbdfa7ddb0",
-              "version": "v3",
-              "curator": null,
-              "tier": "Prime",
-              "score": 8.36,
-              "tvl": 7133525,
-              "scored": "2026-12-20"
+              "tvl": 8869509,
+              "scored": "2026-12-21"
             },
             {
               "name": "Curve DOLA-sUSDe Factory yVault",
@@ -342,8 +322,28 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 7022969,
-              "scored": "2026-12-20"
+              "tvl": 7003548,
+              "scored": "2026-12-21"
+            },
+            {
+              "name": "WETH-1 yVault",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xc56413869c6cdf96496f2b1ef801fedbdfa7ddb0",
+              "version": "v3",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.36,
+              "tvl": 6863339,
+              "scored": "2026-12-21"
+            },
+            {
+              "name": "WETH-2 yVault",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xac37729b76db6438ce62042ae1270ee574ca7571",
+              "version": "v3",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.36,
+              "tvl": 6835135,
+              "scored": "2026-12-21"
             },
             {
               "name": "DAI-1 yVault",
@@ -352,8 +352,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.55,
-              "tvl": 5495783,
-              "scored": "2026-12-20"
+              "tvl": 5500008,
+              "scored": "2026-12-21"
             },
             {
               "name": "USDT-1 yVault",
@@ -362,8 +362,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.28,
-              "tvl": 5328207,
-              "scored": "2026-12-20"
+              "tvl": 5329757,
+              "scored": "2026-12-21"
             },
             {
               "name": "WETH yVault",
@@ -373,7 +373,7 @@
               "tier": "Prime",
               "score": 8.42,
               "tvl": 4488343,
-              "scored": "2026-12-20"
+              "scored": "2026-12-21"
             },
             {
               "name": "USDC yVault",
@@ -383,7 +383,7 @@
               "tier": "Prime",
               "score": 8.92,
               "tvl": 4423330,
-              "scored": "2026-12-20"
+              "scored": "2026-12-21"
             },
             {
               "name": "USDT yVault",
@@ -393,7 +393,7 @@
               "tier": "Prime",
               "score": 8.54,
               "tvl": 4408315,
-              "scored": "2026-12-20"
+              "scored": "2026-12-21"
             },
             {
               "name": "USDT yVault",
@@ -403,7 +403,7 @@
               "tier": "Prime",
               "score": 8.54,
               "tvl": 4341058,
-              "scored": "2026-12-20"
+              "scored": "2026-12-21"
             },
             {
               "name": "Locked yvUSD",
@@ -412,8 +412,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.72,
-              "tvl": 4274722,
-              "scored": "2026-12-20"
+              "tvl": 4275017,
+              "scored": "2026-12-21"
             },
             {
               "name": "Yearn yETH Recovery Vault",
@@ -423,7 +423,7 @@
               "tier": "Prime",
               "score": 8.36,
               "tvl": 3522379,
-              "scored": "2026-12-20"
+              "scored": "2026-12-21"
             },
             {
               "name": "yCRV yVault",
@@ -432,8 +432,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 3237530,
-              "scored": "2026-12-20"
+              "tvl": 3176606,
+              "scored": "2026-12-21"
             },
             {
               "name": "Curve stETH Factory yVault",
@@ -442,8 +442,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 2939852,
-              "scored": "2026-12-20"
+              "tvl": 2827344,
+              "scored": "2026-12-21"
             },
             {
               "name": "DAI yVault",
@@ -453,7 +453,7 @@
               "tier": "Prime",
               "score": 8.81,
               "tvl": 2638411,
-              "scored": "2026-12-20"
+              "scored": "2026-12-21"
             },
             {
               "name": "Morpho Steakhouse USDC Compounder",
@@ -462,18 +462,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.86,
-              "tvl": 2311036,
-              "scored": "2026-12-20"
-            },
-            {
-              "name": "WBTC-1 yVault",
-              "url": "https://analytics.philidor.io/vault/ethereum/0x751f0cc6115410a3ee9ec92d08f46ff6da98b708",
-              "version": "v3",
-              "curator": null,
-              "tier": "Prime",
-              "score": 8.49,
-              "tvl": 2225491,
-              "scored": "2026-12-20"
+              "tvl": 2311105,
+              "scored": "2026-12-21"
             },
             {
               "name": "WBTC yVault",
@@ -483,7 +473,17 @@
               "tier": "Prime",
               "score": 8.55,
               "tvl": 2217027,
-              "scored": "2026-12-20"
+              "scored": "2026-12-21"
+            },
+            {
+              "name": "WBTC-1 yVault",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x751f0cc6115410a3ee9ec92d08f46ff6da98b708",
+              "version": "v3",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.49,
+              "tvl": 2137325,
+              "scored": "2026-12-21"
             },
             {
               "name": "Curve stETH Pool yVault",
@@ -493,7 +493,7 @@
               "tier": "Core",
               "score": 7.9,
               "tvl": 1804277,
-              "scored": "2026-12-20"
+              "scored": "2026-12-21"
             },
             {
               "name": "Morpho Yearn OG USDC Compounder",
@@ -502,8 +502,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.86,
-              "tvl": 1633600,
-              "scored": "2026-12-20"
+              "tvl": 1633649,
+              "scored": "2026-12-21"
             },
             {
               "name": "Curve reUSD-sDOLA Factory yVault",
@@ -512,8 +512,8 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 1552631,
-              "scored": "2026-12-20"
+              "tvl": 1549164,
+              "scored": "2026-12-21"
             },
             {
               "name": "USDC yVault",
@@ -523,7 +523,7 @@
               "tier": "Prime",
               "score": 8.92,
               "tvl": 1464349,
-              "scored": "2026-12-20"
+              "scored": "2026-12-21"
             },
             {
               "name": "crvUSD-2 yVault",
@@ -532,18 +532,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 1393740,
-              "scored": "2026-12-20"
-            },
-            {
-              "name": "Curve reUSD-scrvUSD Factory yVault",
-              "url": "https://analytics.philidor.io/vault/ethereum/0xf165a634296800812b8b0607a75deddcd4d3cc88",
-              "version": "v2",
-              "curator": null,
-              "tier": "Edge",
-              "score": 4.9,
-              "tvl": 1252736,
-              "scored": "2026-12-20"
+              "tvl": 1392848,
+              "scored": "2026-12-21"
             },
             {
               "name": "Curve LUSD Factory yVault",
@@ -552,8 +542,8 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 1252337,
-              "scored": "2026-12-20"
+              "tvl": 1254726,
+              "scored": "2026-12-21"
             },
             {
               "name": "Curve LUSD Pool yVault",
@@ -563,7 +553,17 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 1251726,
-              "scored": "2026-12-20"
+              "scored": "2026-12-21"
+            },
+            {
+              "name": "Curve reUSD-scrvUSD Factory yVault",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xf165a634296800812b8b0607a75deddcd4d3cc88",
+              "version": "v2",
+              "curator": null,
+              "tier": "Edge",
+              "score": 4.9,
+              "tvl": 1251047,
+              "scored": "2026-12-21"
             },
             {
               "name": "Flex USDC yVault",
@@ -572,8 +572,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.66,
-              "tvl": 1125281,
-              "scored": "2026-12-20"
+              "tvl": 1125314,
+              "scored": "2026-12-21"
             },
             {
               "name": "DAI yVault",
@@ -583,7 +583,7 @@
               "tier": "Prime",
               "score": 8.81,
               "tvl": 902738,
-              "scored": "2026-12-20"
+              "scored": "2026-12-21"
             },
             {
               "name": "Curve msETH Factory yVault",
@@ -592,8 +592,8 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 896443,
-              "scored": "2026-12-20"
+              "tvl": 871810,
+              "scored": "2026-12-21"
             },
             {
               "name": "Curve Iron Bank Pool yVault",
@@ -603,7 +603,7 @@
               "tier": "Edge",
               "score": 4.9,
               "tvl": 555214,
-              "scored": "2026-12-20"
+              "scored": "2026-12-21"
             },
             {
               "name": "LP Yearn CRV Vault v2",
@@ -612,8 +612,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.58,
-              "tvl": 530147,
-              "scored": "2026-12-20"
+              "tvl": 519254,
+              "scored": "2026-12-21"
             },
             {
               "name": "Flex InfiniFi USDC yVault",
@@ -622,8 +622,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.86,
-              "tvl": 500112,
-              "scored": "2026-12-20"
+              "tvl": 500505,
+              "scored": "2026-12-21"
             },
             {
               "name": "Flex WETH yVault",
@@ -632,8 +632,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.56,
-              "tvl": 482175,
-              "scored": "2026-12-20"
+              "tvl": 463773,
+              "scored": "2026-12-21"
             },
             {
               "name": "Curve TriCryptoUSDC Factory yVault",
@@ -642,8 +642,8 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 323306,
-              "scored": "2026-12-20"
+              "tvl": 314862,
+              "scored": "2026-12-21"
             },
             {
               "name": "WETH yVault",
@@ -653,7 +653,7 @@
               "tier": "Prime",
               "score": 8.62,
               "tvl": 313437,
-              "scored": "2026-12-20"
+              "scored": "2026-12-21"
             },
             {
               "name": "Curve DUSD-frxUSD Factory yVault",
@@ -662,8 +662,8 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 286432,
-              "scored": "2026-12-20"
+              "tvl": 286449,
+              "scored": "2026-12-21"
             },
             {
               "name": "USDC-2 yVault",
@@ -672,18 +672,8 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.75,
-              "tvl": 218157,
-              "scored": "2026-12-20"
-            },
-            {
-              "name": "Curve msUSD-frxUSD Factory yVault",
-              "url": "https://analytics.philidor.io/vault/ethereum/0xe0287ca62fe23f4ffab827d5448d68afe6dd9fd7",
-              "version": "v2",
-              "curator": null,
-              "tier": "Edge",
-              "score": 4.9,
-              "tvl": 215851,
-              "scored": "2026-12-20"
+              "tvl": 218533,
+              "scored": "2026-12-21"
             },
             {
               "name": "DAI-2 yVault",
@@ -693,7 +683,17 @@
               "tier": "Prime",
               "score": 8.75,
               "tvl": 215100,
-              "scored": "2026-12-20"
+              "scored": "2026-12-21"
+            },
+            {
+              "name": "Curve msUSD-frxUSD Factory yVault",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xe0287ca62fe23f4ffab827d5448d68afe6dd9fd7",
+              "version": "v2",
+              "curator": null,
+              "tier": "Edge",
+              "score": 4.9,
+              "tvl": 214526,
+              "scored": "2026-12-21"
             },
             {
               "name": "YFI yVault",
@@ -702,8 +702,8 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 213342,
-              "scored": "2026-12-20"
+              "tvl": 204311,
+              "scored": "2026-12-21"
             },
             {
               "name": "Curve iREET-pmUSD Factory yVault",
@@ -712,8 +712,8 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 187016,
-              "scored": "2026-12-20"
+              "tvl": 181156,
+              "scored": "2026-12-21"
             },
             {
               "name": "Curve 3Crypto Factory yVault",
@@ -722,8 +722,8 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 183871,
-              "scored": "2026-12-20"
+              "tvl": 178994,
+              "scored": "2026-12-21"
             },
             {
               "name": "yYB yVault",
@@ -732,8 +732,8 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 182863,
-              "scored": "2026-12-20"
+              "tvl": 177834,
+              "scored": "2026-12-21"
             },
             {
               "name": "Curve YFI-ETH Pool yVault",
@@ -742,8 +742,8 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 151221,
-              "scored": "2026-12-20"
+              "tvl": 145490,
+              "scored": "2026-12-21"
             },
             {
               "name": "Curve BOLD-USDC Factory yVault",
@@ -752,8 +752,8 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 130561,
-              "scored": "2026-12-20"
+              "tvl": 130513,
+              "scored": "2026-12-21"
             },
             {
               "name": "Curve 3Crypto Pool yVault",
@@ -763,7 +763,7 @@
               "tier": "Core",
               "score": 7.83,
               "tvl": 126561,
-              "scored": "2026-12-20"
+              "scored": "2026-12-21"
             },
             {
               "name": "SWAN yVault",
@@ -772,28 +772,8 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 120732,
-              "scored": "2026-12-20"
-            },
-            {
-              "name": "Curve CVX-ETH Factory yVault",
-              "url": "https://analytics.philidor.io/vault/ethereum/0x75a291f0232add37d72dd1dcff55b715755ecdee",
-              "version": "v2",
-              "curator": null,
-              "tier": "Core",
-              "score": 7.83,
-              "tvl": 107179,
-              "scored": "2026-12-20"
-            },
-            {
-              "name": "Curve GEAR-ETH Factory yVault",
-              "url": "https://analytics.philidor.io/vault/ethereum/0x04c8bfe2eb09a1e2e9fa97a2fd970e06d87b43de",
-              "version": "v2",
-              "curator": null,
-              "tier": "Edge",
-              "score": 4.9,
-              "tvl": 105386,
-              "scored": "2026-12-20"
+              "tvl": 120377,
+              "scored": "2026-12-21"
             },
             {
               "name": "Curve USDT-crvUSD Factory yVault",
@@ -802,17 +782,37 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 105262,
-              "scored": "2026-12-20"
+              "tvl": 105211,
+              "scored": "2026-12-21"
+            },
+            {
+              "name": "Curve CVX-ETH Factory yVault",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x75a291f0232add37d72dd1dcff55b715755ecdee",
+              "version": "v2",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.83,
+              "tvl": 103337,
+              "scored": "2026-12-21"
+            },
+            {
+              "name": "Curve GEAR-ETH Factory yVault",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x04c8bfe2eb09a1e2e9fa97a2fd970e06d87b43de",
+              "version": "v2",
+              "curator": null,
+              "tier": "Edge",
+              "score": 4.9,
+              "tvl": 100709,
+              "scored": "2026-12-21"
             }
           ]
         }
       ],
       "status": "ok",
-      "since": "2026-12-20T20:36:41.039Z"
+      "since": "2026-12-21T13:08:54.623Z"
     },
     "pigi": {
-      "value": "D 51.61/100",
+      "value": "D 51.66/100",
       "summary": "Yearn V3 — vault framework: VaultV3 allocator clones + TokenizedStrategy (all releases, all chains)",
       "details": [
         {
@@ -822,8 +822,8 @@
         },
         {
           "name": "Vault score, TVL-weighted",
-          "value": "58.53",
-          "description": "The mean of pigi’s latest scores of the 5 rated Ethereum vault(s) that deposit into yearn-v3, weighted by their 30-day average TVL ($46.8M in all). Weight in the score: 0.4. Vaults by band: A 0, B 0, C 3, D 0, F 2."
+          "value": "58.65",
+          "description": "The mean of pigi’s latest scores of the 5 rated Ethereum vault(s) that deposit into yearn-v3, weighted by their 30-day average TVL ($46.5M in all). Weight in the score: 0.4. Vaults by band: A 0, B 0, C 3, D 0, F 2."
         },
         {
           "name": "Weights",
@@ -831,14 +831,14 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: yearn-v3. Vault score counts Ethereum vaults only.",
       "blocks": [
         {
           "type": "table",
           "title": "Vaults (5)",
-          "note": "Score is out of 100, as pigi publishes it; the bar only shows its length.",
+          "note": "Score out of 100",
           "columns": [
             {
               "key": "name",
@@ -876,8 +876,8 @@
               "protocol": "Yearn v3",
               "band": "C",
               "score": 62,
-              "tvl": 19539212,
-              "scored": "2026-12-20"
+              "tvl": 19432052,
+              "scored": "2026-12-21"
             },
             {
               "name": "Yearn v3 yvUSDC-1",
@@ -885,8 +885,8 @@
               "protocol": "Yearn v3",
               "band": "C",
               "score": 62,
-              "tvl": 17798737,
-              "scored": "2026-12-20"
+              "tvl": 17773046,
+              "scored": "2026-12-21"
             },
             {
               "name": "Yearn v3 yvUSDT-1",
@@ -894,8 +894,8 @@
               "protocol": "Yearn v3",
               "band": "C",
               "score": 62,
-              "tvl": 5336289,
-              "scored": "2026-12-20"
+              "tvl": 5336159,
+              "scored": "2026-12-21"
             },
             {
               "name": "Yearn v3 ysUSDC (0x0741)",
@@ -903,8 +903,8 @@
               "protocol": "Yearn v3",
               "band": "F",
               "score": 17,
-              "tvl": 2311828,
-              "scored": "2026-12-20"
+              "tvl": 2308661,
+              "scored": "2026-12-21"
             },
             {
               "name": "Yearn v3 ysUSDC (0x0e29)",
@@ -912,8 +912,8 @@
               "protocol": "Yearn v3",
               "band": "F",
               "score": 30,
-              "tvl": 1817341,
-              "scored": "2026-12-20"
+              "tvl": 1624326,
+              "scored": "2026-12-21"
             }
           ]
         },
@@ -926,7 +926,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-20T10:55:10.273Z"
+      "since": "2026-12-21T13:08:54.623Z"
     }
   }
 }

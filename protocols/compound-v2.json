@@ -17,7 +17,7 @@
       "since": "2026-10-11T16:59:48.502Z"
     },
     "defiscoring": {
-      "value": "39 · red",
+      "value": "40 · red",
       "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security; unobserved components earn no points; score withheld below 50% coverage",
       "details": [
         {
@@ -27,24 +27,24 @@
         },
         {
           "name": "Liveness",
-          "value": "63",
-          "description": "tvl_change_7d_pct: -4.74"
+          "value": "67",
+          "description": "tvl_change_7d_pct: -3.16"
         }
       ],
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "url": "https://defiscoring.com/protocols/compound-v2",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
         {
           "type": "bars",
           "title": "Score and pillars",
-          "scale": "Out of 100: the score and each pillar, as DeFi Scoring publishes them",
+          "scale": "Scores out of 100",
           "max": 100,
           "items": [
             {
               "label": "Score",
-              "value": 39,
-              "display": "39 · red"
+              "value": 40,
+              "display": "40 · red"
             },
             {
               "label": "Trust",
@@ -53,8 +53,8 @@
             },
             {
               "label": "Liveness",
-              "value": 63,
-              "display": "63"
+              "value": 67,
+              "display": "67"
             }
           ]
         },
@@ -67,7 +67,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-20T20:36:41.039Z"
+      "since": "2026-12-21T13:08:54.623Z"
     },
     "defisentinel": {
       "value": "AAA · 94/100",
@@ -92,7 +92,7 @@
       ],
       "updatedAt": "2026-09-16",
       "url": "https://defisentinel.org/protocols/compound",
-      "note": "DeFi Sentinel rates Compound Finance as a whole, not Compound v2 alone, across 7 chain(s), Ethereum among them. Its five field scores are on the protocol page; the API does not publish them.",
+      "note": "DeFi Sentinel rates Compound Finance across 7 chains, including Ethereum. The rating is not specific to Compound v2. Its five field scores are on the protocol page; the API does not publish them.",
       "blocks": [
         {
           "type": "facts",
@@ -148,7 +148,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-15T21:01:09.607Z"
+      "since": "2026-12-21T13:08:54.623Z"
     },
     "ethbeat": {
       "status": "none",

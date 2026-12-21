@@ -1,0 +1,213 @@
+{
+  "protocolId": "pendle",
+  "feeds": {
+    "credora": {
+      "status": "none",
+      "note": "Credora has no data for Pendle.",
+      "since": "2026-10-15T20:22:38.297Z"
+    },
+    "defipunkd": {
+      "value": "Control: orange · Ability to exit: orange · Autonomy: orange · Open Access: green · Verifiability: green (2 tentative)",
+      "summary": "Pendle V2 splits yield-bearing assets into PT/YT via SY wrappers and trades them on a time-decay AMM. The Router V3 and PendleMarketV3 contracts are immutable; SY adapters and several factories are upgradable via a TransparentUpgradeableProxy ProxyAdmin owned by a 3-of-5 Safe with no timelock. Boros is a separate, smaller IRS module on Arbitrum with its own permissioned admin/risk surface.",
+      "details": [
+        {
+          "name": "Control",
+          "value": "orange",
+          "description": "3-of-5 multisig controls upgrades, no timelock — Assessed by 3 models — Choosing orange because the green steel-man only holds for the immutable parts of the address surface — the upgradable surface (V2 ProxyAdmin reaching SY/factory implementations, MarketFactoryV3.setTreasuryAndFeeReserve at maxReserveFeePercent=100) puts T1 and T2 on the uncontested fast path of a 3-of-5 multisig with zero timelock, which exceeds both the orange-vs-green threshold (T2 reachable with delay <7 days) and the T1-with-Security-Council-7-day path that would otherwise allow green; the multisig is, however, larger than the red 2-of-3 / single-EOA threshold, so red does not fit either."
+        },
+        {
+          "name": "Ability to exit",
+          "value": "tentative orange (3/3 models submitted)",
+          "description": "Exit-like functions and direct access paths are visible, but pause guards, role holders, queue caps, and claim-finalized semantics were not reconstructed. — Exit-like functions and direct access paths are visible, but pause guards, role holders, queue caps, and claim-finalized semantics were not reconstructed."
+        },
+        {
+          "name": "Autonomy",
+          "value": "tentative orange",
+          "description": "Boros oracle/bot risk; V2 per-market isolated — Assessed by 6 models — Choosing orange because Module V2 holds about $1.602b, approximately 99.3% of Pendle+Boros TVS (grade: orange due per-market external yield-asset dependencies), while Module Boros holds about $10.98m, approximately 0.7% (grade: red/unknown due off-chain oracle and margin/liquidation coupling without verified fallback); weighted overall is orange because the worst dependency is real but currently small relative to total TVS."
+        },
+        {
+          "name": "Open Access",
+          "value": "green",
+          "description": "Permissionless contracts, no KYC, multi-path access — Assessed by 3 models — Choosing green because the operative grade inputs are contract admission and independent reachability: official docs/Terms/SDK evidence show direct non-UI access, and no contract-level whitelist/KYC/operator admission gate was found in the representative fetched surfaces; ToS/sanctions restrictions are reported as context."
+        },
+        {
+          "name": "Verifiability",
+          "value": "green",
+          "description": "Verified source + multiple top-firm audits — Assessed by 4 models — Choosing green because the conditions for green (verified bytecode on the user-facing core, a public source repo, and ≥1 recognized-firm audit covering currently-deployed contracts) all hold and the orange steel-man reduces to uneven verification across peripheral contracts and a per-component diff that was not run this round — neither downgrades the verifiability posture for the deployed core."
+        }
+      ],
+      "url": "https://defipunkd.com/protocol/pendle",
+      "note": "DeFiPunk’d files Pendle as Pendle (\"pendle\"). Grades cover the deployment on every chain it runs on, not Ethereum mainnet alone, and DeFiPunk’d publishes no date with them.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Tier",
+              "value": "bronze · AI consensus on at least one dimension"
+            },
+            {
+              "name": "Upgradeability",
+              "value": "mixed"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Links",
+          "columns": [
+            {
+              "key": "what",
+              "label": "Page",
+              "href": "url"
+            },
+            {
+              "key": "url",
+              "label": "Address"
+            }
+          ],
+          "rows": [
+            {
+              "what": "Bug bounty",
+              "url": "https://immunefi.com/bug-bounty/pendle/information/"
+            },
+            {
+              "what": "Docs",
+              "url": "https://docs.pendle.finance/"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-01T20:51:22.509Z"
+    },
+    "defiscan": {
+      "status": "none",
+      "note": "DeFiScan has no data for Pendle.",
+      "since": "2026-10-11T16:59:48.502Z"
+    },
+    "defiscoring": {
+      "url": "https://defiscoring.com/protocols/pendle",
+      "note": "DeFi Scoring publishes no score for Pendle.",
+      "status": "none",
+      "since": "2026-12-14T22:51:12.614Z"
+    },
+    "defisentinel": {
+      "value": "AAA · 94/100",
+      "details": [
+        {
+          "name": "Active risk alerts",
+          "value": "2 · high 0 · medium 2 · low 0",
+          "description": "DeFi Sentinel’s own count of its active risk alerts for the protocol, by the severity it assigned. Its API publishes the counts only; the alert text is not public."
+        },
+        {
+          "name": "Audit status",
+          "value": "Audited"
+        },
+        {
+          "name": "Badges",
+          "value": "Audited · Blue Chip"
+        },
+        {
+          "name": "Rated",
+          "value": "2026-04-28"
+        }
+      ],
+      "updatedAt": "2026-12-13",
+      "url": "https://defisentinel.org/protocols/pendle",
+      "note": "DeFi Sentinel rates Pendle Finance across 10 chains, including Ethereum. Its five field scores are on the protocol page; the API does not publish them.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Filed under",
+              "value": "Pendle Finance (pendle)"
+            },
+            {
+              "name": "Covers (DefiLlama ids)",
+              "value": "pendle-v2"
+            },
+            {
+              "name": "Chains",
+              "value": "Ethereum, Arbitrum, BSC, Base, Optimism, Sonic, Mantle, Berachain, Avalanche, Hyperliquid"
+            },
+            {
+              "name": "Last updated",
+              "value": "2026-12-13"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Products (4)",
+          "note": "Each product’s risk level as DeFi Sentinel publishes it.",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Product"
+            },
+            {
+              "key": "type",
+              "label": "Type"
+            },
+            {
+              "key": "risk",
+              "label": "Risk level"
+            }
+          ],
+          "rows": [
+            {
+              "name": "PT (Principal Token)",
+              "type": "Fixed Yield",
+              "risk": "Low"
+            },
+            {
+              "name": "YT (Yield Token)",
+              "type": "Long Yield",
+              "risk": "High"
+            },
+            {
+              "name": "LP (Liquidity Provision)",
+              "type": "LP",
+              "risk": "Medium"
+            },
+            {
+              "name": "sPENDLE",
+              "type": "Staking",
+              "risk": "Medium"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-21T13:08:54.623Z"
+    },
+    "ethbeat": {
+      "status": "none",
+      "note": "ETHBEAT has no data for Pendle.",
+      "since": "2026-12-06T23:26:05.998Z"
+    },
+    "ethbeat-crops": {
+      "status": "none",
+      "note": "ETHBEAT CROPS has no data for Pendle.",
+      "since": "2026-12-08T05:43:15.466Z"
+    },
+    "foreshock": {
+      "url": "https://foreshock.tech/library/pendle-v2",
+      "note": "Foreshock’s export carries no reading for Pendle (“pendle-v2”) this run.",
+      "status": "none",
+      "since": "2026-12-19T10:51:02.700Z"
+    },
+    "philidor": {
+      "status": "none",
+      "note": "Philidor Analytics has no data for Pendle.",
+      "since": "2026-10-11T16:59:48.502Z"
+    },
+    "pigi": {
+      "status": "none",
+      "note": "pigi.finance has no data for Pendle.",
+      "since": "2026-10-11T16:59:48.502Z"
+    }
+  }
+}

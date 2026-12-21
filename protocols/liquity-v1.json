@@ -338,17 +338,17 @@
         {
           "name": "Liveness",
           "value": "75",
-          "description": "tvl_change_7d_pct: 3.3"
+          "description": "tvl_change_7d_pct: 4.72"
         }
       ],
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "url": "https://defiscoring.com/protocols/liquity-v1",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
         {
           "type": "bars",
           "title": "Score and pillars",
-          "scale": "Out of 100: the score and each pillar, as DeFi Scoring publishes them",
+          "scale": "Scores out of 100",
           "max": 100,
           "items": [
             {
@@ -377,7 +377,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-20T20:36:41.039Z"
+      "since": "2026-12-21T13:08:54.623Z"
     },
     "defisentinel": {
       "value": "AAA · 95/100",
@@ -402,7 +402,7 @@
       ],
       "updatedAt": "2026-10-20",
       "url": "https://defisentinel.org/protocols/liquity",
-      "note": "DeFi Sentinel rates Liquity as a whole, not Liquity v1 alone, across 1 chain(s), Ethereum among them. Its five field scores are on the protocol page; the API does not publish them.",
+      "note": "DeFi Sentinel rates Liquity on Ethereum. The rating is not specific to Liquity v1. Its five field scores are on the protocol page; the API does not publish them.",
       "blocks": [
         {
           "type": "facts",
@@ -468,7 +468,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-15T21:01:09.607Z"
+      "since": "2026-12-21T13:08:54.623Z"
     },
     "ethbeat": {
       "status": "none",
@@ -511,14 +511,14 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: liquity-v1-protocol. Vault score counts Ethereum vaults only.",
       "blocks": [
         {
           "type": "table",
           "title": "Vaults (1)",
-          "note": "Score is out of 100, as pigi publishes it; the bar only shows its length.",
+          "note": "Score out of 100",
           "columns": [
             {
               "key": "name",
@@ -556,8 +556,8 @@
               "protocol": "Liquity v1",
               "band": "B",
               "score": 80.4,
-              "tvl": 5889310,
-              "scored": "2026-12-20"
+              "tvl": 5879121,
+              "scored": "2026-12-21"
             }
           ]
         },
@@ -570,7 +570,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-20T10:55:10.273Z"
+      "since": "2026-12-21T13:08:54.623Z"
     }
   }
 }
