@@ -1,0 +1,167 @@
+{
+  "protocolId": "zerox",
+  "feeds": {
+    "credora": {
+      "status": "none",
+      "note": "Credora has no data for 0x / Matcha.",
+      "since": "2026-10-15T20:22:38.297Z"
+    },
+    "defipunkd": {
+      "status": "none",
+      "note": "DeFiPunk’d has no data for 0x / Matcha.",
+      "since": "2026-10-17T20:20:41.256Z"
+    },
+    "defiscan": {
+      "status": "none",
+      "note": "DeFiScan has no data for 0x / Matcha.",
+      "since": "2026-10-11T16:59:48.502Z"
+    },
+    "defiscoring": {
+      "status": "none",
+      "note": "DeFi Scoring has no data for 0x / Matcha.",
+      "since": "2026-10-11T16:59:48.502Z"
+    },
+    "defisentinel": {
+      "value": "AA · 86/100",
+      "details": [
+        {
+          "name": "Active risk alerts",
+          "value": "7 · high 1 · medium 4 · low 2",
+          "description": "DeFi Sentinel’s own count of its active risk alerts for the protocol, by the severity it assigned. Its API publishes the counts only; the alert text is not public."
+        },
+        {
+          "name": "Audit status",
+          "value": "Audited"
+        },
+        {
+          "name": "Badges",
+          "value": "Audited · Verified · Immutable Core"
+        },
+        {
+          "name": "Rated",
+          "value": "2026-11-06"
+        }
+      ],
+      "updatedAt": "2026-11-06",
+      "url": "https://defisentinel.org/protocols/0x-protocol",
+      "note": "DeFi Sentinel rates 0x Protocol across 20 chains, including Ethereum. Its five field scores are on the protocol page; the API does not publish them.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Filed under",
+              "value": "0x Protocol (0x-protocol)"
+            },
+            {
+              "name": "Covers (DefiLlama ids)",
+              "value": "0x, 0x-aggregator, 0x-bridge-aggregator, matcha"
+            },
+            {
+              "name": "Chains",
+              "value": "Ethereum, Arbitrum, Avalanche, Base, BSC, Linea, Monad, Optimism, Plasma, Polygon, Ink, Unichain, World Chain, Hyperliquid, Abstract, Tempo, Robinhood Chain, Arc, Elysium, Solana"
+            },
+            {
+              "name": "Last updated",
+              "value": "2026-11-06"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Products (4)",
+          "note": "Each product’s risk level as DeFi Sentinel publishes it.",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Product"
+            },
+            {
+              "key": "type",
+              "label": "Type"
+            },
+            {
+              "key": "risk",
+              "label": "Risk level"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Swap API",
+              "type": "Trading",
+              "risk": "Low"
+            },
+            {
+              "name": "Matcha and Matcha Meta",
+              "type": "Trading",
+              "risk": "Low"
+            },
+            {
+              "name": "Gasless API",
+              "type": "Trading",
+              "risk": "Low"
+            },
+            {
+              "name": "Cross-Chain API",
+              "type": "Bridge Aggregation",
+              "risk": "Medium"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-21T13:08:54.623Z"
+    },
+    "ethbeat": {
+      "status": "none",
+      "note": "ETHBEAT has no data for 0x / Matcha.",
+      "since": "2026-12-06T23:26:05.998Z"
+    },
+    "ethbeat-crops": {
+      "status": "none",
+      "note": "ETHBEAT CROPS has no data for 0x / Matcha.",
+      "since": "2026-12-08T05:43:15.466Z"
+    },
+    "foreshock": {
+      "value": "40.8 · Moderate",
+      "updatedAt": "2026-12-15",
+      "url": "https://foreshock.tech/library/0x?src=defidna&utm_source=defidna",
+      "note": "Foreshock files 0x / Matcha as “0x” and scores the protocol as a whole, not one deployment. In Foreshock’s words, each reading “is fixed at the date beside it”.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Band",
+              "value": "Moderate"
+            },
+            {
+              "name": "Scale",
+              "value": "0-100, higher is riskier"
+            },
+            {
+              "name": "Reading date",
+              "value": "2026-12-15"
+            },
+            {
+              "name": "Filed under",
+              "value": "0x (0x)"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-21T18:45:20.213Z"
+    },
+    "philidor": {
+      "status": "none",
+      "note": "Philidor Analytics has no data for 0x / Matcha.",
+      "since": "2026-10-11T16:59:48.502Z"
+    },
+    "pigi": {
+      "status": "none",
+      "note": "pigi.finance has no data for 0x / Matcha.",
+      "since": "2026-10-11T16:59:48.502Z"
+    }
+  }
+}

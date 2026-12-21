@@ -1028,12 +1028,12 @@
           "items": [
             {
               "name": "TVL",
-              "value": "$14.34B",
+              "value": "$14.20B",
               "description": "As ETHBEAT reads it."
             },
             {
               "name": "Share of staked ETH",
-              "value": "21.70%",
+              "value": "21.69%",
               "description": "As of 2026-12-20."
             },
             {
@@ -1049,7 +1049,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-21T13:08:54.623Z"
+      "since": "2026-12-21T18:45:20.213Z"
     },
     "ethbeat-crops": {
       "status": "none",
@@ -1057,10 +1057,35 @@
       "since": "2026-12-08T05:43:15.466Z"
     },
     "foreshock": {
-      "url": "https://foreshock.tech/library/lido-liquid-staking",
-      "note": "Foreshock’s export carries no reading for Lido (“lido-liquid-staking”) this run.",
-      "status": "none",
-      "since": "2026-12-19T10:51:02.700Z"
+      "value": "35.3 · Moderate",
+      "updatedAt": "2026-09-06",
+      "url": "https://foreshock.tech/library/lido-liquid-staking?src=defidna&utm_source=defidna",
+      "note": "Foreshock files Lido as “Lido Liquid Staking” and scores the protocol as a whole, not one deployment. In Foreshock’s words, each reading “is fixed at the date beside it”.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Band",
+              "value": "Moderate"
+            },
+            {
+              "name": "Scale",
+              "value": "0-100, higher is riskier"
+            },
+            {
+              "name": "Reading date",
+              "value": "2026-09-06"
+            },
+            {
+              "name": "Filed under",
+              "value": "Lido Liquid Staking (lido-liquid-staking)"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-21T18:45:20.213Z"
     },
     "philidor": {
       "status": "none",

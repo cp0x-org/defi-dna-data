@@ -123,19 +123,44 @@
       "since": "2026-12-08T05:43:15.466Z"
     },
     "foreshock": {
-      "url": "https://foreshock.tech/library/yearn-finance",
-      "note": "Foreshock’s export carries no reading for Yearn (“yearn-finance”) this run.",
-      "status": "none",
-      "since": "2026-12-19T10:51:02.700Z"
+      "value": "55.3 · Elevated",
+      "updatedAt": "2026-09-06",
+      "url": "https://foreshock.tech/library/yearn-finance?src=defidna&utm_source=defidna",
+      "note": "Foreshock files Yearn as “Yearn Finance” and scores the protocol as a whole, not one deployment. In Foreshock’s words, each reading “is fixed at the date beside it”.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Band",
+              "value": "Elevated"
+            },
+            {
+              "name": "Scale",
+              "value": "0-100, higher is riskier"
+            },
+            {
+              "name": "Reading date",
+              "value": "2026-09-06"
+            },
+            {
+              "name": "Filed under",
+              "value": "Yearn Finance (yearn-finance)"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-21T18:45:20.213Z"
     },
     "philidor": {
-      "value": "55 vaults rated",
-      "summary": "Philidor scores individual vaults rather than protocols. It rates 55 live Ethereum vault(s) of yearn (every version it files).",
+      "value": "54 vaults rated",
+      "summary": "Philidor scores individual vaults rather than protocols. It rates 54 live Ethereum vault(s) of yearn (every version it files).",
       "details": [
         {
           "name": "USDS-1 yVault",
           "value": "Core 7.90",
-          "description": "Version v3 · TVL $24.2M · Scored 2026-12-21"
+          "description": "Version v3 · TVL $23.9M · Scored 2026-12-21"
         },
         {
           "name": "USDC-1 yVault",
@@ -145,22 +170,22 @@
         {
           "name": "Spark USDS Compounder",
           "value": "Core 7.90",
-          "description": "Version v3 · TVL $17.2M · Scored 2026-12-21"
+          "description": "Version v3 · TVL $16.9M · Scored 2026-12-21"
         },
         {
           "name": "USD yVault",
           "value": "Prime 8.56",
-          "description": "Version v3 · TVL $12.5M · Scored 2026-12-21"
+          "description": "Version v3 · TVL $12.2M · Scored 2026-12-21"
         },
         {
           "name": "Yearn BOLD",
           "value": "Core 7.84",
-          "description": "Version v3 · TVL $8.9M · Scored 2026-12-21"
+          "description": "Version v3 · TVL $9.1M · Scored 2026-12-21"
         },
         {
           "name": "Staked yBOLD",
           "value": "Edge 4.90",
-          "description": "Version v3 · TVL $8.9M · Scored 2026-12-21"
+          "description": "Version v3 · TVL $9.0M · Scored 2026-12-21"
         },
         {
           "name": "Curve DOLA-sUSDe Factory yVault",
@@ -170,7 +195,7 @@
         {
           "name": "WETH-1 yVault",
           "value": "Prime 8.36",
-          "description": "Version v3 · TVL $6.9M · Scored 2026-12-21"
+          "description": "Version v3 · TVL $6.8M · Scored 2026-12-21"
         },
         {
           "name": "WETH-2 yVault",
@@ -185,7 +210,7 @@
       ],
       "updatedAt": "2026-12-21",
       "url": "https://analytics.philidor.io/protocols/yearn",
-      "note": "Counted: 55 of the 55 live vault(s) Philidor lists for yearn under every version it files, with 1 shut-down vault(s) left out. No vault stands in for the protocol and nothing is averaged — Philidor publishes no protocol-level score.",
+      "note": "Counted: 54 of the 54 live vault(s) Philidor lists for yearn under every version it files, with 1 shut-down vault(s) left out. No vault stands in for the protocol and nothing is averaged — Philidor publishes no protocol-level score.",
       "blocks": [
         {
           "type": "facts",
@@ -200,11 +225,11 @@
             },
             {
               "name": "Vaults listed",
-              "value": "56"
+              "value": "55"
             },
             {
               "name": "Vaults live",
-              "value": "55"
+              "value": "54"
             },
             {
               "name": "Vaults shut down",
@@ -212,13 +237,13 @@
             },
             {
               "name": "Vaults rated",
-              "value": "55"
+              "value": "54"
             }
           ]
         },
         {
           "type": "table",
-          "title": "Vaults (55)",
+          "title": "Vaults (54)",
           "note": "Score out of 10",
           "columns": [
             {
@@ -262,7 +287,7 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 24220217,
+              "tvl": 23924547,
               "scored": "2026-12-21"
             },
             {
@@ -272,7 +297,7 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.66,
-              "tvl": 17410737,
+              "tvl": 17408331,
               "scored": "2026-12-21"
             },
             {
@@ -282,7 +307,7 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 17168274,
+              "tvl": 16870719,
               "scored": "2026-12-21"
             },
             {
@@ -292,7 +317,7 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.56,
-              "tvl": 12501290,
+              "tvl": 12201153,
               "scored": "2026-12-21"
             },
             {
@@ -302,7 +327,7 @@
               "curator": null,
               "tier": "Core",
               "score": 7.84,
-              "tvl": 8938200,
+              "tvl": 9059757,
               "scored": "2026-12-21"
             },
             {
@@ -312,7 +337,7 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 8869509,
+              "tvl": 8983468,
               "scored": "2026-12-21"
             },
             {
@@ -322,7 +347,7 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 7003548,
+              "tvl": 6991484,
               "scored": "2026-12-21"
             },
             {
@@ -332,7 +357,7 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.36,
-              "tvl": 6863339,
+              "tvl": 6808149,
               "scored": "2026-12-21"
             },
             {
@@ -342,7 +367,7 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.36,
-              "tvl": 6835135,
+              "tvl": 6780171,
               "scored": "2026-12-21"
             },
             {
@@ -352,7 +377,7 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.55,
-              "tvl": 5500008,
+              "tvl": 5500209,
               "scored": "2026-12-21"
             },
             {
@@ -362,7 +387,7 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.28,
-              "tvl": 5329757,
+              "tvl": 5328929,
               "scored": "2026-12-21"
             },
             {
@@ -412,7 +437,7 @@
               "curator": null,
               "tier": "Core",
               "score": 7.72,
-              "tvl": 4275017,
+              "tvl": 4274952,
               "scored": "2026-12-21"
             },
             {
@@ -432,7 +457,7 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 3176606,
+              "tvl": 3100072,
               "scored": "2026-12-21"
             },
             {
@@ -442,7 +467,7 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 2827344,
+              "tvl": 2806885,
               "scored": "2026-12-21"
             },
             {
@@ -462,7 +487,7 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.86,
-              "tvl": 2311105,
+              "tvl": 2311050,
               "scored": "2026-12-21"
             },
             {
@@ -482,7 +507,7 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.49,
-              "tvl": 2137325,
+              "tvl": 2138186,
               "scored": "2026-12-21"
             },
             {
@@ -502,7 +527,7 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.86,
-              "tvl": 1633649,
+              "tvl": 1633624,
               "scored": "2026-12-21"
             },
             {
@@ -512,7 +537,7 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 1549164,
+              "tvl": 1481515,
               "scored": "2026-12-21"
             },
             {
@@ -532,7 +557,7 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 1392848,
+              "tvl": 1392470,
               "scored": "2026-12-21"
             },
             {
@@ -542,7 +567,7 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 1254726,
+              "tvl": 1254061,
               "scored": "2026-12-21"
             },
             {
@@ -562,7 +587,7 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 1251047,
+              "tvl": 1250757,
               "scored": "2026-12-21"
             },
             {
@@ -572,7 +597,7 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.66,
-              "tvl": 1125314,
+              "tvl": 1125297,
               "scored": "2026-12-21"
             },
             {
@@ -592,7 +617,7 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 871810,
+              "tvl": 870207,
               "scored": "2026-12-21"
             },
             {
@@ -612,7 +637,7 @@
               "curator": null,
               "tier": "Core",
               "score": 7.58,
-              "tvl": 519254,
+              "tvl": 507405,
               "scored": "2026-12-21"
             },
             {
@@ -622,7 +647,7 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.86,
-              "tvl": 500505,
+              "tvl": 500497,
               "scored": "2026-12-21"
             },
             {
@@ -632,7 +657,7 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.56,
-              "tvl": 463773,
+              "tvl": 460044,
               "scored": "2026-12-21"
             },
             {
@@ -642,7 +667,7 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 314862,
+              "tvl": 314123,
               "scored": "2026-12-21"
             },
             {
@@ -662,7 +687,7 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 286449,
+              "tvl": 286408,
               "scored": "2026-12-21"
             },
             {
@@ -672,7 +697,7 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.75,
-              "tvl": 218533,
+              "tvl": 218529,
               "scored": "2026-12-21"
             },
             {
@@ -692,7 +717,7 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 214526,
+              "tvl": 214076,
               "scored": "2026-12-21"
             },
             {
@@ -702,7 +727,7 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 204311,
+              "tvl": 202226,
               "scored": "2026-12-21"
             },
             {
@@ -712,17 +737,7 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 181156,
-              "scored": "2026-12-21"
-            },
-            {
-              "name": "Curve 3Crypto Factory yVault",
-              "url": "https://analytics.philidor.io/vault/ethereum/0x8078198fc424986ae89ce4a910fc109587b6abf3",
-              "version": "v2",
-              "curator": null,
-              "tier": "Core",
-              "score": 7.9,
-              "tvl": 178994,
+              "tvl": 179706,
               "scored": "2026-12-21"
             },
             {
@@ -732,7 +747,17 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 177834,
+              "tvl": 179354,
+              "scored": "2026-12-21"
+            },
+            {
+              "name": "Curve 3Crypto Factory yVault",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x8078198fc424986ae89ce4a910fc109587b6abf3",
+              "version": "v2",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.9,
+              "tvl": 178854,
               "scored": "2026-12-21"
             },
             {
@@ -742,7 +767,7 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 145490,
+              "tvl": 144102,
               "scored": "2026-12-21"
             },
             {
@@ -752,7 +777,7 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 130513,
+              "tvl": 130531,
               "scored": "2026-12-21"
             },
             {
@@ -772,7 +797,7 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 120377,
+              "tvl": 118958,
               "scored": "2026-12-21"
             },
             {
@@ -782,7 +807,7 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 105211,
+              "tvl": 105146,
               "scored": "2026-12-21"
             },
             {
@@ -792,24 +817,14 @@
               "curator": null,
               "tier": "Core",
               "score": 7.83,
-              "tvl": 103337,
-              "scored": "2026-12-21"
-            },
-            {
-              "name": "Curve GEAR-ETH Factory yVault",
-              "url": "https://analytics.philidor.io/vault/ethereum/0x04c8bfe2eb09a1e2e9fa97a2fd970e06d87b43de",
-              "version": "v2",
-              "curator": null,
-              "tier": "Edge",
-              "score": 4.9,
-              "tvl": 100709,
+              "tvl": 102223,
               "scored": "2026-12-21"
             }
           ]
         }
       ],
       "status": "ok",
-      "since": "2026-12-21T13:08:54.623Z"
+      "since": "2026-12-21T18:45:20.213Z"
     },
     "pigi": {
       "value": "D 51.66/100",

@@ -106,7 +106,7 @@
         {
           "name": "Liveness",
           "value": "75",
-          "description": "tvl_change_7d_pct: 2.38"
+          "description": "tvl_change_7d_pct: 1.73"
         }
       ],
       "updatedAt": "2026-12-21",
@@ -145,7 +145,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-21T13:08:54.623Z"
+      "since": "2026-12-21T18:45:20.213Z"
     },
     "defisentinel": {
       "value": "A · 78/100",
@@ -249,10 +249,35 @@
       "since": "2026-12-08T05:43:15.466Z"
     },
     "foreshock": {
-      "url": "https://foreshock.tech/library/balancer-v3",
-      "note": "Foreshock’s export carries no reading for Balancer v3 (“balancer-v3”) this run.",
-      "status": "none",
-      "since": "2026-12-19T10:51:02.700Z"
+      "value": "32 · Moderate",
+      "updatedAt": "2026-12-15",
+      "url": "https://foreshock.tech/library/balancer-v3?src=defidna&utm_source=defidna",
+      "note": "Foreshock files Balancer v3 as “Balancer V3” and scores the protocol as a whole, not one deployment. In Foreshock’s words, each reading “is fixed at the date beside it”.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Band",
+              "value": "Moderate"
+            },
+            {
+              "name": "Scale",
+              "value": "0-100, higher is riskier"
+            },
+            {
+              "name": "Reading date",
+              "value": "2026-12-15"
+            },
+            {
+              "name": "Filed under",
+              "value": "Balancer V3 (balancer-v3)"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-21T18:45:20.213Z"
     },
     "philidor": {
       "status": "none",

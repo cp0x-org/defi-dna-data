@@ -27,8 +27,8 @@
         },
         {
           "name": "Liveness",
-          "value": "67",
-          "description": "tvl_change_7d_pct: -3.16"
+          "value": "66",
+          "description": "tvl_change_7d_pct: -3.77"
         }
       ],
       "updatedAt": "2026-12-21",
@@ -53,8 +53,8 @@
             },
             {
               "label": "Liveness",
-              "value": 67,
-              "display": "67"
+              "value": 66,
+              "display": "66"
             }
           ]
         },
@@ -67,7 +67,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-21T13:08:54.623Z"
+      "since": "2026-12-21T18:45:20.213Z"
     },
     "defisentinel": {
       "value": "AAA · 94/100",
@@ -161,10 +161,35 @@
       "since": "2026-12-08T05:43:15.466Z"
     },
     "foreshock": {
-      "url": "https://foreshock.tech/library/compound-v2",
-      "note": "Foreshock’s export carries no reading for Compound v2 (“compound-v2”) this run.",
-      "status": "none",
-      "since": "2026-12-19T10:51:02.700Z"
+      "value": "46.5 · Moderate",
+      "updatedAt": "2026-09-06",
+      "url": "https://foreshock.tech/library/compound-v2?src=defidna&utm_source=defidna",
+      "note": "Foreshock files Compound v2 as “Compound V2” and scores the protocol as a whole, not one deployment. In Foreshock’s words, each reading “is fixed at the date beside it”.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Band",
+              "value": "Moderate"
+            },
+            {
+              "name": "Scale",
+              "value": "0-100, higher is riskier"
+            },
+            {
+              "name": "Reading date",
+              "value": "2026-09-06"
+            },
+            {
+              "name": "Filed under",
+              "value": "Compound V2 (compound-v2)"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-21T18:45:20.213Z"
     },
     "philidor": {
       "status": "none",

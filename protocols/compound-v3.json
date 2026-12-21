@@ -361,10 +361,35 @@
       "since": "2026-12-08T05:43:15.466Z"
     },
     "foreshock": {
-      "url": "https://foreshock.tech/library/compound-v3",
-      "note": "Foreshock’s export carries no reading for Compound v3 (“compound-v3”) this run.",
-      "status": "none",
-      "since": "2026-12-19T10:51:02.700Z"
+      "value": "44 · Moderate",
+      "updatedAt": "2026-09-06",
+      "url": "https://foreshock.tech/library/compound-v3?src=defidna&utm_source=defidna",
+      "note": "Foreshock files Compound v3 as “Compound V3” and scores the protocol as a whole, not one deployment. In Foreshock’s words, each reading “is fixed at the date beside it”.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Band",
+              "value": "Moderate"
+            },
+            {
+              "name": "Scale",
+              "value": "0-100, higher is riskier"
+            },
+            {
+              "name": "Reading date",
+              "value": "2026-09-06"
+            },
+            {
+              "name": "Filed under",
+              "value": "Compound V3 (compound-v3)"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-21T18:45:20.213Z"
     },
     "philidor": {
       "value": "6 vaults rated",
@@ -373,32 +398,32 @@
         {
           "name": "Compound V3 USDC",
           "value": "Core 7.50",
-          "description": "Version v3 · TVL $310.1M · Scored 2026-12-21"
+          "description": "Version v3 · TVL $310.0M · Scored 2026-12-21"
         },
         {
           "name": "Compound V3 USDT",
           "value": "Core 7.50",
-          "description": "Version v3 · TVL $148.8M · Scored 2026-12-21"
+          "description": "Version v3 · TVL $148.7M · Scored 2026-12-21"
         },
         {
           "name": "Compound V3 WETH",
           "value": "Prime 8.24",
-          "description": "Version v3 · TVL $76.7M · Scored 2026-12-21"
+          "description": "Version v3 · TVL $75.8M · Scored 2026-12-21"
         },
         {
           "name": "Compound V3 USDS",
-          "value": "Prime 8.49",
+          "value": "Prime 8.47",
           "description": "Version v3 · TVL $1.4M · Scored 2026-12-21"
         },
         {
           "name": "Compound V3 WBTC",
           "value": "Prime 8.71",
-          "description": "Version v3 · TVL $560K · Scored 2026-12-21"
+          "description": "Version v3 · TVL $562K · Scored 2026-12-21"
         },
         {
           "name": "Compound V3 wstETH",
           "value": "Prime 8.24",
-          "description": "Version v3 · TVL $303K · Scored 2026-12-21"
+          "description": "Version v3 · TVL $300K · Scored 2026-12-21"
         }
       ],
       "updatedAt": "2026-12-21",
@@ -480,7 +505,7 @@
               "curator": null,
               "tier": "Core",
               "score": 7.5,
-              "tvl": 310058028,
+              "tvl": 309983933,
               "scored": "2026-12-21"
             },
             {
@@ -490,7 +515,7 @@
               "curator": null,
               "tier": "Core",
               "score": 7.5,
-              "tvl": 148775428,
+              "tvl": 148727294,
               "scored": "2026-12-21"
             },
             {
@@ -500,7 +525,7 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.24,
-              "tvl": 76694037,
+              "tvl": 75826777,
               "scored": "2026-12-21"
             },
             {
@@ -509,8 +534,8 @@
               "version": "v3",
               "curator": null,
               "tier": "Prime",
-              "score": 8.49,
-              "tvl": 1399368,
+              "score": 8.47,
+              "tvl": 1399150,
               "scored": "2026-12-21"
             },
             {
@@ -520,7 +545,7 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.71,
-              "tvl": 560468,
+              "tvl": 562390,
               "scored": "2026-12-21"
             },
             {
@@ -530,14 +555,14 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.24,
-              "tvl": 302938,
+              "tvl": 300430,
               "scored": "2026-12-21"
             }
           ]
         }
       ],
       "status": "ok",
-      "since": "2026-12-21T13:08:54.623Z"
+      "since": "2026-12-21T18:45:20.213Z"
     },
     "pigi": {
       "status": "none",
