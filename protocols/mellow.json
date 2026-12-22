@@ -28,10 +28,10 @@
         {
           "name": "Liveness",
           "value": "75",
-          "description": "tvl_change_7d_pct: 6.97"
+          "description": "tvl_change_7d_pct: 4.57"
         }
       ],
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "url": "https://defiscoring.com/protocols/mellow",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -67,7 +67,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-21T23:38:56.378Z"
+      "since": "2026-12-22T12:47:40.740Z"
     },
     "defisentinel": {
       "value": "A · 73/100",
@@ -223,7 +223,7 @@
         {
           "name": "Vault score, TVL-weighted",
           "value": "23.1",
-          "description": "The mean of pigi’s latest scores of the 6 rated Ethereum vault(s) that deposit into mellow-core, weighted by their 30-day average TVL ($391.7M in all). Weight in the score: 0.4. Vaults by band: A 0, B 0, C 0, D 1, F 5."
+          "description": "The mean of pigi’s latest scores of the 5 rated Ethereum vault(s) that deposit into mellow-core, weighted by their 30-day average TVL ($388.8M in all). Weight in the score: 0.4. Vaults by band: A 0, B 0, C 0, D 0, F 5. 1 vault(s) left out as stale (no rating for over a week)."
         },
         {
           "name": "Weights",
@@ -231,13 +231,13 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-22",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: mellow-core. Vault score counts Ethereum vaults only.",
       "blocks": [
         {
           "type": "table",
-          "title": "Vaults (6)",
+          "title": "Vaults (5)",
           "note": "Score out of 100",
           "columns": [
             {
@@ -276,8 +276,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 139660717,
-              "scored": "2026-12-21"
+              "tvl": 138413675,
+              "scored": "2026-12-22"
             },
             {
               "name": "Lido Earn ETH",
@@ -285,8 +285,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 137078435,
-              "scored": "2026-12-21"
+              "tvl": 135816665,
+              "scored": "2026-12-22"
             },
             {
               "name": "Lido Earn USD",
@@ -294,8 +294,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 57404084,
-              "scored": "2026-12-21"
+              "tvl": 57221548,
+              "scored": "2026-12-22"
             },
             {
               "name": "Experimental earnUSD",
@@ -303,8 +303,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 30,
-              "tvl": 53360823,
-              "scored": "2026-12-21"
+              "tvl": 53245582,
+              "scored": "2026-12-22"
             },
             {
               "name": "Conservative earnUSD",
@@ -312,17 +312,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 4144554,
-              "scored": "2026-12-21"
-            },
-            {
-              "name": "Theoriq AlphaVault ETH",
-              "url": "https://app.pigi.finance/vault/100016",
-              "protocol": "Mellow",
-              "band": "D",
-              "score": 43.4,
-              "tvl": 97871,
-              "scored": "2026-12-14"
+              "tvl": 4145126,
+              "scored": "2026-12-22"
             }
           ]
         },
@@ -335,7 +326,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-21T13:08:54.623Z"
+      "since": "2026-12-22T12:47:40.740Z"
     }
   }
 }
