@@ -1,0 +1,754 @@
+{
+  "protocolId": "uniswap-v2",
+  "feeds": {
+    "credora": {
+      "status": "none",
+      "note": "Credora has no data for Uniswap v2.",
+      "since": "2026-10-15T20:22:38.297Z"
+    },
+    "defipunkd": {
+      "status": "none",
+      "note": "DeFiPunk’d has no data for Uniswap v2.",
+      "since": "2026-10-17T20:20:41.256Z"
+    },
+    "defiscan": {
+      "value": "Fully autonomous protocol",
+      "summary": "Uniswap V2 is an automated market maker (AMM) DEX that uses constant-product (x*y=k) liquidity pools for permissionless token swaps on Ethereum. All 9 protocol contracts are immutable with no upgradeability. Governance (GovernorBravo with a 48-hour Timelock) exists but controls only the protocol fee switch via FeeToSetter and FeeTo — it cannot modify the core swap or liquidity logic. Total liquidity across all pairs is $900.48M.",
+      "details": [
+        {
+          "name": "Admins",
+          "value": "2"
+        },
+        {
+          "name": "Contracts",
+          "value": "12"
+        },
+        {
+          "name": "Permissioned functions",
+          "value": "2"
+        },
+        {
+          "name": "Capital at risk",
+          "value": "$900.5M"
+        },
+        {
+          "name": "Token value at risk",
+          "value": "$179.7M"
+        },
+        {
+          "name": "Dependencies",
+          "value": "0"
+        },
+        {
+          "name": "Verified coverage",
+          "value": "100%"
+        }
+      ],
+      "updatedAt": "2026-04-16",
+      "url": "https://www.defiscan.info/protocol/uniswap-v2",
+      "note": "Review covers Ethereum. The headline and the findings are the ones DeFiScan’s own page derives from this review, under its rules and in its words. DeFiScan’s review date is 2026-04-16; the compiled JSON was rebuilt on 2026-09-30.",
+      "blocks": [
+        {
+          "type": "findings",
+          "items": [
+            {
+              "title": "Immutable code",
+              "severity": "info",
+              "category": null,
+              "description": "Every protocol contract is deployed as immutable bytecode. Admins can still write to on-chain parameters exposed by these contracts, but they cannot change the code itself."
+            },
+            {
+              "title": "$900.5M TVS",
+              "severity": "info",
+              "category": null,
+              "description": "Total Value Secured by the protocol, consisting of $900.5M in TVL (tokens held in contracts)."
+            },
+            {
+              "title": "Fully autonomous protocol",
+              "severity": "positive",
+              "category": null,
+              "description": "The protocol does not depend on any external contracts, operating entirely through its own on-chain logic."
+            }
+          ]
+        },
+        {
+          "type": "facts",
+          "title": "Governance",
+          "items": [
+            {
+              "name": "Framework",
+              "value": "Compound Governor Bravo"
+            },
+            {
+              "name": "Vote execution",
+              "value": "onchain"
+            },
+            {
+              "name": "Voting unit",
+              "value": "UNI token"
+            },
+            {
+              "name": "Proposal requirements",
+              "value": "2.5M UNI"
+            },
+            {
+              "name": "Proposal period",
+              "value": "~7 days"
+            },
+            {
+              "name": "Execution delay",
+              "value": "2 days"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Voting process",
+          "paragraphs": [
+            "Need at least ≥ 40M UNI for the quorum to be reached and the proposal to be considered valid (in addition to having more votes in favor than against)"
+          ]
+        },
+        {
+          "type": "bars",
+          "title": "Funds held by contracts",
+          "scale": "USD held by each contract in DeFiScan’s funds list",
+          "items": [
+            {
+              "label": "UniswapV2Factory (All Pairs)",
+              "value": 900484657.1677177,
+              "display": "$900.5M"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Admins",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Admin"
+            },
+            {
+              "key": "type",
+              "label": "Type"
+            },
+            {
+              "key": "governance",
+              "label": "Governance"
+            },
+            {
+              "key": "capital",
+              "label": "Reachable capital",
+              "format": "usd"
+            },
+            {
+              "key": "tokens",
+              "label": "Reachable token value",
+              "format": "usd"
+            },
+            {
+              "key": "about",
+              "label": "About"
+            }
+          ],
+          "rows": [
+            {
+              "name": "GovernorBravo Governance",
+              "type": "Immutable",
+              "governance": "Yes",
+              "capital": 0,
+              "tokens": 179680000,
+              "about": "On-chain governance contract (GovernorBravoDelegator) that proposes and votes on changes to the Timelock. UNI token holders vote on proposals that, if passed, are queued in the 48-hour Timelock. In p…"
+            },
+            {
+              "name": "Governance Timelock (48h)",
+              "type": "Immutable",
+              "governance": "Yes",
+              "capital": 0,
+              "tokens": 179680000,
+              "about": "Timelock contract with a 48-hour minimum delay, controlled by GovernorBravo (eth:0x408E...24C3). Owns FeeToSetter and FeeTo, giving it the ability to change the protocol fee recipient address and tog…"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Audits",
+          "columns": [
+            {
+              "key": "author",
+              "label": "Auditor",
+              "href": "url"
+            },
+            {
+              "key": "date",
+              "label": "Date"
+            },
+            {
+              "key": "scope",
+              "label": "Scope"
+            }
+          ],
+          "rows": [
+            {
+              "author": "dapp.org",
+              "url": "https://dapp.org.uk/reports/uniswapv2.html",
+              "date": "2020-06",
+              "scope": "V2 core & periphery formal verification"
+            },
+            {
+              "author": "Cantina",
+              "url": "https://cantina.xyz/bounties/f9df94db-c7b1-434b-bb06-d1360abdd1be",
+              "date": "2024-07",
+              "scope": "Bug Bounty Program"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-01T20:51:22.509Z"
+    },
+    "defiscoring": {
+      "value": "43 · red",
+      "summary": "S = 0.4*Trust + 0.3*Liveness + 0.3*Security; unobserved components earn no points; score withheld below 50% coverage",
+      "details": [
+        {
+          "name": "Trust",
+          "value": "50",
+          "description": "audit_count: 2"
+        },
+        {
+          "name": "Liveness",
+          "value": "75",
+          "description": "tvl_change_7d_pct: 7.93"
+        }
+      ],
+      "updatedAt": "2026-12-23",
+      "url": "https://defiscoring.com/protocols/uniswap-v2",
+      "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
+      "blocks": [
+        {
+          "type": "bars",
+          "title": "Score and pillars",
+          "scale": "Scores out of 100",
+          "max": 100,
+          "items": [
+            {
+              "label": "Score",
+              "value": 43,
+              "display": "43 · red"
+            },
+            {
+              "label": "Trust",
+              "value": 50,
+              "display": "50"
+            },
+            {
+              "label": "Liveness",
+              "value": 75,
+              "display": "75"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "title": "Disclaimer",
+          "paragraphs": [
+            "Not financial advice. DeFi Scoring outputs are research opinions, not audits and not investment guidance. See https://defiscoring.com/disclaimer/."
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-23T12:26:00.560Z"
+    },
+    "defisentinel": {
+      "value": "AAA · 99/100",
+      "details": [
+        {
+          "name": "Active risk alerts",
+          "value": "1 · high 0 · medium 1 · low 0",
+          "description": "DeFi Sentinel’s own count of its active risk alerts for the protocol, by the severity it assigned. Its API publishes the counts only; the alert text is not public."
+        },
+        {
+          "name": "Audit status",
+          "value": "Audited"
+        },
+        {
+          "name": "Badges",
+          "value": "Audited · Verified · Blue Chip"
+        },
+        {
+          "name": "Rated",
+          "value": "2026-05-03"
+        }
+      ],
+      "updatedAt": "2026-10-31",
+      "url": "https://defisentinel.org/protocols/uniswap",
+      "note": "DeFi Sentinel rates Uniswap across 10 chains, including Ethereum. The rating is not specific to Uniswap v2. Its five field scores are on the protocol page; the API does not publish them.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Filed under",
+              "value": "Uniswap (uniswap)"
+            },
+            {
+              "name": "Covers (DefiLlama ids)",
+              "value": "uniswap-v2, uniswap-v3, uniswap-v4, uniswap-v1"
+            },
+            {
+              "name": "Chains",
+              "value": "Ethereum, Arbitrum, Base, BSC, Polygon, Optimism, Avalanche, Celo, Gnosis, Unichain"
+            },
+            {
+              "name": "Last updated",
+              "value": "2026-10-31"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Products (3)",
+          "note": "Each product’s risk level as DeFi Sentinel publishes it.",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Product"
+            },
+            {
+              "key": "type",
+              "label": "Type"
+            },
+            {
+              "key": "risk",
+              "label": "Risk level"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Swap",
+              "type": "Trading",
+              "risk": "Low"
+            },
+            {
+              "name": "Liquidity Provision V3",
+              "type": "Market Making",
+              "risk": "Medium"
+            },
+            {
+              "name": "Liquidity Provision V4",
+              "type": "Market Making",
+              "risk": "Medium"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-21T13:08:54.623Z"
+    },
+    "ethbeat": {
+      "status": "none",
+      "note": "ETHBEAT has no data for Uniswap v2.",
+      "since": "2026-12-06T23:26:05.998Z"
+    },
+    "ethbeat-crops": {
+      "value": "Censorship resistance: good · Open source: good · Privacy: neutral · fullyTransparent · Security: good",
+      "details": [
+        {
+          "name": "Censorship resistance",
+          "value": "good",
+          "description": "Can anyone use the protocol and withdraw their funds without permission?"
+        },
+        {
+          "name": "Open source",
+          "value": "good",
+          "description": "Can anyone inspect the code, build it, and run it independently?"
+        },
+        {
+          "name": "Privacy",
+          "value": "neutral · fullyTransparent",
+          "description": "How much privacy do users actually have?"
+        },
+        {
+          "name": "Security",
+          "value": "good",
+          "description": "Can users lose their funds?"
+        }
+      ],
+      "updatedAt": "2026-11-18",
+      "url": "https://ethbeat.org/defi/projects/uniswapv2",
+      "note": "ETHBEAT files Uniswap v2 as Uniswap V2 (\"uniswapv2\") in its CROPS reviews, attested onchain 2026-11-18. Each property carries ETHBEAT’s own rating; ETHBEAT says a review “is not a certification, an audit, or an endorsement”.",
+      "blocks": [
+        {
+          "type": "findings",
+          "title": "Censorship resistance: good",
+          "items": [
+            {
+              "title": "The core contracts are immutable and cannot be paused, so the exit window is infinite.",
+              "severity": null,
+              "category": "holds",
+              "description": null
+            },
+            {
+              "title": "Anyone can create a pair, swap, or withdraw liquidity, with no permission and no operator in the path.",
+              "severity": null,
+              "category": "holds",
+              "description": null
+            },
+            {
+              "title": "Governance, through a 2-day timelock, can only choose who receives the protocol fee, fixed in code at 1/6 of LP fees. It cannot block swaps, freeze liquidity or touch LP funds.",
+              "severity": null,
+              "category": "holds",
+              "description": null
+            },
+            {
+              "title": "Passes the walkaway test: pairs work without the team, the interface or governance, and any contract can call them directly.",
+              "severity": null,
+              "category": "holds",
+              "description": null
+            },
+            {
+              "title": "The interfaces users reach the pairs through.",
+              "severity": null,
+              "category": "not reviewed",
+              "description": null
+            }
+          ]
+        },
+        {
+          "type": "findings",
+          "title": "Open source: good",
+          "items": [
+            {
+              "title": "The core, the periphery and the interface are published under the GPL.",
+              "severity": null,
+              "category": "holds",
+              "description": null
+            },
+            {
+              "title": "The contracts are verified onchain, and can be built and run locally alongside a self-hosted interface.",
+              "severity": null,
+              "category": "holds",
+              "description": null
+            }
+          ]
+        },
+        {
+          "type": "findings",
+          "title": "Privacy: neutral · fullyTransparent",
+          "items": [
+            {
+              "title": "The protocol does not make privacy claims, and is fully transparent.",
+              "severity": null,
+              "category": "holds",
+              "description": null
+            },
+            {
+              "title": "Swaps and liquidity positions are public onchain.",
+              "severity": null,
+              "category": "holds",
+              "description": null
+            }
+          ]
+        },
+        {
+          "type": "findings",
+          "title": "Security: good",
+          "items": [
+            {
+              "title": "Every contract that holds user funds is immutable, with no upgrade path.",
+              "severity": null,
+              "category": "holds",
+              "description": null
+            },
+            {
+              "title": "No external dependency: no oracle, no bridge.",
+              "severity": null,
+              "category": "holds",
+              "description": null
+            },
+            {
+              "title": "The core has secured value at very high volume since 2020.",
+              "severity": null,
+              "category": "holds",
+              "description": null
+            },
+            {
+              "title": "Per-pair token and liquidity risk stays with the user.",
+              "severity": null,
+              "category": "additional consideration",
+              "description": null
+            },
+            {
+              "title": "No circuit breakers or rate limits. A faulty token only affects its own pairs, but a bug in the pair code would reach all of them.",
+              "severity": null,
+              "category": "additional consideration",
+              "description": null
+            }
+          ]
+        },
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Attested onchain",
+              "value": "Reviewed 2026-11-18, revision 3",
+              "description": "EAS attestation on Ethereum: https://easscan.org/attestation/view/0x808b5bfbe19e95e561d715c726db77ff29a4c2bddd66bdfb119dc3cf8900e10e"
+            },
+            {
+              "name": "In the CROPS garden",
+              "value": "yes",
+              "description": "ETHBEAT’s curated list of reviewed projects with no property rated bad."
+            },
+            {
+              "name": "License",
+              "value": "GPL-3.0",
+              "description": "GNU General Public License version 3 — https://opensource.org/license/gpl-3-0"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-08T05:43:15.466Z"
+    },
+    "foreshock": {
+      "value": "38.5 · Moderate",
+      "updatedAt": "2026-09-06",
+      "url": "https://foreshock.tech/library/uniswap-v2?src=defidna&utm_source=defidna",
+      "note": "Foreshock files Uniswap v2 as “Uniswap V2” and scores the protocol as a whole, not one deployment. In Foreshock’s words, each reading “is fixed at the date beside it”.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Band",
+              "value": "Moderate"
+            },
+            {
+              "name": "Scale",
+              "value": "0-100, higher is riskier"
+            },
+            {
+              "name": "Reading date",
+              "value": "2026-09-06"
+            },
+            {
+              "name": "Filed under",
+              "value": "Uniswap V2 (uniswap-v2)"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-21T18:45:20.213Z"
+    },
+    "philidor": {
+      "value": "8 vaults rated",
+      "summary": "Philidor scores individual vaults rather than protocols. It rates 8 live Ethereum vault(s) of uniswap (version v2).",
+      "details": [
+        {
+          "name": "Uniswap V2 USDC/WETH",
+          "value": "Prime 8.57",
+          "description": "Version v2 · TVL $16.0M · Scored 2026-12-23"
+        },
+        {
+          "name": "Uniswap V2 WETH/USDT",
+          "value": "Prime 8.41",
+          "description": "Version v2 · TVL $11.6M · Scored 2026-12-23"
+        },
+        {
+          "name": "Uniswap V2 DAI/WETH",
+          "value": "Prime 8.52",
+          "description": "Version v2 · TVL $6.1M · Scored 2026-12-23"
+        },
+        {
+          "name": "Uniswap V2 WBTC/WETH",
+          "value": "Prime 8.39",
+          "description": "Version v2 · TVL $5.2M · Scored 2026-12-23"
+        },
+        {
+          "name": "Uniswap V2 USDC/USDT",
+          "value": "Prime 8.56",
+          "description": "Version v2 · TVL $2.4M · Scored 2026-12-23"
+        },
+        {
+          "name": "Uniswap V2 UNI/WETH",
+          "value": "Core 7.80",
+          "description": "Version v2 · TVL $2.2M · Scored 2026-12-23"
+        },
+        {
+          "name": "Uniswap V2 DAI/USDC",
+          "value": "Prime 8.67",
+          "description": "Version v2 · TVL $856K · Scored 2026-12-23"
+        },
+        {
+          "name": "Uniswap V2 LINK/WETH",
+          "value": "Core 7.90",
+          "description": "Version v2 · TVL $810K · Scored 2026-12-23"
+        }
+      ],
+      "updatedAt": "2026-12-23",
+      "url": "https://analytics.philidor.io/protocols/uniswap",
+      "note": "Counted: 8 of the 8 live vault(s) Philidor lists for uniswap under version v2. No vault stands in for the protocol and nothing is averaged — Philidor publishes no protocol-level score.",
+      "blocks": [
+        {
+          "type": "facts",
+          "items": [
+            {
+              "name": "Philidor protocol",
+              "value": "uniswap"
+            },
+            {
+              "name": "Versions",
+              "value": "v2"
+            },
+            {
+              "name": "Vaults listed",
+              "value": "8"
+            },
+            {
+              "name": "Vaults live",
+              "value": "8"
+            },
+            {
+              "name": "Vaults shut down",
+              "value": "0"
+            },
+            {
+              "name": "Vaults rated",
+              "value": "8"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Vaults (8)",
+          "note": "Score out of 10",
+          "columns": [
+            {
+              "key": "name",
+              "label": "Vault",
+              "href": "url"
+            },
+            {
+              "key": "version",
+              "label": "Version"
+            },
+            {
+              "key": "curator",
+              "label": "Curator"
+            },
+            {
+              "key": "tier",
+              "label": "Tier"
+            },
+            {
+              "key": "score",
+              "label": "Score",
+              "format": "bar",
+              "max": 10
+            },
+            {
+              "key": "tvl",
+              "label": "TVL",
+              "format": "usd"
+            },
+            {
+              "key": "scored",
+              "label": "Scored"
+            }
+          ],
+          "rows": [
+            {
+              "name": "Uniswap V2 USDC/WETH",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xb4e16d0168e52d35cacd2c6185b44281ec28c9dc",
+              "version": "v2",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.57,
+              "tvl": 15991694,
+              "scored": "2026-12-23"
+            },
+            {
+              "name": "Uniswap V2 WETH/USDT",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x0d4a11d5eeaac28ec3f61d100daf4d40471f1852",
+              "version": "v2",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.41,
+              "tvl": 11610276,
+              "scored": "2026-12-23"
+            },
+            {
+              "name": "Uniswap V2 DAI/WETH",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xa478c2975ab1ea89e8196811f51a7b7ade33eb11",
+              "version": "v2",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.52,
+              "tvl": 6058103,
+              "scored": "2026-12-23"
+            },
+            {
+              "name": "Uniswap V2 WBTC/WETH",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xbb2b8038a1640196fbe3e38816f3e67cba72d940",
+              "version": "v2",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.39,
+              "tvl": 5245548,
+              "scored": "2026-12-23"
+            },
+            {
+              "name": "Uniswap V2 USDC/USDT",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x3041cbd36888becc7bbcbc0045e3b1f144466f5f",
+              "version": "v2",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.56,
+              "tvl": 2423100,
+              "scored": "2026-12-23"
+            },
+            {
+              "name": "Uniswap V2 UNI/WETH",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xd3d2e2692501a5c9ca623199d38826e513033a17",
+              "version": "v2",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.8,
+              "tvl": 2160526,
+              "scored": "2026-12-23"
+            },
+            {
+              "name": "Uniswap V2 DAI/USDC",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xae461ca67b15dc8dc81ce7615e0320da1a9ab8d5",
+              "version": "v2",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.67,
+              "tvl": 855625,
+              "scored": "2026-12-23"
+            },
+            {
+              "name": "Uniswap V2 LINK/WETH",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xa2107fa5b38d9bbd2c461d6edf11b11a50f6b974",
+              "version": "v2",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.9,
+              "tvl": 810042,
+              "scored": "2026-12-23"
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "since": "2026-12-23T12:26:00.560Z"
+    },
+    "pigi": {
+      "status": "none",
+      "note": "pigi.finance has no data for Uniswap v2.",
+      "since": "2026-10-11T16:59:48.502Z"
+    }
+  }
+}
