@@ -28,10 +28,10 @@
         {
           "name": "Liveness",
           "value": "75",
-          "description": "tvl_change_7d_pct: 9.34"
+          "description": "tvl_change_7d_pct: 7.84"
         }
       ],
-      "updatedAt": "2026-12-23",
+      "updatedAt": "2026-12-24",
       "url": "https://defiscoring.com/protocols/aave-v4",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -67,7 +67,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-23T21:58:51.426Z"
+      "since": "2026-12-24T22:02:16.506Z"
     },
     "defisentinel": {
       "value": "AAA · 97/100",
@@ -197,13 +197,18 @@
       "since": "2026-12-21T18:45:20.213Z"
     },
     "philidor": {
-      "value": "43 vaults rated",
-      "summary": "Philidor scores individual vaults rather than protocols. It rates 43 live Ethereum vault(s) of aave (version v4).",
+      "value": "44 vaults rated",
+      "summary": "Philidor scores individual vaults rather than protocols. It rates 44 live Ethereum vault(s) of aave (version v4).",
       "details": [
         {
           "name": "Aave V4 RLUSD Yield RLUSD",
           "value": "Core 7.90",
-          "description": "Version v4 · TVL $129.1M · Scored 2026-12-24"
+          "description": "Version v4 · TVL $129.9M · Scored 2026-12-24"
+        },
+        {
+          "name": "Aave V4 Main WETH",
+          "value": "Prime 8.12",
+          "description": "Version v4 · TVL $117.1M · Scored 2026-12-24"
         },
         {
           "name": "Aave V4 Main USDC",
@@ -211,24 +216,19 @@
           "description": "Version v4 · TVL $116.8M · Scored 2026-12-24"
         },
         {
-          "name": "Aave V4 Main WETH",
-          "value": "Prime 8.12",
-          "description": "Version v4 · TVL $116.7M · Scored 2026-12-24"
-        },
-        {
           "name": "Aave V4 Main wstETH",
-          "value": "Prime 8.12",
-          "description": "Version v4 · TVL $103.0M · Scored 2026-12-24"
+          "value": "Prime 8.13",
+          "description": "Version v4 · TVL $101.8M · Scored 2026-12-24"
         },
         {
           "name": "Aave V4 Etherfi weETH",
           "value": "Core 7.90",
-          "description": "Version v4 · TVL $95.0M · Scored 2026-12-24"
+          "description": "Version v4 · TVL $94.6M · Scored 2026-12-24"
         },
         {
           "name": "Aave V4 Main WBTC",
           "value": "Prime 8.10",
-          "description": "Version v4 · TVL $92.2M · Scored 2026-12-24"
+          "description": "Version v4 · TVL $92.9M · Scored 2026-12-24"
         },
         {
           "name": "Aave V4 RLUSD Yield USDe",
@@ -253,7 +253,7 @@
       ],
       "updatedAt": "2026-12-24",
       "url": "https://analytics.philidor.io/protocols/aave",
-      "note": "Counted: 43 of the 43 live vault(s) Philidor lists for aave under version v4, with 1 shut-down vault(s) left out. No vault stands in for the protocol and nothing is averaged — Philidor publishes no protocol-level score.",
+      "note": "Counted: 44 of the 44 live vault(s) Philidor lists for aave under version v4. No vault stands in for the protocol and nothing is averaged — Philidor publishes no protocol-level score.",
       "blocks": [
         {
           "type": "facts",
@@ -272,21 +272,21 @@
             },
             {
               "name": "Vaults live",
-              "value": "43"
+              "value": "44"
             },
             {
               "name": "Vaults shut down",
-              "value": "1"
+              "value": "0"
             },
             {
               "name": "Vaults rated",
-              "value": "43"
+              "value": "44"
             }
           ]
         },
         {
           "type": "table",
-          "title": "Vaults (43)",
+          "title": "Vaults (44)",
           "note": "Score out of 10",
           "columns": [
             {
@@ -330,17 +330,7 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 129128796,
-              "scored": "2026-12-24"
-            },
-            {
-              "name": "Aave V4 Main USDC",
-              "url": "https://analytics.philidor.io/vault/ethereum/0x787f2a4f1a23ca9355b9eac77330da47efb06254",
-              "version": "v4",
-              "curator": null,
-              "tier": "Prime",
-              "score": 8.29,
-              "tvl": 116755243,
+              "tvl": 129942366,
               "scored": "2026-12-24"
             },
             {
@@ -350,7 +340,17 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.12,
-              "tvl": 116657019,
+              "tvl": 117090734,
+              "scored": "2026-12-24"
+            },
+            {
+              "name": "Aave V4 Main USDC",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x787f2a4f1a23ca9355b9eac77330da47efb06254",
+              "version": "v4",
+              "curator": null,
+              "tier": "Prime",
+              "score": 8.29,
+              "tvl": 116761430,
               "scored": "2026-12-24"
             },
             {
@@ -359,8 +359,8 @@
               "version": "v4",
               "curator": null,
               "tier": "Prime",
-              "score": 8.12,
-              "tvl": 103002741,
+              "score": 8.13,
+              "tvl": 101834314,
               "scored": "2026-12-24"
             },
             {
@@ -370,7 +370,7 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 94974618,
+              "tvl": 94571042,
               "scored": "2026-12-24"
             },
             {
@@ -380,7 +380,7 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.1,
-              "tvl": 92179837,
+              "tvl": 92872174,
               "scored": "2026-12-24"
             },
             {
@@ -390,7 +390,7 @@
               "curator": null,
               "tier": "Core",
               "score": 7.66,
-              "tvl": 64988013,
+              "tvl": 64988752,
               "scored": "2026-12-24"
             },
             {
@@ -400,7 +400,7 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 62702584,
+              "tvl": 62702548,
               "scored": "2026-12-24"
             },
             {
@@ -410,7 +410,7 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 59459766,
+              "tvl": 59452472,
               "scored": "2026-12-24"
             },
             {
@@ -420,7 +420,7 @@
               "curator": null,
               "tier": "Core",
               "score": 7.75,
-              "tvl": 55385638,
+              "tvl": 55382979,
               "scored": "2026-12-24"
             },
             {
@@ -430,17 +430,7 @@
               "curator": null,
               "tier": "Core",
               "score": 7.76,
-              "tvl": 48403204,
-              "scored": "2026-12-24"
-            },
-            {
-              "name": "Aave V4 RLUSD Yield PST",
-              "url": "https://analytics.philidor.io/vault/ethereum/0x1ac5923c0edd5662ca9167d98e85c48346b3e88a",
-              "version": "v4",
-              "curator": null,
-              "tier": "Core",
-              "score": 7.66,
-              "tvl": 40369990,
+              "tvl": 48548402,
               "scored": "2026-12-24"
             },
             {
@@ -450,7 +440,17 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.15,
-              "tvl": 40365813,
+              "tvl": 47013505,
+              "scored": "2026-12-24"
+            },
+            {
+              "name": "Aave V4 RLUSD Yield PST",
+              "url": "https://analytics.philidor.io/vault/ethereum/0x1ac5923c0edd5662ca9167d98e85c48346b3e88a",
+              "version": "v4",
+              "curator": null,
+              "tier": "Core",
+              "score": 7.66,
+              "tvl": 40373621,
               "scored": "2026-12-24"
             },
             {
@@ -460,7 +460,7 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.12,
-              "tvl": 38423899,
+              "tvl": 38437145,
               "scored": "2026-12-24"
             },
             {
@@ -470,7 +470,7 @@
               "curator": null,
               "tier": "Core",
               "score": 7.82,
-              "tvl": 26379960,
+              "tvl": 26400383,
               "scored": "2026-12-24"
             },
             {
@@ -480,7 +480,7 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.46,
-              "tvl": 23289476,
+              "tvl": 23058001,
               "scored": "2026-12-24"
             },
             {
@@ -490,7 +490,7 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 22821950,
+              "tvl": 22821932,
               "scored": "2026-12-24"
             },
             {
@@ -500,7 +500,7 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 22464380,
+              "tvl": 22224520,
               "scored": "2026-12-24"
             },
             {
@@ -510,7 +510,7 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.44,
-              "tvl": 17421799,
+              "tvl": 17563640,
               "scored": "2026-12-24"
             },
             {
@@ -520,7 +520,7 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 9412159,
+              "tvl": 9333445,
               "scored": "2026-12-24"
             },
             {
@@ -530,7 +530,7 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.48,
-              "tvl": 7978707,
+              "tvl": 8036880,
               "scored": "2026-12-24"
             },
             {
@@ -540,7 +540,7 @@
               "curator": null,
               "tier": "Core",
               "score": 7.89,
-              "tvl": 7634425,
+              "tvl": 7624503,
               "scored": "2026-12-24"
             },
             {
@@ -550,7 +550,7 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.46,
-              "tvl": 6994538,
+              "tvl": 6913622,
               "scored": "2026-12-24"
             },
             {
@@ -560,7 +560,7 @@
               "curator": null,
               "tier": "Core",
               "score": 7.79,
-              "tvl": 6982266,
+              "tvl": 6891213,
               "scored": "2026-12-24"
             },
             {
@@ -570,7 +570,7 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.61,
-              "tvl": 6815853,
+              "tvl": 6816144,
               "scored": "2026-12-24"
             },
             {
@@ -580,7 +580,7 @@
               "curator": null,
               "tier": "Core",
               "score": 7.65,
-              "tvl": 6717295,
+              "tvl": 6676638,
               "scored": "2026-12-24"
             },
             {
@@ -590,7 +590,7 @@
               "curator": null,
               "tier": "Core",
               "score": 7.56,
-              "tvl": 6569610,
+              "tvl": 6617767,
               "scored": "2026-12-24"
             },
             {
@@ -600,7 +600,7 @@
               "curator": null,
               "tier": "Core",
               "score": 7.82,
-              "tvl": 3614540,
+              "tvl": 3629088,
               "scored": "2026-12-24"
             },
             {
@@ -610,7 +610,7 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.64,
-              "tvl": 3506018,
+              "tvl": 3506205,
               "scored": "2026-12-24"
             },
             {
@@ -620,7 +620,7 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 3060826,
+              "tvl": 3062126,
               "scored": "2026-12-24"
             },
             {
@@ -630,7 +630,7 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 3049266,
+              "tvl": 3049398,
               "scored": "2026-12-24"
             },
             {
@@ -640,7 +640,7 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.47,
-              "tvl": 2536942,
+              "tvl": 2496471,
               "scored": "2026-12-24"
             },
             {
@@ -650,7 +650,7 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.48,
-              "tvl": 2182797,
+              "tvl": 2183723,
               "scored": "2026-12-24"
             },
             {
@@ -660,7 +660,7 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.45,
-              "tvl": 2158348,
+              "tvl": 2159262,
               "scored": "2026-12-24"
             },
             {
@@ -670,7 +670,17 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 2150986,
+              "tvl": 2151071,
+              "scored": "2026-12-24"
+            },
+            {
+              "name": "Aave V4 Kelp rsETH",
+              "url": "https://analytics.philidor.io/vault/ethereum/0xd1d6877e89458f7815b05008881cd0c8e6a64ede",
+              "version": "v4",
+              "curator": null,
+              "tier": "Edge",
+              "score": 4.9,
+              "tvl": 2035794,
               "scored": "2026-12-24"
             },
             {
@@ -680,7 +690,7 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.51,
-              "tvl": 1984723,
+              "tvl": 1984776,
               "scored": "2026-12-24"
             },
             {
@@ -690,7 +700,7 @@
               "curator": null,
               "tier": "Edge",
               "score": 4.9,
-              "tvl": 1313517,
+              "tvl": 1305656,
               "scored": "2026-12-24"
             },
             {
@@ -700,7 +710,7 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.16,
-              "tvl": 753718,
+              "tvl": 785872,
               "scored": "2026-12-24"
             },
             {
@@ -710,7 +720,7 @@
               "curator": null,
               "tier": "Prime",
               "score": 8.11,
-              "tvl": 653427,
+              "tvl": 653457,
               "scored": "2026-12-24"
             },
             {
@@ -719,8 +729,8 @@
               "version": "v4",
               "curator": null,
               "tier": "Prime",
-              "score": 8.43,
-              "tvl": 610310,
+              "score": 8.44,
+              "tvl": 610331,
               "scored": "2026-12-24"
             },
             {
@@ -730,7 +740,7 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 242663,
+              "tvl": 244442,
               "scored": "2026-12-24"
             },
             {
@@ -740,7 +750,7 @@
               "curator": null,
               "tier": "Core",
               "score": 7.65,
-              "tvl": 140013,
+              "tvl": 139175,
               "scored": "2026-12-24"
             },
             {
@@ -750,14 +760,14 @@
               "curator": null,
               "tier": "Core",
               "score": 7.9,
-              "tvl": 122961,
+              "tvl": 122959,
               "scored": "2026-12-24"
             }
           ]
         }
       ],
       "status": "ok",
-      "since": "2026-12-24T12:35:00.429Z"
+      "since": "2026-12-24T22:02:16.506Z"
     },
     "pigi": {
       "value": "C 57.91/100",
