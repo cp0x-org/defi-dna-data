@@ -1,0 +1,1039 @@
+# DeFi DNA Risk Intelligence by cp0x: full readings
+
+> DeFi DNA is an open-source, neutral aggregator of DeFi risk intelligence from cp0x. The dashboard shows risk feed coverage for Ethereum mainnet protocols and displays each feed's verbatim assessment, source link and date side by side without computing a composite score. Every value below is quoted verbatim as the feed published it; DeFi DNA computes no score of its own. "No data" means the feed has nothing for that protocol, which is not a signal.
+
+Data collected: 2026-12-24T12:35:00.429Z
+Index: https://defidna.io/llms.txt
+
+## Risk feeds
+
+### Credora
+
+- Topic: Vault ratings
+- Assesses: vault
+- What it publishes: DeFi credit ratings (A+ to D) and the annualized Probability of Significant Loss for individual vaults, published per vault with the curator and the rating type (commissioned or indicative).
+- Website: https://www.credora.network
+- Methodology: https://www.credora.network/docs/methodologies/defi-rating-scale/
+
+### DeFiPunk’d
+
+- Topic: Risk dimensions
+- Assesses: deployment
+- What it publishes: Five risk dimensions adapted from DeFiScan v2 — Control, Ability to exit, Autonomy, Open Access and Verifiability — each graded green, orange or red by a quorum of independent LLM runs (DEFI@home) or a deterministic heuristic, gray where no grade has been earned yet; plus a tier (wood to gold) for review depth, which DeFiPunk’d states is not a safety signal.
+- How DeFi DNA reads its parts: DeFiPunk’d grades each slice green, orange or red, and its methodology (“What each slice checks”) describes green and red as the two ends of every slice’s scale. Green reads as positive, orange as neutral, red as negative; a gray slice (“unknown”, no grade earned yet) is not coloured. “Tentative” stays in the value next to the colour.
+- Website: https://defipunkd.com
+- Methodology: https://defipunkd.com/methodology
+
+### DeFiScan
+
+- Topic: Decentralization
+- Assesses: deployment
+- What it publishes: On-chain admin rights and dependencies: who can change contracts and how much capital those powers reach.
+- Website: https://www.defiscan.info
+- Methodology: https://docs.defiscan.info/researchers/methodology
+
+### DeFi Scoring
+
+- Topic: Protocol score
+- Assesses: protocol
+- What it publishes: Protocol risk score with Trust, Liveness and Security pillars, plus a colour band.
+- How DeFi DNA reads its scale: DeFi Scoring publishes a colour band with every score: green (80–100), yellow (50–79) or red (0–49). Its own colour is shown.
+- Website: https://defiscoring.com
+- Methodology: https://defiscoring.com/methodology/
+
+### DeFi Sentinel
+
+- Topic: Protocol rating
+- Assesses: protocol
+- What it publishes: A protocol rating from AAA to C with a score out of 100, weighted across five fields — smart contract and technical risk, economic design and market risk, governance and centralization, sustainability and competitive position, reputation and social trust — for the protocol as a whole, across its chains and versions.
+- How DeFi DNA reads its scale: DeFi Sentinel’s API documentation describes each grade: AAA “Institutional grade, highest safety”, AA “Very low risk, strong fundamentals”, A “Low risk, solid protocol”, BBB “Moderate risk, generally safe”, BB “Elevated risk, use with caution”, B “High risk”, CCC “Very high risk”, CC “Near-distressed”, C “Distressed / critical issues”, D “In default or post-exploit”. AAA–A read as positive, BBB as neutral, BB–D as negative.
+- Website: https://defisentinel.org
+- Methodology: https://defisentinel.org/research/methodology-rating-defi-protocols
+
+### ETHBEAT
+
+- Topic: Liquid staking risks
+- Assesses: protocol
+- What it publishes: Liquid staking risk comparison: six cells per protocol — minting, node operators, backing, oracle, exit and upgrades — each a short reading of who can do what, with ETHBEAT’s own sentiment (good, neutral or warning) for the cell.
+- How DeFi DNA reads its parts: ETHBEAT publishes a sentiment with every cell of its liquid staking risk comparison — good, neutral or warning — and colours the cell by it. The sentiment is the last word of each cell here; good reads as positive, neutral as neutral, warning as negative.
+- Website: https://ethbeat.org/defi/liquid-staking
+- Methodology: https://ethbeat.org/defi/liquid-staking
+
+### ETHBEAT CROPS
+
+- Topic: CROPS review
+- Assesses: protocol
+- What it publishes: CROPS review of a protocol: four properties — censorship resistance, open source, privacy, security — each rated good, medium (warning) or bad in ETHBEAT’s judgment, with the points that hold, what is missing and what was not reviewed; every review is attested onchain with its date.
+- How DeFi DNA reads its parts: ETHBEAT rates each CROPS property with a sentiment its API publishes as good, warning or bad; its guide reads them as “Good: The property holds”, “Medium: The property mostly holds, but something is missing” and “Bad: The property does not hold in practice”. A property marked neutral is either not reviewed or, for privacy, “fully transparent”, and stays uncoloured.
+- Website: https://ethbeat.org/crops
+- Methodology: https://ethbeat.org/crops
+
+### Foreshock
+
+- Topic: Risk score
+- Assesses: protocol
+- What it publishes: Independent protocol risk score from 0, the safest reading, to 100, the riskiest, built from nine categories of evidence — audit history, incidents, dependencies, code, governance, TVL profile, team, bug bounty, age — with a fixed band and the date of the reading.
+- How DeFi DNA reads its scale: Foreshock scores from 0, the safest reading, to 100, the riskiest. DeFi DNA reads the score in thirds on its one colour scale: below 33 as positive, from 33 as neutral, from 66 as negative. Foreshock’s own band stays in the value: Elevated at 50 or above, Moderate below. A Low-signal score, where too little of the weight is evidenced, gives no reading.
+- Website: https://foreshock.tech/categories
+- Methodology: https://foreshock.tech/foreshock-methodology-summary.pdf
+
+### Philidor Analytics
+
+- Topic: Vault risk
+- Assesses: vault
+- What it publishes: Vault-level resilience scores (0-10, tiers Edge / Core / Prime) for individual Ethereum vaults.
+- Website: https://analytics.philidor.io
+- Methodology: https://docs.philidor.io/docs/methodology
+
+### pigi.finance
+
+- Topic: Protocol Risk · Vault Risk
+- Assesses: vault-protocol
+- What it publishes: Cumulative protocol ratings: a 0–100 score (higher = safer) and a band A–F per protocol node, published as 0.6 × pigi’s rating of the node plus 0.4 × the TVL-weighted mean of the scores of the rated vaults that deposit into it.
+- How DeFi DNA reads its scale: pigi grades A to F and describes each band: A “strongest structural safety”, B “sound design with limited, identified weaknesses”, C “meaningful structural or operational concerns”, D “serious weaknesses or an active red flag”, F “failing”. A–B read as positive, C as neutral, D–F as negative.
+- Website: https://pigi.finance
+- Methodology: https://app.pigi.finance/risk
+
+## Protocols
+
+### Aave v3
+
+Pooled lending markets: the Core, Prime, Lido and Horizon instances of Aave v3 on Ethereum mainnet.
+Category: lending
+Page: https://defidna.io/protocol/aave-v3
+
+- DeFiPunk’d: Control: orange · Ability to exit: red · Autonomy: orange · Open Access: orange · Verifiability: green (all tentative)
+  - Source: https://defipunkd.com/protocol/aave-v3
+  - Control: tentative orange
+  - Ability to exit: tentative red
+  - Autonomy: tentative orange
+  - Open Access: tentative orange
+  - Verifiability: tentative green
+- DeFiScan: 2 EOAs with permissioned access · 10 multisigs with permissioned access · 43 external vendors
+  - Assessed: 2026-05-06
+  - Source: https://www.defiscan.info/protocol/aave-v3
+  - Admins: 33
+  - Contracts: 494
+  - Permissioned functions: 1208
+  - Capital at risk: $49.0M
+  - Token value at risk: $20.04B
+  - Dependencies: 163
+  - Verified coverage: 100%
+- DeFi Scoring: 43 · red
+  - Assessed: 2026-12-23
+  - Source: https://defiscoring.com/protocols/aave-v3
+  - Trust: 50
+  - Liveness: 75
+- DeFi Sentinel: AAA · 97/100
+  - Assessed: 2026-09-16
+  - Source: https://defisentinel.org/protocols/aave
+  - Active risk alerts: 2 · high 0 · medium 1 · low 1
+  - Audit status: Audited
+  - Badges: Audited · Verified · Blue Chip
+  - Rated: 2026-04-29
+- Foreshock: 40.8 · Moderate
+  - Assessed: 2026-09-24
+  - Source: https://foreshock.tech/library/aave-v3?src=defidna&utm_source=defidna
+- Philidor Analytics: 38 vaults rated
+  - Assessed: 2026-12-24
+  - Source: https://analytics.philidor.io/protocols/aave
+  - Aave Ethereum WETH: Prime 8.89
+  - Aave Ethereum USDC: Prime 9.04
+  - Aave Ethereum USDT: Prime 8.88
+  - Aave Ethereum weETH: Core 7.90
+  - Aave Ethereum wstETH: Prime 8.89
+  - Aave Ethereum WBTC: Prime 8.86
+  - Aave Ethereum cbBTC: Prime 8.91
+  - Aave Ethereum USDe: Core 7.90
+  - Aave Ethereum sUSDe: Core 7.90
+  - Aave Ethereum GHO: Prime 8.86
+- pigi.finance: C 67.32/100
+  - Assessed: 2026-12-24
+  - Source: https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id
+  - Node rating: 62/100
+  - Vault score, TVL-weighted: 75.3
+  - Weights: node 0.6 · vaults 0.4
+- No data: Credora, ETHBEAT, ETHBEAT CROPS
+
+### Aave v4
+
+The Aave v4 deployment.
+Category: lending
+Page: https://defidna.io/protocol/aave-v4
+
+- DeFi Scoring: 43 · red
+  - Assessed: 2026-12-23
+  - Source: https://defiscoring.com/protocols/aave-v4
+  - Trust: 50
+  - Liveness: 75
+- DeFi Sentinel: AAA · 97/100
+  - Assessed: 2026-09-16
+  - Source: https://defisentinel.org/protocols/aave
+  - Active risk alerts: 2 · high 0 · medium 1 · low 1
+  - Audit status: Audited
+  - Badges: Audited · Verified · Blue Chip
+  - Rated: 2026-04-29
+- Foreshock: 39 · Moderate
+  - Assessed: 2026-09-06
+  - Source: https://foreshock.tech/library/aave-v4?src=defidna&utm_source=defidna
+- Philidor Analytics: 43 vaults rated
+  - Assessed: 2026-12-24
+  - Source: https://analytics.philidor.io/protocols/aave
+  - Aave V4 RLUSD Yield RLUSD: Core 7.90
+  - Aave V4 Main USDC: Prime 8.29
+  - Aave V4 Main WETH: Prime 8.12
+  - Aave V4 Main wstETH: Prime 8.12
+  - Aave V4 Etherfi weETH: Core 7.90
+  - Aave V4 Main WBTC: Prime 8.10
+  - Aave V4 RLUSD Yield USDe: Core 7.66
+  - Aave V4 Maple SyrupUSDG syrupUSDG: Edge 4.90
+  - Aave V4 Main USDG: Core 7.90
+  - Aave V4 Maple SyrupUSDG USDG: Core 7.75
+- pigi.finance: C 57.91/100
+  - Assessed: 2026-12-24
+  - Source: https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id
+  - Node rating: 52/100
+  - Vault score, TVL-weighted: 66.78
+  - Weights: node 0.6 · vaults 0.4
+- No data: Credora, DeFiPunk’d, DeFiScan, ETHBEAT, ETHBEAT CROPS
+
+### Balancer v2
+
+Weighted and custom-curve AMM pools, the v2 vault architecture.
+Category: dex
+Page: https://defidna.io/protocol/balancer-v2
+
+- DeFi Scoring: 43 · red
+  - Assessed: 2026-12-23
+  - Source: https://defiscoring.com/protocols/balancer-v2
+  - Trust: 50
+  - Liveness: 75
+- DeFi Sentinel: A · 78/100
+  - Assessed: 2026-10-13
+  - Source: https://defisentinel.org/protocols/balancer
+  - Active risk alerts: 7 · high 1 · medium 3 · low 3
+  - Audit status: Audited
+  - Badges: Audited · Verified · Has Risk Alert · Winding Down
+  - Rated: 2026-05-21
+- Foreshock: 50.3 · Elevated
+  - Assessed: 2026-09-06
+  - Source: https://foreshock.tech/library/balancer-v2?src=defidna&utm_source=defidna
+- No data: Credora, DeFiPunk’d, DeFiScan, ETHBEAT, ETHBEAT CROPS, Philidor Analytics, pigi.finance
+
+### Balancer v3
+
+The Balancer v3 pools and hooks architecture.
+Category: dex
+Page: https://defidna.io/protocol/balancer-v3
+
+- DeFiPunk’d: Control: orange · Ability to exit: orange · Autonomy: red · Open Access: unknown · Verifiability: orange (all tentative)
+  - Source: https://defipunkd.com/protocol/balancer-v3
+  - Control: tentative orange (2/3 models submitted)
+  - Ability to exit: tentative orange
+  - Autonomy: tentative red (2/3 models submitted)
+  - Open Access: tentative unknown (2/3 models submitted)
+  - Verifiability: tentative orange
+- DeFi Scoring: 23 · red
+  - Assessed: 2026-12-23
+  - Source: https://defiscoring.com/protocols/balancer-v3
+  - Trust: 0
+  - Liveness: 75
+- DeFi Sentinel: A · 78/100
+  - Assessed: 2026-10-13
+  - Source: https://defisentinel.org/protocols/balancer
+  - Active risk alerts: 7 · high 1 · medium 3 · low 3
+  - Audit status: Audited
+  - Badges: Audited · Verified · Has Risk Alert · Winding Down
+  - Rated: 2026-05-21
+- Foreshock: 32 · Moderate
+  - Assessed: 2026-12-15
+  - Source: https://foreshock.tech/library/balancer-v3?src=defidna&utm_source=defidna
+- No data: Credora, DeFiScan, ETHBEAT, ETHBEAT CROPS, Philidor Analytics, pigi.finance
+
+### Compound v3
+
+Comet markets: one borrowable asset per market.
+Category: lending
+Page: https://defidna.io/protocol/compound-v3
+
+- DeFiScan: 2 external vendors
+  - Assessed: 2026-05-06
+  - Source: https://www.defiscan.info/protocol/compound-v3
+  - Admins: 1
+  - Contracts: 40
+  - Permissioned functions: 82
+  - Capital at risk: $987.0M
+  - Token value at risk: $0
+  - Dependencies: 5
+  - Verified coverage: 100%
+- DeFi Sentinel: AAA · 94/100
+  - Assessed: 2026-09-16
+  - Source: https://defisentinel.org/protocols/compound
+  - Active risk alerts: 4 · high 0 · medium 2 · low 2
+  - Audit status: Audited
+  - Badges: Audited · Verified
+  - Rated: 2026-05-15
+- Foreshock: 44 · Moderate
+  - Assessed: 2026-09-06
+  - Source: https://foreshock.tech/library/compound-v3?src=defidna&utm_source=defidna
+- Philidor Analytics: 6 vaults rated
+  - Assessed: 2026-12-24
+  - Source: https://analytics.philidor.io/protocols/compound
+  - Compound V3 USDC: Core 7.50
+  - Compound V3 USDT: Core 7.50
+  - Compound V3 WETH: Prime 8.25
+  - Compound V3 WBTC: Prime 8.72
+  - Compound V3 USDS: Core 7.90
+  - Compound V3 wstETH: Prime 8.24
+- No data: Credora, DeFiPunk’d, DeFi Scoring, ETHBEAT, ETHBEAT CROPS, pigi.finance
+
+### Compound v2
+
+The cToken-era pooled lending markets.
+Category: lending
+Page: https://defidna.io/protocol/compound-v2
+
+- DeFi Scoring: 43 · red
+  - Assessed: 2026-12-23
+  - Source: https://defiscoring.com/protocols/compound-v2
+  - Trust: 50
+  - Liveness: 75
+- DeFi Sentinel: AAA · 94/100
+  - Assessed: 2026-09-16
+  - Source: https://defisentinel.org/protocols/compound
+  - Active risk alerts: 4 · high 0 · medium 2 · low 2
+  - Audit status: Audited
+  - Badges: Audited · Verified
+  - Rated: 2026-05-15
+- Foreshock: 46.5 · Moderate
+  - Assessed: 2026-09-06
+  - Source: https://foreshock.tech/library/compound-v2?src=defidna&utm_source=defidna
+- No data: Credora, DeFiPunk’d, DeFiScan, ETHBEAT, ETHBEAT CROPS, Philidor Analytics, pigi.finance
+
+### CoW Swap
+
+Batch-auction trading protocol settled by external solvers.
+Category: aggregator
+Page: https://defidna.io/protocol/cowswap
+
+- DeFi Sentinel: A · 76/100
+  - Assessed: 2026-11-06
+  - Source: https://defisentinel.org/protocols/cowswap
+  - Active risk alerts: 9 · high 0 · medium 6 · low 3
+  - Audit status: Audited
+  - Badges: Audited · Verified
+  - Rated: 2026-11-06
+- Foreshock: 53.8 · Elevated
+  - Assessed: 2026-12-15
+  - Source: https://foreshock.tech/library/cowswap?src=defidna&utm_source=defidna
+- No data: Credora, DeFiPunk’d, DeFiScan, DeFi Scoring, ETHBEAT, ETHBEAT CROPS, Philidor Analytics, pigi.finance
+
+### Curve
+
+Stable and crypto AMM pools, the crvUSD markets and the LlamaLend lending markets.
+Category: dex
+Page: https://defidna.io/protocol/curve
+
+- DeFiPunk’d: Curve DEX — green, green, green, green, green (all tentative) · crvUSD — orange, unknown, orange, unknown, green (all tentative)
+  - Source: https://defipunkd.com/protocol/curve-dex
+  - Curve DEX · Control: tentative green
+  - Curve DEX · Ability to exit: tentative green
+  - Curve DEX · Autonomy: tentative green
+  - Curve DEX · Open Access: tentative green
+  - Curve DEX · Verifiability: tentative green
+  - crvUSD · Control: tentative orange (3/3 models submitted)
+  - crvUSD · Ability to exit: tentative unknown (3/3 models submitted)
+  - crvUSD · Autonomy: tentative orange
+  - crvUSD · Open Access: tentative unknown (2/3 models submitted)
+  - crvUSD · Verifiability: tentative green
+- DeFi Sentinel: AA · 88/100
+  - Assessed: 2026-12-11
+  - Source: https://defisentinel.org/protocols/curve
+  - Active risk alerts: 6 · high 1 · medium 3 · low 2
+  - Audit status: Audited
+  - Badges: Audited · Verified
+  - Rated: 2026-05-14
+- Foreshock: 51.8 · Elevated
+  - Assessed: 2026-09-06
+  - Source: https://foreshock.tech/library/curve-dex?src=defidna&utm_source=defidna
+- pigi.finance: C 59/100
+  - Assessed: 2026-10-16
+  - Source: https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id
+  - Node rating: 59/100
+  - Weights: node 1 · vaults 0
+- No data: Credora, DeFiScan, DeFi Scoring, ETHBEAT, ETHBEAT CROPS, Philidor Analytics
+
+### Euler
+
+Modular lending vaults (Euler v2).
+Category: lending
+Page: https://defidna.io/protocol/euler
+
+- DeFi Sentinel: AA · 88/100
+  - Assessed: 2026-10-31
+  - Source: https://defisentinel.org/protocols/euler
+  - Active risk alerts: 6 · high 0 · medium 4 · low 2
+  - Audit status: Audited
+  - Badges: Audited · Verified
+  - Rated: 2026-05-21
+- Foreshock: 48 · Moderate
+  - Assessed: 2026-09-07
+  - Source: https://foreshock.tech/library/euler-v2?src=defidna&utm_source=defidna
+- pigi.finance: C 57.93/100
+  - Assessed: 2026-12-24
+  - Source: https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id
+  - Node rating: 73/100
+  - Vault score, TVL-weighted: 35.33
+  - Weights: node 0.6 · vaults 0.4
+- No data: Credora, DeFiPunk’d, DeFiScan, DeFi Scoring, ETHBEAT, ETHBEAT CROPS, Philidor Analytics
+
+### Fluid
+
+Lending and DEX protocol built on a shared liquidity layer.
+Category: lending
+Page: https://defidna.io/protocol/fluid
+
+- DeFiPunk’d: Control: unknown · Ability to exit: unknown · Autonomy: unknown · Open Access: unknown · Verifiability: green (1 tentative)
+  - Source: https://defipunkd.com/protocol/fluid-dex
+  - Control: unknown
+  - Ability to exit: unknown
+  - Autonomy: unknown
+  - Open Access: unknown
+  - Verifiability: tentative green
+- DeFi Sentinel: AAA · 92/100
+  - Assessed: 2026-10-31
+  - Source: https://defisentinel.org/protocols/fluid
+  - Active risk alerts: 7 · high 0 · medium 3 · low 4
+  - Audit status: Audited
+  - Badges: Audited · Verified · Trending
+  - Rated: 2026-05-21
+- Foreshock: 45.3 · Moderate
+  - Assessed: 2026-09-06
+  - Source: https://foreshock.tech/library/fluid-lending?src=defidna&utm_source=defidna
+- pigi.finance: D 49.01/100
+  - Assessed: 2026-12-24
+  - Source: https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id
+  - Node rating: 50/100
+  - Vault score, TVL-weighted: 47.52
+  - Weights: node 0.6 · vaults 0.4
+- No data: Credora, DeFiScan, DeFi Scoring, ETHBEAT, ETHBEAT CROPS, Philidor Analytics
+
+### Gearbox
+
+Leverage protocol with credit accounts.
+Category: lending
+Page: https://defidna.io/protocol/gearbox
+
+- DeFi Scoring: 50 · yellow
+  - Assessed: 2026-12-23
+  - Source: https://defiscoring.com/protocols/gearbox
+  - Trust: 50
+  - Liveness: 100
+- Foreshock: 45.8 · Moderate
+  - Assessed: 2026-12-10
+  - Source: https://foreshock.tech/library/gearbox?src=defidna&utm_source=defidna
+- pigi.finance: D 48/100
+  - Assessed: 2026-10-16
+  - Source: https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id
+  - Node rating: 48/100
+  - Weights: node 1 · vaults 0
+- No data: Credora, DeFiPunk’d, DeFiScan, DeFi Sentinel, ETHBEAT, ETHBEAT CROPS, Philidor Analytics
+
+### Lido
+
+Liquid staking: stETH and the node-operator set behind it.
+Category: liquid-staking
+Page: https://defidna.io/protocol/lido
+
+- DeFiPunk’d: Control: orange · Ability to exit: orange · Autonomy: orange · Open Access: green · Verifiability: green (all tentative)
+  - Source: https://defipunkd.com/protocol/lido
+  - Control: tentative orange
+  - Ability to exit: tentative orange
+  - Autonomy: tentative orange
+  - Open Access: tentative green
+  - Verifiability: tentative green
+- DeFiScan: 5 multisigs with permissioned access · 1 external vendor
+  - Assessed: 2026-04-28
+  - Source: https://www.defiscan.info/protocol/lido
+  - Admins: 20
+  - Contracts: 256
+  - Permissioned functions: 498
+  - Capital at risk: $115.5M
+  - Token value at risk: $26.66B
+  - Dependencies: 1
+  - Verified coverage: 100%
+- DeFi Sentinel: AAA · 98/100
+  - Assessed: 2026-12-13
+  - Source: https://defisentinel.org/protocols/lido
+  - Active risk alerts: 1 · high 0 · medium 1 · low 0
+  - Audit status: Audited
+  - Badges: Audited · Verified · Bluechip
+  - Rated: 2026-05-02
+- ETHBEAT: Minting: Permissionless · Node operators: Hybrid · Backing: Protocol vault · Oracle: 5 of 9 · Exit: Oracle-gated · Upgrades: Lido DAO
+  - Source: https://ethbeat.org/defi/projects/lido
+  - Minting: Permissionless · gated by DSM 4/6 · good
+  - Node operators: Hybrid · no bond; CSM bonded · neutral
+  - Backing: Protocol vault · creds: protocol · good
+  - Oracle: 5 of 9 · daily · ≤0.075% · warning
+  - Exit: Oracle-gated · daily batches · pausable · warning
+  - Upgrades: Lido DAO · 4d min · stETH veto · neutral
+- Foreshock: 35.3 · Moderate
+  - Assessed: 2026-09-06
+  - Source: https://foreshock.tech/library/lido-liquid-staking?src=defidna&utm_source=defidna
+- pigi.finance: B 82.08/100
+  - Assessed: 2026-12-24
+  - Source: https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id
+  - Node rating: 82/100
+  - Vault score, TVL-weighted: 82.19
+  - Weights: node 0.6 · vaults 0.4
+- No data: Credora, DeFi Scoring, ETHBEAT CROPS, Philidor Analytics
+
+### Liquity v1
+
+The immutable LUSD borrowing protocol.
+Category: lending
+Page: https://defidna.io/protocol/liquity-v1
+
+- DeFiPunk’d: Control: green · Ability to exit: green · Autonomy: green · Open Access: green · Verifiability: green (all tentative)
+  - Source: https://defipunkd.com/protocol/liquity-v1
+  - Control: tentative green
+  - Ability to exit: tentative green
+  - Autonomy: tentative green
+  - Open Access: tentative green
+  - Verifiability: tentative green
+- DeFiScan: 2 external vendors
+  - Assessed: 2026-04-15
+  - Source: https://www.defiscan.info/protocol/liquity-v1
+  - Admins: 0
+  - Contracts: 18
+  - Permissioned functions: 32
+  - Capital at risk: $0
+  - Token value at risk: $0
+  - Dependencies: 2
+  - Verified coverage: 100%
+- DeFi Scoring: 43 · red
+  - Assessed: 2026-12-23
+  - Source: https://defiscoring.com/protocols/liquity-v1
+  - Trust: 50
+  - Liveness: 75
+- DeFi Sentinel: AAA · 95/100
+  - Assessed: 2026-10-20
+  - Source: https://defisentinel.org/protocols/liquity
+  - Active risk alerts: 2 · high 0 · medium 2 · low 0
+  - Audit status: Audited
+  - Badges: Audited · Blue Chip · Immutable
+  - Rated: 2026-05-21
+- Foreshock: 43 · Moderate
+  - Assessed: 2026-09-07
+  - Source: https://foreshock.tech/library/liquity-v1?src=defidna&utm_source=defidna
+- pigi.finance: B 78.96/100
+  - Assessed: 2026-12-24
+  - Source: https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id
+  - Node rating: 78/100
+  - Vault score, TVL-weighted: 80.4
+  - Weights: node 0.6 · vaults 0.4
+- No data: Credora, ETHBEAT, ETHBEAT CROPS, Philidor Analytics
+
+### Liquity v2
+
+BOLD borrowing with user-set interest rates.
+Category: lending
+Page: https://defidna.io/protocol/liquity-v2
+
+- DeFiScan: 3 external vendors
+  - Assessed: 2026-04-15
+  - Source: https://www.defiscan.info/protocol/liquity-v2
+  - Admins: 0
+  - Contracts: 41
+  - Permissioned functions: 115
+  - Capital at risk: $0
+  - Token value at risk: $0
+  - Dependencies: 5
+  - Verified coverage: 100%
+- DeFi Scoring: 43 · red
+  - Assessed: 2026-12-23
+  - Source: https://defiscoring.com/protocols/liquity-v2
+  - Trust: 50
+  - Liveness: 75
+- DeFi Sentinel: AAA · 95/100
+  - Assessed: 2026-10-20
+  - Source: https://defisentinel.org/protocols/liquity
+  - Active risk alerts: 2 · high 0 · medium 2 · low 0
+  - Audit status: Audited
+  - Badges: Audited · Blue Chip · Immutable
+  - Rated: 2026-05-21
+- Foreshock: 41.8 · Moderate
+  - Assessed: 2026-09-30
+  - Source: https://foreshock.tech/library/liquity-v2?src=defidna&utm_source=defidna
+- pigi.finance: B 79.24/100
+  - Assessed: 2026-12-24
+  - Source: https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id
+  - Node rating: 83/100
+  - Vault score, TVL-weighted: 73.6
+  - Weights: node 0.6 · vaults 0.4
+- No data: Credora, DeFiPunk’d, ETHBEAT, ETHBEAT CROPS, Philidor Analytics
+
+### Mellow
+
+Curated vaults across restaking and yield strategies.
+Category: yield
+Page: https://defidna.io/protocol/mellow
+
+- DeFi Scoring: 23 · red
+  - Assessed: 2026-12-23
+  - Source: https://defiscoring.com/protocols/mellow
+  - Trust: 0
+  - Liveness: 75
+- DeFi Sentinel: A · 73/100
+  - Assessed: 2026-12-13
+  - Source: https://defisentinel.org/protocols/mellow-restaking
+  - Active risk alerts: 11 · high 3 · medium 4 · low 4
+  - Audit status: Audited
+  - Badges: Audited · Verified · Restaking
+  - Rated: 2026-07-08
+- Foreshock: 42.5 · Moderate
+  - Assessed: 2026-12-10
+  - Source: https://foreshock.tech/library/mellow-core?src=defidna&utm_source=defidna
+- pigi.finance: F 37.44/100
+  - Assessed: 2026-12-24
+  - Source: https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id
+  - Node rating: 47/100
+  - Vault score, TVL-weighted: 23.11
+  - Weights: node 0.6 · vaults 0.4
+- No data: Credora, DeFiPunk’d, DeFiScan, ETHBEAT, ETHBEAT CROPS, Philidor Analytics
+
+### Morpho Blue
+
+The immutable Morpho Blue market singleton.
+Category: lending
+Page: https://defidna.io/protocol/morpho-blue
+
+- DeFiPunk’d: Control: orange · Ability to exit: green · Autonomy: red · Open Access: orange · Verifiability: green (all tentative)
+  - Source: https://defipunkd.com/protocol/morpho-blue
+  - Control: tentative orange
+  - Ability to exit: tentative green
+  - Autonomy: tentative red (2/3 models submitted)
+  - Open Access: tentative orange (2/3 models submitted)
+  - Verifiability: tentative green
+- DeFi Scoring: 43 · red
+  - Assessed: 2026-12-23
+  - Source: https://defiscoring.com/protocols/morpho-blue
+  - Trust: 50
+  - Liveness: 75
+- DeFi Sentinel: AAA · 93/100
+  - Assessed: 2026-10-31
+  - Source: https://defisentinel.org/protocols/morpho
+  - Active risk alerts: 3 · high 0 · medium 3 · low 0
+  - Audit status: Audited
+  - Badges: Audited · Verified · Trending
+  - Rated: 2026-05-02
+- Foreshock: 29.5 · Moderate
+  - Assessed: 2026-09-23
+  - Source: https://foreshock.tech/library/morpho-blue?src=defidna&utm_source=defidna
+- pigi.finance: B 71.2/100
+  - Assessed: 2026-12-24
+  - Source: https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id
+  - Node rating: 92/100
+  - Vault score, TVL-weighted: 40.01
+  - Weights: node 0.6 · vaults 0.4
+- No data: Credora, DeFiScan, ETHBEAT, ETHBEAT CROPS, Philidor Analytics
+
+### Morpho Vaults
+
+Curator-managed vaults (MetaMorpho v1 and Vault V2) allocating into Morpho Blue markets.
+Category: yield
+Page: https://defidna.io/protocol/morpho-vaults
+
+- Credora: 132 vaults rated
+  - Assessed: 2026-12-24
+  - Source: https://app.credora.network/vaults
+  -  Usual Boosted USDC: B- · PSL 0.047484863745
+  - 0x5e577eFb2807D106e2A8BDDE3fC5FCFffFC9ec13: A · PSL 0.002000000000000004
+  - 3F x Steakhouse USDC: B- · PSL 0.056835674359059056
+  - Api3 dCOMP USDC: A · PSL 0.002000000000000004
+  - Apyx apxUSD: D · PSL 0.9999999650578872
+  - Belem RWA EURCV: B+ · PSL 0.008574650000000017
+  - Bitwise Premium RWA AUSD: B · PSL 0.026139118277174054
+  - CCM YieldWorks RPL: B+ · PSL 0.011000000000000012
+  - Cronos USDC: A · PSL 0.001469095904
+  - CS Reserves: C+ · PSL 0.08510064928640286
+- DeFi Sentinel: AAA · 93/100
+  - Assessed: 2026-10-31
+  - Source: https://defisentinel.org/protocols/morpho
+  - Active risk alerts: 3 · high 0 · medium 3 · low 0
+  - Audit status: Audited
+  - Badges: Audited · Verified · Trending
+  - Rated: 2026-05-02
+- Philidor Analytics: 179 vaults rated
+  - Assessed: 2026-12-24
+  - Source: https://analytics.philidor.io/protocols/morpho
+  - Sentora x Spark RLUSD: Prime 8.53
+  - Paypal USD Main: Core 7.71
+  - Sentora RLUSD Main: Core 7.76
+  - Steakhouse Prime EURCV: Prime 8.51
+  - Steakhouse Prime USDC: Prime 8.58
+  - Gauntlet USDC Prime: Prime 8.60
+  - Sentora Huma PST Main: Edge 4.90
+  - Sentora PRIME Main: Core 7.63
+  - Steakhouse USDT: Prime 8.73
+  - Steakhouse Prime USDT: Prime 8.56
+- pigi.finance: C 58.76/100
+  - Assessed: 2026-12-24
+  - Source: https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id
+  - Node rating: 71/100
+  - Vault score, TVL-weighted: 40.39
+  - Weights: node 0.6 · vaults 0.4
+- No data: DeFiPunk’d, DeFiScan, DeFi Scoring, ETHBEAT, ETHBEAT CROPS, Foreshock
+
+### 1inch
+
+Swap aggregation and routing.
+Category: aggregator
+Page: https://defidna.io/protocol/oneinch
+
+- DeFi Sentinel: AA · 83/100
+  - Assessed: 2026-11-06
+  - Source: https://defisentinel.org/protocols/1inch
+  - Active risk alerts: 7 · high 1 · medium 4 · low 2
+  - Audit status: Audited
+  - Badges: Audited · Verified
+  - Rated: 2026-11-06
+- Foreshock: 48.3 · Moderate
+  - Assessed: 2026-12-10
+  - Source: https://foreshock.tech/library/1inch-swap?src=defidna&utm_source=defidna
+- No data: Credora, DeFiPunk’d, DeFiScan, DeFi Scoring, ETHBEAT, ETHBEAT CROPS, Philidor Analytics, pigi.finance
+
+### Pendle
+
+Yield tokenisation and trading (Pendle v2).
+Category: yield
+Page: https://defidna.io/protocol/pendle
+
+- DeFiPunk’d: Control: orange · Ability to exit: orange · Autonomy: orange · Open Access: green · Verifiability: green (2 tentative)
+  - Source: https://defipunkd.com/protocol/pendle
+  - Control: orange
+  - Ability to exit: tentative orange (3/3 models submitted)
+  - Autonomy: tentative orange
+  - Open Access: green
+  - Verifiability: green
+- DeFi Sentinel: AAA · 94/100
+  - Assessed: 2026-12-13
+  - Source: https://defisentinel.org/protocols/pendle
+  - Active risk alerts: 2 · high 0 · medium 2 · low 0
+  - Audit status: Audited
+  - Badges: Audited · Blue Chip
+  - Rated: 2026-04-28
+- Foreshock: 37.8 · Moderate
+  - Assessed: 2026-09-24
+  - Source: https://foreshock.tech/library/pendle-v2?src=defidna&utm_source=defidna
+- No data: Credora, DeFiScan, DeFi Scoring, ETHBEAT, ETHBEAT CROPS, Philidor Analytics, pigi.finance
+
+### Rocket Pool
+
+Permissionless liquid staking with node-operator bonds.
+Category: liquid-staking
+Page: https://defidna.io/protocol/rocketpool
+
+- DeFiPunk’d: Control: orange · Ability to exit: green · Autonomy: orange · Open Access: green · Verifiability: green
+  - Source: https://defipunkd.com/protocol/rocket-pool
+  - Control: orange
+  - Ability to exit: green
+  - Autonomy: orange
+  - Open Access: green
+  - Verifiability: green
+- DeFi Sentinel: AA · 88/100
+  - Assessed: 2026-10-31
+  - Source: https://defisentinel.org/protocols/rocket-pool
+  - Active risk alerts: 5 · high 0 · medium 2 · low 3
+  - Audit status: Audited
+  - Badges: Audited · Verified · Bluechip
+  - Rated: 2026-05-21
+- ETHBEAT: Minting: Permissionless · Node operators: Permissionless · Backing: Minipools · Oracle: 5 of 9 · Exit: Burn from buffer · Upgrades: Oracle DAO (5/9)
+  - Source: https://ethbeat.org/defi/projects/rocketpool
+  - Minting: Permissionless · ungated FIFO queue · good
+  - Node operators: Permissionless · ETH bond · good
+  - Backing: Minipools · creds: minipool · good
+  - Oracle: 5 of 9 · daily · ≤2% · warning
+  - Exit: Burn from buffer · instant · no pause · good
+  - Upgrades: Oracle DAO (5/9) · 14d · council veto · warning
+- Foreshock: 53.3 · Elevated
+  - Assessed: 2026-09-06
+  - Source: https://foreshock.tech/library/rocket-pool?src=defidna&utm_source=defidna
+- No data: Credora, DeFiScan, DeFi Scoring, ETHBEAT CROPS, Philidor Analytics, pigi.finance
+
+### Spark
+
+SparkLend, Spark Savings and the Liquidity Layer.
+Category: lending
+Page: https://defidna.io/protocol/spark
+
+- Credora: 6 vaults rated
+  - Assessed: 2026-12-21
+  - Source: https://app.credora.network/vaults
+  - Savings ETH: A · PSL 0.0036
+  - Savings PYUSD: A · PSL 0.0036
+  - Savings USDC: A- · PSL 0.0049
+  - Savings USDS: A- · PSL 0.0054
+  - Savings USDT: A · PSL 0.0033
+  - Staked USDS: B- · PSL 0.0509
+- DeFiPunk’d: Control: orange · Ability to exit: red · Autonomy: red · Open Access: orange · Verifiability: green (all tentative)
+  - Source: https://defipunkd.com/protocol/sparklend
+  - Control: tentative orange (2/3 models submitted)
+  - Ability to exit: tentative red
+  - Autonomy: tentative red
+  - Open Access: tentative orange (2/3 models submitted)
+  - Verifiability: tentative green
+- DeFiScan: 4 multisigs with permissioned access · 8 external vendors
+  - Assessed: 2026-04-23
+  - Source: https://www.defiscan.info/protocol/spark
+  - Admins: 10
+  - Contracts: 102
+  - Permissioned functions: 201
+  - Capital at risk: $5.67B
+  - Token value at risk: $249.4M
+  - Dependencies: 23
+  - Verified coverage: 100%
+- DeFi Sentinel: AAA · 94/100
+  - Assessed: 2026-09-16
+  - Source: https://defisentinel.org/protocols/spark
+  - Active risk alerts: 3 · high 0 · medium 2 · low 1
+  - Audit status: Audited
+  - Badges: Audited · Verified
+  - Rated: 2026-05-08
+- Foreshock: 49.8 · Moderate
+  - Assessed: 2026-09-06
+  - Source: https://foreshock.tech/library/sparklend?src=defidna&utm_source=defidna
+- Philidor Analytics: 19 vaults rated
+  - Assessed: 2026-12-24
+  - Source: https://analytics.philidor.io/protocols/spark
+  - USDS Savings Vault: Core 7.90
+  - SparkLend wstETH: Prime 8.74
+  - SparkLend WETH: Prime 8.89
+  - Spark Savings USDT: Prime 8.42
+  - SparkLend USDS: Core 7.90
+  - SparkLend DAI: Prime 8.90
+  - SparkLend USDT: Prime 8.15
+  - Spark Savings USDC: Prime 8.74
+  - DAI Savings Vault: Prime 8.63
+  - SparkLend PYUSD: Prime 8.91
+- pigi.finance: B 79.08/100
+  - Assessed: 2026-12-24
+  - Source: https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id
+  - Node rating: 80/100
+  - Vault score, TVL-weighted: 77.71
+  - Weights: node 0.6 · vaults 0.4
+- No data: DeFi Scoring, ETHBEAT, ETHBEAT CROPS
+
+### Uniswap v2
+
+The constant-product AMM pools.
+Category: dex
+Page: https://defidna.io/protocol/uniswap-v2
+
+- DeFiScan: Fully autonomous protocol
+  - Assessed: 2026-04-16
+  - Source: https://www.defiscan.info/protocol/uniswap-v2
+  - Admins: 2
+  - Contracts: 12
+  - Permissioned functions: 2
+  - Capital at risk: $900.5M
+  - Token value at risk: $179.7M
+  - Dependencies: 0
+  - Verified coverage: 100%
+- DeFi Scoring: 43 · red
+  - Assessed: 2026-12-23
+  - Source: https://defiscoring.com/protocols/uniswap-v2
+  - Trust: 50
+  - Liveness: 75
+- DeFi Sentinel: AAA · 99/100
+  - Assessed: 2026-10-31
+  - Source: https://defisentinel.org/protocols/uniswap
+  - Active risk alerts: 1 · high 0 · medium 1 · low 0
+  - Audit status: Audited
+  - Badges: Audited · Verified · Blue Chip
+  - Rated: 2026-05-03
+- ETHBEAT CROPS: Censorship resistance: good · Open source: good · Privacy: neutral · fullyTransparent · Security: good
+  - Assessed: 2026-11-18
+  - Source: https://ethbeat.org/defi/projects/uniswapv2
+  - Censorship resistance: good
+  - Open source: good
+  - Privacy: neutral · fullyTransparent
+  - Security: good
+- Foreshock: 38.5 · Moderate
+  - Assessed: 2026-09-06
+  - Source: https://foreshock.tech/library/uniswap-v2?src=defidna&utm_source=defidna
+- Philidor Analytics: 8 vaults rated
+  - Assessed: 2026-12-24
+  - Source: https://analytics.philidor.io/protocols/uniswap
+  - Uniswap V2 USDC/WETH: Prime 8.57
+  - Uniswap V2 WETH/USDT: Prime 8.41
+  - Uniswap V2 DAI/WETH: Prime 8.52
+  - Uniswap V2 WBTC/WETH: Prime 8.39
+  - Uniswap V2 USDC/USDT: Prime 8.56
+  - Uniswap V2 UNI/WETH: Core 7.80
+  - Uniswap V2 DAI/USDC: Prime 8.67
+  - Uniswap V2 LINK/WETH: Core 7.90
+- No data: Credora, DeFiPunk’d, ETHBEAT, pigi.finance
+
+### Uniswap v3
+
+Concentrated-liquidity AMM pools.
+Category: dex
+Page: https://defidna.io/protocol/uniswap-v3
+
+- DeFiScan: Fully autonomous protocol
+  - Assessed: 2026-04-19
+  - Source: https://www.defiscan.info/protocol/uniswap-v3
+  - Admins: 2
+  - Contracts: 12
+  - Permissioned functions: 34
+  - Capital at risk: $949.7M
+  - Token value at risk: $179.7M
+  - Dependencies: 0
+  - Verified coverage: 100%
+- DeFi Scoring: 43 · red
+  - Assessed: 2026-12-23
+  - Source: https://defiscoring.com/protocols/uniswap-v3
+  - Trust: 50
+  - Liveness: 75
+- DeFi Sentinel: AAA · 99/100
+  - Assessed: 2026-10-31
+  - Source: https://defisentinel.org/protocols/uniswap
+  - Active risk alerts: 1 · high 0 · medium 1 · low 0
+  - Audit status: Audited
+  - Badges: Audited · Verified · Blue Chip
+  - Rated: 2026-05-03
+- ETHBEAT CROPS: Censorship resistance: good · Open source: good · Privacy: neutral · fullyTransparent · Security: good
+  - Assessed: 2026-11-18
+  - Source: https://ethbeat.org/defi/projects/uniswapv3
+  - Censorship resistance: good
+  - Open source: good
+  - Privacy: neutral · fullyTransparent
+  - Security: good
+- Foreshock: 44 · Moderate
+  - Assessed: 2026-09-06
+  - Source: https://foreshock.tech/library/uniswap-v3?src=defidna&utm_source=defidna
+- Philidor Analytics: 69 vaults rated
+  - Assessed: 2026-12-24
+  - Source: https://analytics.philidor.io/protocols/uniswap
+  - Uniswap V3 USDC/WETH 0.05%: Prime 8.72
+  - Uniswap V3 USDC/WETH 0.3%: Prime 8.72
+  - Uniswap V3 WETH/USDT 0.3%: Prime 8.56
+  - Uniswap V3 WBTC/WETH 0.3%: Prime 8.54
+  - Uniswap V3 WBTC/USDC 0.3%: Prime 8.69
+  - Uniswap V3 WBTC/WETH 0.05%: Prime 8.54
+  - Uniswap V3 WETH/USDT 0.05%: Prime 8.56
+  - Uniswap V3 USDC/USDT 0.01%: Prime 8.71
+  - Uniswap V3 LINK/WETH 0.3%: Core 7.90
+  - Uniswap V3 WBTC/USDT 0.3%: Prime 8.52
+- pigi.finance: A 85.25/100
+  - Assessed: 2026-12-24
+  - Source: https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id
+  - Node rating: 92/100
+  - Vault score, TVL-weighted: 75.13
+  - Weights: node 0.6 · vaults 0.4
+- No data: Credora, DeFiPunk’d, ETHBEAT
+
+### Uniswap v4
+
+Singleton AMM with hooks.
+Category: dex
+Page: https://defidna.io/protocol/uniswap-v4
+
+- DeFiPunk’d: Control: green · Ability to exit: green · Autonomy: green · Open Access: green · Verifiability: green (all tentative)
+  - Source: https://defipunkd.com/protocol/uniswap-v4
+  - Control: tentative green
+  - Ability to exit: tentative green
+  - Autonomy: tentative green
+  - Open Access: tentative green
+  - Verifiability: tentative green
+- DeFi Scoring: 43 · red
+  - Assessed: 2026-12-23
+  - Source: https://defiscoring.com/protocols/uniswap-v4
+  - Trust: 50
+  - Liveness: 75
+- DeFi Sentinel: AAA · 99/100
+  - Assessed: 2026-10-31
+  - Source: https://defisentinel.org/protocols/uniswap
+  - Active risk alerts: 1 · high 0 · medium 1 · low 0
+  - Audit status: Audited
+  - Badges: Audited · Verified · Blue Chip
+  - Rated: 2026-05-03
+- Foreshock: 41 · Moderate
+  - Assessed: 2026-09-06
+  - Source: https://foreshock.tech/library/uniswap-v4?src=defidna&utm_source=defidna
+- Philidor Analytics: 39 vaults rated
+  - Assessed: 2026-12-24
+  - Source: https://analytics.philidor.io/protocols/uniswap
+  - Uniswap V4 ETH/WBTC 0.05%: Core 7.90
+  - Uniswap V4 ETH/USDC 0.05%: Core 7.90
+  - Uniswap V4 ETH/USDC 0.3%: Core 7.90
+  - Uniswap V4 ETH/LINK 0.3%: Core 7.69
+  - Uniswap V4 ETH/USDT 0.3%: Core 7.90
+  - Uniswap V4 WBTC/cbBTC 0.005%: Prime 8.61
+  - Uniswap V4 ETH/USDT 0.05%: Core 7.90
+  - Uniswap V4 ETH/WBTC 0.3%: Core 7.90
+  - Uniswap V4 WBTC/USDC 0.3%: Prime 8.74
+  - Uniswap V4 WBTC/USDT 0.3%: Prime 8.58
+- pigi.finance: B 80.01/100
+  - Assessed: 2026-12-24
+  - Source: https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id
+  - Node rating: 81/100
+  - Vault score, TVL-weighted: 78.53
+  - Weights: node 0.6 · vaults 0.4
+- No data: Credora, DeFiScan, ETHBEAT, ETHBEAT CROPS
+
+### Yearn
+
+Automated yield vaults (v2 and v3) and the yETH pool of liquid staking tokens.
+Category: yield
+Page: https://defidna.io/protocol/yearn
+
+- DeFi Sentinel: AA · 86/100
+  - Assessed: 2026-10-31
+  - Source: https://defisentinel.org/protocols/yearn
+  - Active risk alerts: 6 · high 1 · medium 3 · low 2
+  - Audit status: Audited
+  - Badges: Audited · Blue Chip
+  - Rated: 2026-05-21
+- Foreshock: 55.3 · Elevated
+  - Assessed: 2026-09-06
+  - Source: https://foreshock.tech/library/yearn-finance?src=defidna&utm_source=defidna
+- Philidor Analytics: 55 vaults rated
+  - Assessed: 2026-12-24
+  - Source: https://analytics.philidor.io/protocols/yearn
+  - USDS-1 yVault: Core 7.90
+  - Spark USDS Compounder: Core 7.90
+  - USDC-1 yVault: Prime 8.66
+  - USD yVault: Prime 8.56
+  - Yearn BOLD: Core 7.84
+  - Staked yBOLD: Edge 4.90
+  - WETH-1 yVault: Prime 8.36
+  - WETH-2 yVault: Prime 8.36
+  - DAI-1 yVault: Prime 8.55
+  - USDT-1 yVault: Prime 8.34
+- pigi.finance: D 51.7/100
+  - Assessed: 2026-12-24
+  - Source: https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id
+  - Node rating: 47/100
+  - Vault score, TVL-weighted: 58.74
+  - Weights: node 0.6 · vaults 0.4
+- No data: Credora, DeFiPunk’d, DeFiScan, DeFi Scoring, ETHBEAT, ETHBEAT CROPS
+
+### 0x / Matcha
+
+Exchange routing and the Matcha front end.
+Category: aggregator
+Page: https://defidna.io/protocol/zerox
+
+- DeFi Sentinel: AA · 86/100
+  - Assessed: 2026-11-06
+  - Source: https://defisentinel.org/protocols/0x-protocol
+  - Active risk alerts: 7 · high 1 · medium 4 · low 2
+  - Audit status: Audited
+  - Badges: Audited · Verified · Immutable Core
+  - Rated: 2026-11-06
+- Foreshock: 40.8 · Moderate
+  - Assessed: 2026-12-15
+  - Source: https://foreshock.tech/library/0x?src=defidna&utm_source=defidna
+- No data: Credora, DeFiPunk’d, DeFiScan, DeFi Scoring, ETHBEAT, ETHBEAT CROPS, Philidor Analytics, pigi.finance

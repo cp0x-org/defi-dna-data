@@ -528,7 +528,7 @@
         {
           "name": "Vault score, TVL-weighted",
           "value": "80.4",
-          "description": "The mean of pigi’s latest scores of the 1 rated Ethereum vault(s) that deposit into liquity-v1-protocol, weighted by their 30-day average TVL ($5.9M in all). Weight in the score: 0.4. Vaults by band: A 0, B 1, C 0, D 0, F 0."
+          "description": "The mean of pigi’s latest scores of the 1 rated Ethereum vault(s) that deposit into liquity-v1-protocol, weighted by their 30-day average TVL ($5.8M in all). Weight in the score: 0.4. Vaults by band: A 0, B 1, C 0, D 0, F 0."
         },
         {
           "name": "Weights",
@@ -536,7 +536,7 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2026-12-23",
+      "updatedAt": "2026-12-24",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: liquity-v1-protocol. Vault score counts Ethereum vaults only.",
       "blocks": [
@@ -581,8 +581,8 @@
               "protocol": "Liquity v1",
               "band": "B",
               "score": 80.4,
-              "tvl": 5858759,
-              "scored": "2026-12-23"
+              "tvl": 5848579,
+              "scored": "2026-12-24"
             }
           ]
         },
@@ -595,7 +595,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-23T12:26:00.560Z"
+      "since": "2026-12-24T12:35:00.429Z"
     }
   }
 }
