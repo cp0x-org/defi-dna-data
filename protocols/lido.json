@@ -1028,18 +1028,18 @@
           "items": [
             {
               "name": "TVL",
-              "value": "$14.74B",
+              "value": "$15.16B",
               "description": "As ETHBEAT reads it."
             },
             {
               "name": "Share of staked ETH",
               "value": "21.73%",
-              "description": "As of 2026-12-28."
+              "description": "As of 2026-12-29."
             },
             {
               "name": "Rate-implied yield",
-              "value": "2.77%",
-              "description": "As of 2026-12-29."
+              "value": "2.78%",
+              "description": "As of 2026-12-30."
             },
             {
               "name": "Tokens",
@@ -1049,7 +1049,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-29T22:44:25.844Z"
+      "since": "2026-12-30T12:55:51.186Z"
     },
     "ethbeat-crops": {
       "status": "none",
@@ -1104,7 +1104,7 @@
         {
           "name": "Vault score, TVL-weighted",
           "value": "82.21",
-          "description": "The mean of pigi’s latest scores of the 4 rated Ethereum vault(s) that deposit into lido-protocol, weighted by their 30-day average TVL ($14.78B in all). Weight in the score: 0.4. Vaults by band: A 0, B 1, C 0, D 1, F 2."
+          "description": "The mean of pigi’s latest scores of the 4 rated Ethereum vault(s) that deposit into lido-protocol, weighted by their 30-day average TVL ($14.74B in all). Weight in the score: 0.4. Vaults by band: A 0, B 1, C 0, D 1, F 2."
         },
         {
           "name": "Weights",
@@ -1112,7 +1112,7 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2026-12-29",
+      "updatedAt": "2026-12-30",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: lido-protocol. Vault score counts Ethereum vaults only.",
       "blocks": [
@@ -1157,8 +1157,8 @@
               "protocol": "Lido",
               "band": "B",
               "score": 83.3,
-              "tvl": 14516215960,
-              "scored": "2026-12-29"
+              "tvl": 14475621190,
+              "scored": "2026-12-30"
             },
             {
               "name": "Mellow stRATEGY",
@@ -1166,8 +1166,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 132386053,
-              "scored": "2026-12-29"
+              "tvl": 131622142,
+              "scored": "2026-12-30"
             },
             {
               "name": "Lido Earn ETH",
@@ -1175,8 +1175,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 130510734,
-              "scored": "2026-12-29"
+              "tvl": 129886805,
+              "scored": "2026-12-30"
             },
             {
               "name": "Theoriq AlphaVault ETH",
@@ -1184,7 +1184,7 @@
               "protocol": "Mellow",
               "band": "D",
               "score": 41.8,
-              "tvl": 86438,
+              "tvl": 85461,
               "scored": "2026-12-24"
             }
           ]
@@ -1198,7 +1198,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-29T13:39:55.114Z"
+      "since": "2026-12-30T12:55:51.186Z"
     }
   }
 }
