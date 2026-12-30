@@ -2,7 +2,7 @@
 
 > DeFi DNA is an open-source, neutral aggregator of DeFi risk intelligence from cp0x. The dashboard shows risk feed coverage for Ethereum mainnet protocols and displays each feed's verbatim assessment, source link and date side by side without computing a composite score. Every value below is quoted verbatim as the feed published it; DeFi DNA computes no score of its own. "No data" means the feed has nothing for that protocol, which is not a signal.
 
-Data collected: 2026-12-30T12:55:51.186Z
+Data collected: 2026-12-30T22:48:57.844Z
 Index: https://defidna.io/llms.txt
 
 ## Risk feeds
@@ -188,7 +188,7 @@ Page: https://defidna.io/protocol/aave-v4
   - Aave V4 RLUSD Yield USDe: Core 7.66
   - Aave V4 Maple SyrupUSDG syrupUSDG: Edge 4.90
   - Aave V4 Main USDG: Core 7.90
-  - Aave V4 Maple SyrupUSDG USDG: Core 7.75
+  - Aave V4 Maple SyrupUSDG USDG: Core 7.76
 - pigi.finance: C 57.88/100
   - Assessed: 2026-12-30
   - Source: https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id
@@ -203,11 +203,11 @@ Weighted and custom-curve AMM pools, the v2 vault architecture.
 Category: dex
 Page: https://defidna.io/protocol/balancer-v2
 
-- DeFi Scoring: 43 · red
+- DeFi Scoring: 42 · red
   - Assessed: 2026-12-30
   - Source: https://defiscoring.com/protocols/balancer-v2
   - Trust: 50
-  - Liveness: 75
+  - Liveness: 73
 - DeFi Sentinel: A · 78/100
   - Assessed: 2026-10-13
   - Source: https://defisentinel.org/protocols/balancer
@@ -424,11 +424,11 @@ Leverage protocol with credit accounts.
 Category: lending
 Page: https://defidna.io/protocol/gearbox
 
-- DeFi Scoring: 50 · yellow
+- DeFi Scoring: 48 · red
   - Assessed: 2026-12-30
   - Source: https://defiscoring.com/protocols/gearbox
   - Trust: 50
-  - Liveness: 100
+  - Liveness: 93
 - Foreshock: 45.8 · Moderate
   - Assessed: 2026-12-10
   - Source: https://foreshock.tech/library/gearbox?src=defidna&utm_source=defidna
@@ -644,16 +644,16 @@ Curator-managed vaults (MetaMorpho v1 and Vault V2) allocating into Morpho Blue 
 Category: yield
 Page: https://defidna.io/protocol/morpho-vaults
 
-- Credora: 124 vaults rated
+- Credora: 123 vaults rated
   - Assessed: 2026-12-30
   - Source: https://app.credora.network/vaults
   -  Usual Boosted USDC: B- · PSL 0.047504857935
   - 0x5e577eFb2807D106e2A8BDDE3fC5FCFffFC9ec13: A · PSL 0.002000000000000004
-  - 3F x Steakhouse USDC: B- · PSL 0.05865627570280033
-  - Api3 dCOMP USDC: A · PSL 0.002000000000000004
-  - Apyx apxUSD: D · PSL 0.9999999573779598
+  - 3F x Steakhouse USDC: B- · PSL 0.058502012547796294
+  - 3Jane Ecosystem Vault: B- · PSL 0.05777111994384495
+  - Apyx apxUSD: D · PSL 0.9999999512054203
   - Belem RWA EURCV: B+ · PSL 0.008574650000000017
-  - Bitwise Premium RWA AUSD: B · PSL 0.026149533079488776
+  - Bitwise Premium RWA AUSD: B · PSL 0.026149471039105365
   - CCM YieldWorks RPL: B+ · PSL 0.011000000000000012
   - Cronos USDC: A · PSL 0.001469095904
   - CS Reserves: C+ · PSL 0.08510064928640286
@@ -670,8 +670,8 @@ Page: https://defidna.io/protocol/morpho-vaults
   - Sentora x Spark RLUSD: Core 7.40
   - Paypal USD Main: Core 7.72
   - Sentora RLUSD Main: Core 7.58
-  - Steakhouse Prime EURCV: Prime 8.52
-  - Steakhouse Prime USDC: Prime 8.43
+  - Steakhouse Prime EURCV: Prime 8.53
+  - Steakhouse Prime USDC: Prime 8.59
   - Gauntlet USDC Prime: Prime 8.45
   - Sentora Huma PST Main: Edge 4.90
   - Sentora PRIME Main: Edge 4.90
@@ -970,11 +970,11 @@ Page: https://defidna.io/protocol/uniswap-v4
   - Uniswap V4 ETH/USDC 0.3%: Core 7.90
   - Uniswap V4 ETH/WBTC 0.3%: Core 7.90
   - Uniswap V4 WBTC/cbBTC 0.005%: Prime 8.61
-  - Uniswap V4 ETH/USDT 0.3%: Core 7.90
   - Uniswap V4 ETH/UNI 0.3%: Edge 4.90
+  - Uniswap V4 ETH/USDT 0.3%: Core 7.90
   - Uniswap V4 USDC/cbBTC 0.3%: Prime 8.80
   - Uniswap V4 USDC/USDT 0.0008%: Prime 8.76
-  - Uniswap V4 GHO/USDC 0.05%: Prime 8.75
+  - Uniswap V4 GHO/USDC 0.05%: Prime 8.71
 - pigi.finance: B 79.6/100
   - Assessed: 2026-12-30
   - Source: https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id
