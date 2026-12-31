@@ -2,7 +2,7 @@
 
 > DeFi DNA is an open-source, neutral aggregator of DeFi risk intelligence from cp0x. The dashboard shows risk feed coverage for Ethereum mainnet protocols and displays each feed's verbatim assessment, source link and date side by side without computing a composite score. Every value below is quoted verbatim as the feed published it; DeFi DNA computes no score of its own. "No data" means the feed has nothing for that protocol, which is not a signal.
 
-Data collected: 2026-12-31T13:14:14.138Z
+Data collected: 2026-12-31T22:42:27.418Z
 Index: https://defidna.io/llms.txt
 
 ## Risk feeds
@@ -182,7 +182,7 @@ Page: https://defidna.io/protocol/aave-v4
   - Aave V4 RLUSD Yield RLUSD: Core 7.90
   - Aave V4 Main WETH: Prime 8.13
   - Aave V4 Main USDC: Prime 8.30
-  - Aave V4 Main wstETH: Prime 8.14
+  - Aave V4 Main wstETH: Prime 8.13
   - Aave V4 Main WBTC: Prime 8.11
   - Aave V4 Etherfi weETH: Core 7.90
   - Aave V4 RLUSD Yield USDe: Core 7.66
@@ -424,11 +424,11 @@ Leverage protocol with credit accounts.
 Category: lending
 Page: https://defidna.io/protocol/gearbox
 
-- DeFi Scoring: 49 · red
+- DeFi Scoring: 48 · red
   - Assessed: 2026-12-31
   - Source: https://defiscoring.com/protocols/gearbox
   - Trust: 50
-  - Liveness: 97
+  - Liveness: 93
 - Foreshock: 45.8 · Moderate
   - Assessed: 2026-12-10
   - Source: https://foreshock.tech/library/gearbox?src=defidna&utm_source=defidna
@@ -649,9 +649,9 @@ Page: https://defidna.io/protocol/morpho-vaults
   - Source: https://app.credora.network/vaults
   -  Usual Boosted USDC: B- · PSL 0.047508783421
   - 0x5e577eFb2807D106e2A8BDDE3fC5FCFffFC9ec13: A · PSL 0.002000000000000004
-  - 3F x Steakhouse USDC: B- · PSL 0.058502012547796294
-  - 3Jane Ecosystem Vault: B- · PSL 0.05777111994384495
-  - Apyx apxUSD: D · PSL 0.9999999512054203
+  - 3F x Steakhouse USDC: B- · PSL 0.0543560417812332
+  - 3Jane Ecosystem Vault: B- · PSL 0.057770701221145686
+  - Apyx apxUSD: D · PSL 0.9999999508173343
   - Belem RWA EURCV: B+ · PSL 0.008574650000000017
   - Bitwise Premium RWA AUSD: B · PSL 0.026149471039105365
   - CCM YieldWorks RPL: B+ · PSL 0.011000000000000012
@@ -669,9 +669,9 @@ Page: https://defidna.io/protocol/morpho-vaults
   - Source: https://analytics.philidor.io/protocols/morpho
   - Sentora x Spark RLUSD: Core 7.40
   - Paypal USD Main: Core 7.72
-  - Sentora RLUSD Main: Core 7.59
+  - Sentora RLUSD Main: Core 7.58
   - Steakhouse Prime EURCV: Prime 8.53
-  - Steakhouse Prime USDC: Prime 8.57
+  - Steakhouse Prime USDC: Prime 8.58
   - Gauntlet USDC Prime: Prime 8.45
   - Sentora Huma PST Main: Edge 4.90
   - Sentora PRIME Main: Edge 4.90
@@ -814,7 +814,7 @@ Page: https://defidna.io/protocol/spark
   - SparkLend DAI: Prime 8.90
   - SparkLend USDT: Prime 8.15
   - USDC Savings Vault: Prime 8.44
-  - Spark Savings USDC: Prime 8.74
+  - Spark Savings USDC: Prime 8.75
   - DAI Savings Vault: Prime 8.63
 - pigi.finance: B 79.32/100
   - Assessed: 2026-12-31
@@ -840,11 +840,11 @@ Page: https://defidna.io/protocol/uniswap-v2
   - Token value at risk: $179.7M
   - Dependencies: 0
   - Verified coverage: 100%
-- DeFi Scoring: 28 · red
+- DeFi Scoring: 43 · red
   - Assessed: 2026-12-31
   - Source: https://defiscoring.com/protocols/uniswap-v2
   - Trust: 50
-  - Liveness: 25
+  - Liveness: 75
 - DeFi Sentinel: AAA · 99/100
   - Assessed: 2026-10-31
   - Source: https://defisentinel.org/protocols/uniswap
@@ -869,8 +869,8 @@ Page: https://defidna.io/protocol/uniswap-v2
   - Uniswap V2 WETH/USDT: Prime 8.41
   - Uniswap V2 DAI/WETH: Prime 8.52
   - Uniswap V2 WBTC/WETH: Prime 8.39
-  - Uniswap V2 UNI/WETH: Core 7.80
   - Uniswap V2 USDC/USDT: Prime 8.56
+  - Uniswap V2 UNI/WETH: Core 7.80
   - Uniswap V2 DAI/USDC: Prime 8.67
   - Uniswap V2 LINK/WETH: Core 7.90
 - No data: Credora, DeFiPunk’d, ETHBEAT, pigi.finance
@@ -919,12 +919,12 @@ Page: https://defidna.io/protocol/uniswap-v3
   - Uniswap V3 USDC/WETH 0.3%: Prime 8.72
   - Uniswap V3 USDC/WETH 0.05%: Prime 8.72
   - Uniswap V3 WETH/USDT 0.3%: Prime 8.56
-  - Uniswap V3 WBTC/WETH 0.05%: Prime 8.54
   - Uniswap V3 USDC/USDT 0.01%: Prime 8.71
+  - Uniswap V3 WBTC/WETH 0.05%: Prime 8.54
   - Uniswap V3 AUSD/USDC 0.01%: Prime 8.64
   - Uniswap V3 WBTC/WETH 0.3%: Prime 8.54
-  - Uniswap V3 WBTC/USDT 0.05%: Prime 8.52
   - Uniswap V3 WBTC/USDT 0.3%: Prime 8.52
+  - Uniswap V3 WBTC/USDT 0.05%: Prime 8.52
   - Uniswap V3 WETH/USDT 0.05%: Prime 8.56
 - pigi.finance: A 85.4/100
   - Assessed: 2026-12-31
@@ -1003,8 +1003,8 @@ Page: https://defidna.io/protocol/yearn
   - Assessed: 2026-12-31
   - Source: https://analytics.philidor.io/protocols/yearn
   - USDS-1 yVault: Core 7.90
-  - Spark USDS Compounder: Core 7.90
   - USDC-1 yVault: Prime 8.66
+  - Spark USDS Compounder: Core 7.90
   - USD yVault: Prime 8.51
   - Yearn BOLD: Core 7.84
   - Staked yBOLD: Edge 4.90
