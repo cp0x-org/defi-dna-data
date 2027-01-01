@@ -28,10 +28,10 @@
         {
           "name": "Liveness",
           "value": "75",
-          "description": "tvl_change_7d_pct: 2.7"
+          "description": "tvl_change_7d_pct: 1.63"
         }
       ],
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "url": "https://defiscoring.com/protocols/mellow",
       "note": "Pillars marked real: false — Security (Source code unavailable). Sources named by DeFi Scoring: defillama.",
       "blocks": [
@@ -67,7 +67,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-31T22:42:27.418Z"
+      "since": "2027-01-01T13:45:26.694Z"
     },
     "defisentinel": {
       "value": "A · 73/100",
@@ -212,7 +212,7 @@
       "since": "2026-10-11T16:59:48.502Z"
     },
     "pigi": {
-      "value": "F 37.44/100",
+      "value": "F 37.43/100",
       "summary": "Mellow Core — flexible-vaults framework: upgradeable per-vault proxies, Merkle-gated curator, report-priced shares",
       "details": [
         {
@@ -222,8 +222,8 @@
         },
         {
           "name": "Vault score, TVL-weighted",
-          "value": "23.09",
-          "description": "The mean of pigi’s latest scores of the 6 rated Ethereum vault(s) that deposit into mellow-core, weighted by their 30-day average TVL ($369.7M in all). Weight in the score: 0.4. Vaults by band: A 0, B 0, C 0, D 1, F 5."
+          "value": "23.08",
+          "description": "The mean of pigi’s latest scores of the 5 rated Ethereum vault(s) that deposit into mellow-core, weighted by their 30-day average TVL ($368.9M in all). Weight in the score: 0.4. Vaults by band: A 0, B 0, C 0, D 0, F 5. 1 vault(s) left out as stale (no rating for over a week)."
         },
         {
           "name": "Weights",
@@ -231,13 +231,13 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2026-12-31",
+      "updatedAt": "2027-01-01",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: mellow-core. Vault score counts Ethereum vaults only.",
       "blocks": [
         {
           "type": "table",
-          "title": "Vaults (6)",
+          "title": "Vaults (5)",
           "note": "Score out of 100",
           "columns": [
             {
@@ -276,8 +276,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 131094718,
-              "scored": "2026-12-31"
+              "tvl": 131022139,
+              "scored": "2027-01-01"
             },
             {
               "name": "Lido Earn ETH",
@@ -285,8 +285,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 129408474,
-              "scored": "2026-12-31"
+              "tvl": 129356831,
+              "scored": "2027-01-01"
             },
             {
               "name": "Lido Earn USD",
@@ -294,8 +294,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 54637291,
-              "scored": "2026-12-31"
+              "tvl": 54351256,
+              "scored": "2027-01-01"
             },
             {
               "name": "Experimental earnUSD",
@@ -303,8 +303,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 30,
-              "tvl": 50315215,
-              "scored": "2026-12-31"
+              "tvl": 50011252,
+              "scored": "2027-01-01"
             },
             {
               "name": "Conservative earnUSD",
@@ -312,17 +312,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 4150263,
-              "scored": "2026-12-31"
-            },
-            {
-              "name": "Theoriq AlphaVault ETH",
-              "url": "https://app.pigi.finance/vault/100016",
-              "protocol": "Mellow",
-              "band": "D",
-              "score": 41.8,
-              "tvl": 84553,
-              "scored": "2026-12-24"
+              "tvl": 4150832,
+              "scored": "2027-01-01"
             }
           ]
         },
@@ -335,7 +326,7 @@
         }
       ],
       "status": "ok",
-      "since": "2026-12-31T13:14:14.138Z"
+      "since": "2027-01-01T13:45:26.694Z"
     }
   }
 }
