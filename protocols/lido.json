@@ -1028,18 +1028,18 @@
           "items": [
             {
               "name": "TVL",
-              "value": "$15.44B",
+              "value": "$14.66B",
               "description": "As ETHBEAT reads it."
             },
             {
               "name": "Share of staked ETH",
-              "value": "21.77%",
-              "description": "As of 2026-12-31."
+              "value": "21.78%",
+              "description": "As of 2027-01-01."
             },
             {
               "name": "Rate-implied yield",
-              "value": "2.79%",
-              "description": "As of 2027-01-01."
+              "value": "2.80%",
+              "description": "As of 2027-01-02."
             },
             {
               "name": "Tokens",
@@ -1049,7 +1049,7 @@
         }
       ],
       "status": "ok",
-      "since": "2027-01-01T22:47:43.409Z"
+      "since": "2027-01-02T12:22:07.477Z"
     },
     "ethbeat-crops": {
       "status": "none",
@@ -1093,7 +1093,7 @@
       "since": "2026-10-11T16:59:48.502Z"
     },
     "pigi": {
-      "value": "B 82.08/100",
+      "value": "B 80.98/100",
       "summary": "Lido",
       "details": [
         {
@@ -1103,8 +1103,8 @@
         },
         {
           "name": "Vault score, TVL-weighted",
-          "value": "82.21",
-          "description": "The mean of pigi’s latest scores of the 3 rated Ethereum vault(s) that deposit into lido-protocol, weighted by their 30-day average TVL ($14.69B in all). Weight in the score: 0.4. Vaults by band: A 0, B 1, C 0, D 0, F 2. 1 vault(s) left out as stale (no rating for over a week)."
+          "value": "79.46",
+          "description": "The mean of pigi’s latest scores of the 3 rated Ethereum vault(s) that deposit into lido-protocol, weighted by their 30-day average TVL ($14.66B in all). Weight in the score: 0.4. Vaults by band: A 0, B 1, C 0, D 0, F 2. 1 vault(s) left out as stale (no rating for over a week)."
         },
         {
           "name": "Weights",
@@ -1112,7 +1112,7 @@
           "description": "pigi’s fixed formula: score = 0.6 × node rating + 0.4 × vault score. With no rated vault the node rating stands alone."
         }
       ],
-      "updatedAt": "2027-01-01",
+      "updatedAt": "2027-01-02",
       "url": "https://app.pigi.finance/defi-api-docs#api-v1-protocols-node-id",
       "note": "Headline: lido-protocol. Vault score counts Ethereum vaults only.",
       "blocks": [
@@ -1156,9 +1156,9 @@
               "url": "https://app.pigi.finance/vault/13",
               "protocol": "Lido",
               "band": "B",
-              "score": 83.3,
-              "tvl": 14429739172,
-              "scored": "2027-01-01"
+              "score": 80.5,
+              "tvl": 14396196764,
+              "scored": "2027-01-02"
             },
             {
               "name": "Mellow stRATEGY",
@@ -1166,8 +1166,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 131022139,
-              "scored": "2027-01-01"
+              "tvl": 130843557,
+              "scored": "2027-01-02"
             },
             {
               "name": "Lido Earn ETH",
@@ -1175,8 +1175,8 @@
               "protocol": "Mellow",
               "band": "F",
               "score": 22,
-              "tvl": 129356831,
-              "scored": "2027-01-01"
+              "tvl": 128777155,
+              "scored": "2027-01-02"
             }
           ]
         },
@@ -1189,7 +1189,7 @@
         }
       ],
       "status": "ok",
-      "since": "2027-01-01T13:45:26.694Z"
+      "since": "2027-01-02T12:22:07.477Z"
     }
   }
 }
